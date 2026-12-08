@@ -1,0 +1,7 @@
+﻿categoria,T_sidra,K_setores_publicado,R_residual,n_celulas_X,n_celulas_linha_parcial,n_celulas_linha_inteira,soma_lower,soma_upper,factivel
+Direct,1955961,1955524,437,362,259,103,259,625,True
+Container,460003,456793,3210,2524,2421,103,2421,3585,True
+Burned,2147,1540,607,596,493,103,493,935,True
+Buried,99,21,78,175,72,103,72,304,True
+Dumped,16031,15279,752,688,585,103,585,1101,True
+Other,2730,2098,632,634,531,103,531,1003,True

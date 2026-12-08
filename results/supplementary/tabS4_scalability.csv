@@ -1,0 +1,17 @@
+scale,units,rep,directed_pairs,variables,time_extremes_s,time_dominance_s,time_ranks_s,solver_calls,inconclusive,rank_endpoints_unattained,excluded_units_zero_households,classification_counts,tract_rows,lp_time_median_s,lp_time_max_s,exact_certificate_ok
+administrative_regions,8,0,56.0,4979,25.268029100001517,0.0210349000008136,0.0385232999997242,48.0,0.0,0.0,,,,,,
+administrative_regions,8,1,56.0,4979,28.93144119999852,0.0212934999999561,0.0432361000002856,48.0,0.0,0.0,,,,,,
+administrative_regions,8,2,56.0,4979,23.577965099999343,0.0228396000002248,0.020604600000297,48.0,0.0,0.0,,,,,,
+administrative_regions,16,0,240.0,4979,41.27221970000028,2.045942599999762,1.5268104000006133,104.0,0.0,0.0,,,,,,
+administrative_regions,16,1,240.0,4979,48.08250000000044,2.8471988000001147,0.1288841999994474,101.0,0.0,0.0,,,,,,
+administrative_regions,16,2,240.0,4979,46.32916850000038,0.092076700000689,0.0917934000008244,96.0,0.0,0.0,,,,,,
+administrative_regions,24,0,552.0,4979,70.65088429999923,2.353963399998974,0.2449440000000322,149.0,0.0,0.0,,,,,,
+administrative_regions,24,1,552.0,4979,62.94211140000152,2.3941131999999925,1.5304957999996986,152.0,0.0,0.0,,,,,,
+administrative_regions,24,2,552.0,4979,65.92159549999997,2.7680944000003365,0.2402941000000282,149.0,0.0,0.0,,,,,,
+administrative_regions,32,0,992.0,4979,90.4358749999992,2.6901975000000675,1.7389757000000827,200.0,0.0,0.0,,,,,,
+neighbourhoods (stress test; SPI inherited from region),161,0,25760.0,4979,546.6069771999992,27.579593899999963,44.26136880000013,997.0,0.0,0.0,0.0,"{""nondominance_demonstrated_by_witness"": 12604, ""dominance_certified"": 12604, ""equality_certified"": 318, ""incomparability_by_feasible_reversal"": 234}",,,,
+masked_public_instance_5pct,32,0,,2829,,,,,,,,,2484.0,0.0659689000003709,0.0737055999998119,True
+masked_public_instance_10pct,32,0,,5657,,,,,,,,,4406.0,0.1324129000004177,0.1513477000007697,True
+masked_public_instance_20pct,32,0,,11315,,,,,,,,,6945.0,0.4464322999992873,0.4600929000007454,True
+masked_public_instance_30pct,32,0,,16972,,,,,,,,,8316.0,1.2725484000002325,1.5847818000002007,True
+real_suppressed_instance,32,0,,4979,,,,,,,,,4045.0,,,

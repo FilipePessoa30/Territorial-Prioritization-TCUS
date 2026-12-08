@@ -1,0 +1,82 @@
+{
+  "description": "Files of the frozen data snapshot that are not distributed in the public package, or are distributed in a modified form. The SHA-256 of distributed and downloadable files is in provenance/snapshot_sha256.json; the hashes of the restricted files are kept by the authors and not published. 'reproduce.py verify' reports these files separately (not as changed); tests that need an absent file or a restricted component are skipped with this reason.",
+  "regenerate": {
+    "fetch": "python reproduce.py fetch    (downloads the official IBGE files from IBGE, checks SHA-256 and extracts the Rio de Janeiro subset)",
+    "prepare": "python reproduce.py prepare  (re-runs the public census reconciliation step on the fetched files and compares its outputs with the distributed ones; it does not run the restricted steps)",
+    "restricted": "not regenerable with the public package: the step that writes cell-level suppression bounds is withheld for disclosure control (see restricted_components)"
+  },
+  "files": {
+    "data/census_v2/suppressed_cells_inventory.csv": {
+      "reason": "cell-level bounds of IBGE-suppressed cells (disclosure control)",
+      "regenerated_by": "restricted"
+    },
+    "data/census_v2/suppression_model.npz": {
+      "reason": "cell-level bound vectors (disclosure control)",
+      "regenerated_by": "restricted"
+    },
+    "data/census_v2/suppression_bounds_by_ra.csv": {
+      "reason": "region-by-category bounds; three combinations identify a single suppressed cell (disclosure control)",
+      "regenerated_by": "restricted"
+    },
+    "data/census_v2/feasible_balanced.csv": {
+      "reason": "region-by-category balanced allocation; with the published counts it reveals the same three single cells (disclosure control)",
+      "regenerated_by": "restricted"
+    },
+    "data/mcdm_v2/base_mcdm_v2.csv": {
+      "reason": "contains the same region-by-category balanced counts next to the published counts (disclosure control)",
+      "regenerated_by": "restricted"
+    },
+    "data/ibge_2022/sectors_rio_basico.csv": {
+      "reason": "IBGE census tract table; redistribution terms pending confirmation by the authors",
+      "regenerated_by": "fetch"
+    },
+    "data/ibge_2022/sectors_rio_domicilio2_lixo.csv": {
+      "reason": "IBGE census tract table; redistribution terms pending confirmation by the authors",
+      "regenerated_by": "fetch"
+    },
+    "data/ibge_2022/sectors_rio_malha_atributos.csv": {
+      "reason": "IBGE tract attribute table; redistribution terms pending confirmation by the authors",
+      "regenerated_by": "fetch"
+    },
+    "data/ibge_2022/sidra_6892_rio_processed.csv": {
+      "reason": "IBGE SIDRA table 6892 extract; redistribution terms pending confirmation by the authors",
+      "regenerated_by": "fetch"
+    },
+    "data/ibge_2022/sidra_6892_rio_raw.json": {
+      "reason": "IBGE SIDRA API response; redistribution terms pending confirmation by the authors",
+      "regenerated_by": "fetch"
+    },
+    "data/ibge_2022/sidra_6892_metadata_raw.json": {
+      "reason": "IBGE SIDRA metadata response; redistribution terms pending confirmation by the authors",
+      "regenerated_by": "fetch"
+    },
+    "data/ibge_2022/dicionario_agregados_setores_20260520.xlsx": {
+      "reason": "IBGE data dictionary; not read by the code; available from the IBGE download area",
+      "regenerated_by": "not needed"
+    },
+    "data/ibge_2022/dicionario_malha_agregados.xlsx": {
+      "reason": "IBGE data dictionary; not read by the code; available from the IBGE download area",
+      "regenerated_by": "not needed"
+    },
+    "data/datario/484_2022.csv": {
+      "reason": "Data.Rio resident population by region; licence not verified; used only for a population comparison column",
+      "regenerated_by": "not needed"
+    }
+  },
+  "restricted_components": {
+    "tools/suppression_analysis_v2.py": {
+      "reason": "writes the cell-level suppression tables (bounds of 4,979 IBGE-suppressed cells, 2,738 of them determined exactly) and the region-by-category tables that isolate three single suppressed cells; withheld for disclosure control",
+      "affects": "the restricted files above and the steps that read them (tools/mcdm_v2.py, tools/mcdm_v2_final.py, reproduce.py certify/baseline/robustness/scalability/figures)"
+    },
+    "src/tcus/model.py: build_feasible_set": {
+      "reason": "constructs the admissible set from the IBGE tract tables; applied to the official tables it computes the bounds of every suppressed cell, some of them exactly. Withheld for disclosure control until the authors decide; the public function raises RestrictedComponentError",
+      "affects": "experiments/certification/certify_dominance.py, hypothesis_sensitivity.py, experiments/baselines/real_data_baselines_ablation.py, experiments/scalability/scalability.py, external_validation.py"
+    }
+  },
+  "distributed_variants": {
+    "data/census_v2/legacy_vs_corrected_by_ra.csv": {
+      "reason": "column Pop_484 emptied: it held the 33 values of DataRio table 484 (data/datario/484_2022.csv), whose licence is not verified. The file is the output of tools/build_census_v2.py without that input; every other column is identical to the frozen snapshot",
+      "sha256": "185fd4af7b5a4f60e620e33ffd2891a280299ecc650d021e1f239dd2ac90fcf7"
+    }
+  }
+}

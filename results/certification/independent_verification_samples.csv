@@ -1,0 +1,4 @@
+check,n_relations,relations_reversed_in_any_sample,relations_with_strict_sample
+certified_dominance_vs_10000_samples,488,0,488.0
+certified_equality_vs_samples,2,0,0.0
+directed_reversals_found_by_samples_alone,992,499,

@@ -1,0 +1,5 @@
+﻿spec,n_criteria,max_VIF,corr_score_vs_population,suppression_mean_rank_range,weights_mean_rank_range,robust_core_top10_size,loo_rocinha_rank_changes,double_counting,spearman_vs_legacy
+S0,4,4.47,0.2808,0.12,16.94,,,sim (taxa+quantidade+populacao),0.9978
+S1,3,2.75,-0.1979,0.25,10.09,,,parcial (taxa+quantidade),0.8152
+S2,3,2.75,-0.2555,0.0,10.06,10.0,28.0,explicita/hierarquizada,0.783
+S3,2,1.11,-0.3519,0.06,5.84,10.0,28.0,nao,0.7159

@@ -1,0 +1,67 @@
+{
+ "anchors_float": [
+  0.00128983674103302,
+  0.03386443243305131,
+  0.15232375,
+  0.5004023
+ ],
+ "anchors_exact": [
+  "2974161032337963/2305843009213693952",
+  "4880379049171303/144115188075855872",
+  "5488041469917413/36028797018963968",
+  "2253611611815339/4503599627370496"
+ ],
+ "model_rebuilt_from_raw_equals_frozen": true,
+ "timing": {
+  "fixed_vulnerability": {
+   "rate_extremes_s": 133.55,
+   "dominance_s": 2.95,
+   "rank_s": 2.58,
+   "lp_calls": 200,
+   "lp_time_s": 44.99
+  },
+  "vulnerability_box": {
+   "rate_extremes_s": 120.56,
+   "dominance_s": 0.84,
+   "rank_s": 0.73,
+   "lp_calls": 192,
+   "lp_time_s": 36.18
+  }
+ },
+ "fixed_vulnerability": {
+  "directed_by_class": {
+   "dominance_certified": 488,
+   "nondominance_demonstrated_by_witness": 488,
+   "incomparability_by_feasible_reversal": 14,
+   "equality_certified": 2
+  },
+  "evidence_reversal": {
+   "witness": 502,
+   "exact_marginal_rate_bounds": 490
+  },
+  "n_dominance": 488,
+  "nondominated": [
+   28
+  ],
+  "inconclusive": 0
+ },
+ "vulnerability_box": {
+  "directed_by_class": {
+   "dominance_certified": 475,
+   "nondominance_demonstrated_by_witness": 475,
+   "incomparability_by_feasible_reversal": 40,
+   "equality_certified": 2
+  },
+  "evidence_reversal": {
+   "witness": 515,
+   "exact_marginal_rate_bounds": 477
+  },
+  "n_dominance": 475,
+  "nondominated": [
+   28
+  ],
+  "inconclusive": 0
+ },
+ "all_dual_certificates_ok": true,
+ "max_abs_dual_gap": 6.369357815848005e-15
+}

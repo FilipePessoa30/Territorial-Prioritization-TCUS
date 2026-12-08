@@ -1,0 +1,8 @@
+﻿categoria,sidra_6892,setores_ra_sum,dif_abs,dif_rel_pct,setores_suprimidos_X,explicacao
+Direct,1955961,1955524,-437,-0.0223,362,"supressao de sigilo (X) em setores pequenos, tratada como 0 na agregacao"
+Container,460003,456793,-3210,-0.6978,2524,"supressao de sigilo (X) em setores pequenos, tratada como 0 na agregacao"
+Burned,2147,1540,-607,-28.272,596,"supressao de sigilo (X) em setores pequenos, tratada como 0 na agregacao"
+Buried,99,21,-78,-78.7879,175,"supressao de sigilo (X) em setores pequenos, tratada como 0 na agregacao"
+Dumped,16031,15279,-752,-4.6909,688,"supressao de sigilo (X) em setores pequenos, tratada como 0 na agregacao"
+Other,2730,2098,-632,-23.1502,634,"supressao de sigilo (X) em setores pequenos, tratada como 0 na agregacao"
+TOTAL_DPPO,2436971,2431255,-5716,-0.2346,4979,soma das 6 categorias; deficit = supressao

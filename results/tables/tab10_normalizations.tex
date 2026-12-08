@@ -1,0 +1,20 @@
+\begin{table}[t]\centering
+\caption{Normalisations: certified (frozen parameters) vs observed (recomputed).}
+\label{tab:tab10_normalizations}
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+configuration & evidence\_type & kendall\_tau\_b\_vs\_canonical & certified\_dominance & inconclusive\_directed & robust\_top3 & robust\_top10\_size & mean\_rank\_interval\_width \\
+\midrule
+N0\_minmax\_fixed\_balanced & certified (exact) & 0.882 & 494.000 & 0.000 & 26;27;28 & 10 & 0.125 \\
+N1\_theoretical\_[0,1] & certified (exact) & 0.846 & 495.000 & 0.000 & 26;27;28 & 10 & 0.062 \\
+N2\_percentile\_fixed\_reference & certified (exact) & 0.900 & 484.000 & 3.000 & 26;28 & 9 & 1.094 \\
+N3\_Q05\_Q95\_balanced (canonical) & certified (exact) & 1.000 & 488.000 & 0.000 & 26;27;28 & 10 & 0.438 \\
+N4\_robust\_z\_fixed & certified (exact) & 0.930 & 491.000 & 1.000 & 26;27;28 & 9 & 0.312 \\
+N5\_policy\_value\_fixed & certified (exact) & 0.963 & 492.000 & 0.000 & 19;26;28 & 10 & 0.250 \\
+N0\_minmax\_recomputed\_per\_allocation & observed on 10,000 admissible samples (not certified) &  &  &  & 26;27;28 & 10 & 0.062 \\
+N2\_percentile\_recomputed\_per\_allocation & observed on 10,000 admissible samples (not certified) &  &  &  & 19;26;27;28 & 10 & 0.438 \\
+N3\_Q05\_Q95\_recomputed\_per\_allocation & observed on 10,000 admissible samples (not certified) &  &  &  & 26;27;28 & 10 & 0.188 \\
+\bottomrule
+\end{tabular}
+\end{table}

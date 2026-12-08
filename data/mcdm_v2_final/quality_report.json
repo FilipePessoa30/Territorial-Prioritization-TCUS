@@ -1,0 +1,177 @@
+{
+  "generated_utc": "2026-11-10T06:23:04.986709+00:00",
+  "score_name": "TCUS v1.0",
+  "normalization_recommended": "N3_robust_minmax (Q05-Q95)",
+  "top10_TCUS": [
+    28,
+    26,
+    27,
+    7,
+    19,
+    25,
+    1,
+    34,
+    29,
+    3
+  ],
+  "robust_core_top5": [
+    28,
+    26,
+    27,
+    7,
+    19
+  ],
+  "robust_core_top10": [
+    28,
+    26,
+    27,
+    7,
+    19,
+    25,
+    1,
+    34,
+    29,
+    3
+  ],
+  "loo_summary": {
+    "mean_changed": {
+      "N0_sample_minmax": 0.688,
+      "N1_theoretical": 0.0,
+      "N2_percentile": 3.5,
+      "N3_robust_minmax": 0.938,
+      "N4_robust_zscore": 0.875,
+      "N5_policy_exploratory": 4.25
+    },
+    "max_changed": {
+      "N0_sample_minmax": 20,
+      "N1_theoretical": 0,
+      "N2_percentile": 7,
+      "N3_robust_minmax": 7,
+      "N4_robust_zscore": 2,
+      "N5_policy_exploratory": 10
+    },
+    "mean_spearman": {
+      "N0_sample_minmax": 0.999,
+      "N1_theoretical": 1.0,
+      "N2_percentile": 0.999,
+      "N3_robust_minmax": 1.0,
+      "N4_robust_zscore": 1.0,
+      "N5_policy_exploratory": 0.999
+    },
+    "worst_spearman": {
+      "N0_sample_minmax": 0.973,
+      "N1_theoretical": 1.0,
+      "N2_percentile": 0.999,
+      "N3_robust_minmax": 0.999,
+      "N4_robust_zscore": 1.0,
+      "N5_policy_exploratory": 0.998
+    }
+  },
+  "loo_worst_ra_by_norm": [
+    {
+      "normalization": "N0_sample_minmax",
+      "removed_RA": 27,
+      "n_changed": 20
+    },
+    {
+      "normalization": "N1_theoretical",
+      "removed_RA": 1,
+      "n_changed": 0
+    },
+    {
+      "normalization": "N2_percentile",
+      "removed_RA": 9,
+      "n_changed": 7
+    },
+    {
+      "normalization": "N3_robust_minmax",
+      "removed_RA": 4,
+      "n_changed": 7
+    },
+    {
+      "normalization": "N4_robust_zscore",
+      "removed_RA": 2,
+      "n_changed": 2
+    },
+    {
+      "normalization": "N5_policy_exploratory",
+      "removed_RA": 7,
+      "n_changed": 10
+    }
+  ],
+  "objective_weights_note": "com 2 criterios, CRITIC reduz-se a proporcao dos desvios (fator (1-r) comum); Entropy depende so da dispersao — poder discriminante limitado com n=32",
+  "smaa_dirichlet_top1_freq_max": 0.7669,
+  "promethee_spearman_vs_TCUS_range": [
+    0.979,
+    0.9978
+  ],
+  "exact_dominance": {
+    "pairs": 488,
+    "non_dominated": [
+      28
+    ],
+    "refuted_pairs": 502,
+    "undetermined_pairs": 0,
+    "milp_certificates": [
+      [
+        4,
+        6,
+        "tie_certified"
+      ],
+      [
+        6,
+        4,
+        "tie_certified"
+      ],
+      [
+        10,
+        15,
+        "inversion_found"
+      ],
+      [
+        20,
+        13,
+        "inversion_found"
+      ],
+      [
+        31,
+        2,
+        "inversion_found"
+      ]
+    ],
+    "method": "garantida por limites exatos (MILP) e refutada por alocacoes factiveis"
+  },
+  "rank_intervals": {
+    "guaranteed": "extremos analiticos (limites exatos de N e HH por RA, vulnerabilidade +-0,005, ancoras N3 fixas)",
+    "sampled": "extremos observados em 10000 alocacoes factiveis",
+    "n_exact": 32
+  },
+  "s3_vs_s2": {
+    "spearman": 0.9863,
+    "kendall": 0.9223,
+    "jaccard_top5": 0.667,
+    "jaccard_top10": 0.818,
+    "entries_top10": "17",
+    "exits_top10": "3",
+    "max_shift": 4,
+    "n_changed": 22,
+    "mean_shift": 1.094
+  },
+  "legacy_vs_TCUS": {
+    "spearman": 0.7046,
+    "kendall": 0.5631,
+    "jaccard_top5": 0.429,
+    "jaccard_top10": 0.429,
+    "entries_top10": "1,3,29,34",
+    "exits_top10": "15,16,17,18",
+    "max_shift": 17,
+    "n_changed": 31,
+    "mean_shift": 5.406
+  },
+  "bootstrap_max_shift_p95": 6,
+  "notes": [
+    "frequencias amostrais, nao probabilidades",
+    "alta concordancia NAO e validacao empirica",
+    "N5 exploratorio; FAHP v2 nao gerado"
+  ]
+}

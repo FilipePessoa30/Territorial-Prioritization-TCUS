@@ -1,0 +1,20 @@
+# Decomposição de incertezas do MCDM v2 (Fase 2, PARTE 7).
+# Frequências reportadas dependem do esquema de amostragem — NÃO são
+# probabilidades sobre valores verdadeiros.
+seeds:
+  suppression_ensemble: 42     # reutiliza feasible_allocations_ra_samples.npz
+  weights_only: 43
+  joint: 44
+n_samples: 10000
+analyses:
+  suppression_only: {weights: fixos_da_especificacao, data: ensemble_factivel}
+  weights_only:     {weights: dirichlet_uniforme_dim_criterios, data: PublishedLowerBound}
+  joint:            {weights: dirichlet_uniforme, data: ensemble_factivel}
+normalization_in_uncertainty: fixed_anchors   # âncoras = min/max publicados; comparação com renormalização por cenário em normalization_sensitivity.csv
+rate_denominator_approximation: >
+  Nas propagações, NoCollectionRate usa HH_occupied publicado no denominador
+  (a variação do denominador pela supressão é <0.3% por RA); aproximação
+  documentada e conservadora quanto à ordenação.
+dominance:
+  definition: "a domina b se Score_a >= Score_b em TODAS as alocações analisadas e > em pelo menos uma"
+  label: "dominância observada no ensemble (verificação exata por otimização não executada)"

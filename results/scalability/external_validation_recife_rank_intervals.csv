@@ -1,0 +1,95 @@
+region,best_rank_bound,worst_rank_bound,best_attained,worst_attained,best_evidence,worst_evidence,n_always_above,n_sometimes_above,n_undecided_pairs,sometimes_above,CD_BAIRRO,NM_BAIRRO
+1,9,14,True,True,joint_witness:rate_max_RA1,joint_witness:rate_min_RA1,8,5,0,8;11;41;43;89,2611606001,Recife
+2,42,42,True,True,single_pairwise_witness,single_pairwise_witness,41,0,0,,2611606002,Santo Amaro
+3,80,83,True,True,joint_witness:rate_max_RA3,joint_witness:rate_min_RA3,79,3,0,22;54;56,2611606003,Boa Vista
+4,89,90,True,True,single_pairwise_witness,single_pairwise_witness,88,1,0,55,2611606004,Soledade
+5,8,8,True,True,single_pairwise_witness,single_pairwise_witness,7,0,0,,2611606005,Santo Antônio
+6,94,94,True,True,single_pairwise_witness,single_pairwise_witness,93,0,0,,2611606006,Paissandu
+7,87,87,True,True,single_pairwise_witness,single_pairwise_witness,86,0,0,,2611606007,Ilha do Leite
+8,10,11,True,True,single_pairwise_witness,single_pairwise_witness,9,1,0,1,2611606008,Coelhos
+9,1,1,True,True,single_pairwise_witness,single_pairwise_witness,0,0,0,,2611606009,Ilha Joana Bezerra
+10,1,1,True,True,single_pairwise_witness,single_pairwise_witness,0,0,0,,2611606010,Cabanga
+11,9,10,True,True,single_pairwise_witness,single_pairwise_witness,8,1,0,1,2611606011,São José
+12,85,85,True,True,single_pairwise_witness,single_pairwise_witness,84,0,0,,2611606012,Derby
+13,93,93,True,True,single_pairwise_witness,single_pairwise_witness,92,0,0,,2611606013,Graças
+14,88,89,True,True,single_pairwise_witness,single_pairwise_witness,87,1,0,55,2611606014,Jaqueira
+15,91,92,True,True,single_pairwise_witness,single_pairwise_witness,90,1,0,25,2611606015,Aflitos
+16,84,84,True,True,single_pairwise_witness,single_pairwise_witness,83,0,0,,2611606016,Espinheiro
+17,76,76,True,True,single_pairwise_witness,single_pairwise_witness,75,0,0,,2611606017,Rosarinho
+18,86,86,True,True,single_pairwise_witness,single_pairwise_witness,85,0,0,,2611606018,Tamarineira
+19,17,17,True,True,single_pairwise_witness,single_pairwise_witness,16,0,0,,2611606019,Peixinhos
+20,45,46,True,True,single_pairwise_witness,single_pairwise_witness,44,1,0,68,2611606020,Campina do Barreto
+21,54,55,True,True,single_pairwise_witness,single_pairwise_witness,53,1,0,74,2611606021,Arruda
+22,81,82,True,True,single_pairwise_witness,single_pairwise_witness,80,1,0,3,2611606022,Ponto de Parada
+23,79,79,True,True,single_pairwise_witness,single_pairwise_witness,78,0,0,,2611606023,Hipódromo
+24,43,44,True,True,single_pairwise_witness,single_pairwise_witness,42,1,0,30,2611606024,Campo Grande
+25,91,92,True,True,single_pairwise_witness,single_pairwise_witness,90,1,0,15,2611606025,Encruzilhada
+26,71,71,True,True,single_pairwise_witness,single_pairwise_witness,70,0,0,,2611606026,Torreão
+27,4,4,True,True,single_pairwise_witness,single_pairwise_witness,3,0,0,,2611606027,Passarinho
+28,19,19,True,True,single_pairwise_witness,single_pairwise_witness,18,0,0,,2611606028,Dois Unidos
+29,18,18,True,True,single_pairwise_witness,single_pairwise_witness,17,0,0,,2611606029,Linha do Tiro
+30,43,44,True,True,single_pairwise_witness,single_pairwise_witness,42,1,0,24,2611606030,Beberibe
+31,6,6,True,True,single_pairwise_witness,single_pairwise_witness,5,0,0,,2611606031,Alto Santa Terezinha
+32,55,56,True,True,single_pairwise_witness,single_pairwise_witness,54,1,0,74,2611606032,Porto da Madeira
+33,29,29,True,True,single_pairwise_witness,single_pairwise_witness,28,0,0,,2611606033,Cajueiro
+34,33,33,True,True,single_pairwise_witness,single_pairwise_witness,32,0,0,,2611606034,Fundão
+35,26,28,True,True,joint_witness:targeted_lp,joint_witness:rate_min_RA1,25,2,0,49;72,2611606035,Água Fria
+36,36,38,True,True,joint_witness:targeted_lp,joint_witness:rate_min_RA1,35,2,0,40;70,2611606036,Bomba do Hemetério
+37,75,75,True,True,single_pairwise_witness,single_pairwise_witness,74,0,0,,2611606037,Pau Ferro
+38,3,3,True,True,single_pairwise_witness,single_pairwise_witness,2,0,0,,2611606038,Guabiraba
+39,30,30,True,True,single_pairwise_witness,single_pairwise_witness,29,0,0,,2611606039,Sítio dos Pintos - São Brás
+40,35,38,True,True,joint_witness:pair_relax_40_79,joint_witness:rate_min_RA40,34,3,0,36;70;79,2611606040,Dois Irmãos
+41,11,12,True,True,single_pairwise_witness,single_pairwise_witness,10,1,0,1,2611606041,Brejo da Guabiraba
+42,25,25,True,True,single_pairwise_witness,single_pairwise_witness,24,0,0,,2611606042,Córrego do Jenipapo
+43,13,14,True,True,single_pairwise_witness,single_pairwise_witness,12,1,0,1,2611606043,Apipucos
+44,16,16,True,True,single_pairwise_witness,single_pairwise_witness,15,0,0,,2611606044,Macaxeira
+45,5,5,True,True,single_pairwise_witness,single_pairwise_witness,4,0,0,,2611606045,Nova Descoberta
+46,7,7,True,True,single_pairwise_witness,single_pairwise_witness,6,0,0,,2611606046,Brejo de Beberibe
+47,69,69,True,True,single_pairwise_witness,single_pairwise_witness,68,0,0,,2611606047,Alto do Mandu
+48,77,77,True,True,single_pairwise_witness,single_pairwise_witness,76,0,0,,2611606048,Casa Amarela
+49,26,28,True,True,joint_witness:rate_max_RA35,joint_witness:rate_max_RA24,25,2,0,35;72,2611606049,Vasco da Gama
+50,21,22,True,True,single_pairwise_witness,single_pairwise_witness,20,1,0,65,2611606050,Alto José Bonifácio
+51,23,24,True,True,single_pairwise_witness,single_pairwise_witness,22,1,0,86,2611606051,Morro da Conceição
+52,40,41,True,True,single_pairwise_witness,single_pairwise_witness,39,1,0,77,2611606052,Alto José do Pinho
+53,53,53,True,True,single_pairwise_witness,single_pairwise_witness,52,0,0,,2611606053,Mangabeira
+54,82,83,True,True,single_pairwise_witness,single_pairwise_witness,81,1,0,3,2611606054,Parnamirim
+55,88,90,True,True,joint_witness:rate_max_RA35,joint_witness:rate_min_RA1,87,2,0,4;14,2611606055,Casa Forte
+56,80,81,True,True,single_pairwise_witness,single_pairwise_witness,79,1,0,3,2611606056,Santana
+57,70,70,True,True,single_pairwise_witness,single_pairwise_witness,69,0,0,,2611606057,Poço
+58,65,65,True,True,single_pairwise_witness,single_pairwise_witness,64,0,0,,2611606058,Monteiro
+59,73,73,True,True,single_pairwise_witness,single_pairwise_witness,72,0,0,,2611606059,Torre
+60,60,61,True,True,single_pairwise_witness,single_pairwise_witness,59,1,0,64,2611606060,Cordeiro
+61,72,72,True,True,single_pairwise_witness,single_pairwise_witness,71,0,0,,2611606061,Zumbí
+62,74,74,True,True,single_pairwise_witness,single_pairwise_witness,73,0,0,,2611606062,Madalena
+63,64,64,True,True,single_pairwise_witness,single_pairwise_witness,63,0,0,,2611606063,Prado
+64,60,61,True,True,single_pairwise_witness,single_pairwise_witness,59,1,0,60,2611606064,Ilha do Retiro
+65,20,22,True,True,joint_witness:rate_min_RA35,joint_witness:rate_min_RA65,19,2,0,50;76,2611606065,Bongi
+66,57,59,True,True,joint_witness:targeted_lp,joint_witness:rate_min_RA1,56,2,0,74;85,2611606066,San Martin
+67,49,50,True,True,single_pairwise_witness,single_pairwise_witness,48,1,0,71,2611606067,Mustardinha
+68,45,46,True,True,single_pairwise_witness,single_pairwise_witness,44,1,0,20,2611606068,Mangueira
+69,39,39,True,True,single_pairwise_witness,single_pairwise_witness,38,0,0,,2611606069,Várzea
+70,36,38,True,True,joint_witness:rate_min_RA1,joint_witness:rate_min_RA70,35,2,0,36;40,2611606070,Caxangá
+71,49,50,True,True,single_pairwise_witness,single_pairwise_witness,48,1,0,67,2611606071,Iputinga
+72,26,28,True,True,joint_witness:rate_min_RA1,joint_witness:rate_max_RA35,25,2,0,35;49,2611606072,Torrões
+73,62,63,True,True,single_pairwise_witness,single_pairwise_witness,61,1,0,78,2611606073,Engenho do Meio
+74,54,59,True,True,joint_witness:rate_min_RA1,joint_witness:rate_min_RA74,53,5,0,21;32;66;81;85,2611606074,Cidade Universitária
+75,51,51,True,True,single_pairwise_witness,single_pairwise_witness,50,0,0,,2611606075,Afogados
+76,20,21,True,True,single_pairwise_witness,single_pairwise_witness,19,1,0,65,2611606076,Jiquiá
+77,40,41,True,True,single_pairwise_witness,single_pairwise_witness,39,1,0,52,2611606077,Estância
+78,62,63,True,True,single_pairwise_witness,single_pairwise_witness,61,1,0,73,2611606078,Areias
+79,35,36,True,True,single_pairwise_witness,single_pairwise_witness,34,1,0,40,2611606079,Caçote
+80,31,31,True,True,single_pairwise_witness,single_pairwise_witness,30,0,0,,2611606080,Curado
+81,56,57,True,True,single_pairwise_witness,single_pairwise_witness,55,1,0,74,2611606081,Totó
+82,34,34,True,True,single_pairwise_witness,single_pairwise_witness,33,0,0,,2611606082,Coqueiral
+83,67,68,True,True,single_pairwise_witness,single_pairwise_witness,66,1,0,90,2611606083,Sancho
+84,66,66,True,True,single_pairwise_witness,single_pairwise_witness,65,0,0,,2611606084,Tejipió
+85,57,59,True,True,joint_witness:rate_min_RA74,joint_witness:rate_min_RA85,56,2,0,66;74,2611606085,Jardim São Paulo
+86,23,24,True,True,single_pairwise_witness,single_pairwise_witness,22,1,0,51,2611606086,Barro
+87,15,15,True,True,single_pairwise_witness,single_pairwise_witness,14,0,0,,2611606087,Cohab
+88,32,32,True,True,single_pairwise_witness,single_pairwise_witness,31,0,0,,2611606088,Jordão
+89,12,13,True,True,single_pairwise_witness,single_pairwise_witness,11,1,0,1,2611606089,Ibura
+90,67,68,True,True,single_pairwise_witness,single_pairwise_witness,66,1,0,83,2611606090,Ipsep
+91,48,48,True,True,single_pairwise_witness,single_pairwise_witness,47,0,0,,2611606091,Imbiribeira
+92,78,78,True,True,single_pairwise_witness,single_pairwise_witness,77,0,0,,2611606092,Boa Viagem
+93,47,47,True,True,single_pairwise_witness,single_pairwise_witness,46,0,0,,2611606093,Pina
+94,52,52,True,True,single_pairwise_witness,single_pairwise_witness,51,0,0,,2611606094,Brasília Teimosa

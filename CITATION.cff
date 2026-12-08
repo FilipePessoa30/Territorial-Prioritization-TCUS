@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it using the metadata in this file, and cite the associated article once it is published."
+title: "Territorial Prioritization of Household Waste Collection under Partial Identification: Census Reconciliation and Certified Multicriteria Rankings - companion repository"
+type: software
+abstract: "Companion code, region-level data and results of an article on territorial prioritization of household waste collection in Rio de Janeiro under IBGE cell suppression. The repository reconciles the 2022 census tract tables with official municipal totals, characterises the admissible values of the suppressed cells exactly, and certifies pairwise dominance, rank intervals and top-k groups of a two-criterion territorial urgency score for every admissible value. Cell-level suppression tables and IBGE tables are not distributed."
+authors:
+  - given-names: "Filipe"
+    family-names: "Pessôa Sousa"
+    affiliation: "Universidade do Estado do Rio de Janeiro (UERJ), Instituto de Matemática e Estatística, CompMat"
+  - given-names: "Augusto"
+    family-names: "Magalhães Pinto de Mendonça"
+    affiliation: "Universidade Federal Fluminense (UFF), Instituto de Computação"
+  - given-names: "Igor"
+    family-names: "Machado Coelho"
+    affiliation: "Universidade do Estado do Rio de Janeiro (UERJ), CompMat; Universidade Federal Fluminense (UFF), Instituto de Computação"
+  - given-names: "Laura"
+    family-names: "Silva de Assis"
+    affiliation: "Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (CEFET/RJ)"
+  - given-names: "Cristiane"
+    family-names: "Oliveira de Faria"
+    affiliation: "Universidade do Estado do Rio de Janeiro (UERJ), Instituto de Matemática e Estatística, CompMat"
+version: "1.0.0"
+license: MIT
+keywords:
+  - partial identification
+  - census suppression
+  - statistical disclosure control
+  - multicriteria decision analysis
+  - robust ranking
+  - exact certification
+  - solid waste collection

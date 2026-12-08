@@ -1,0 +1,167 @@
+﻿codbairro,codbnum,nome,codra,regiao_adm,area_plane,rp,cod_rp
+001,1,Saúde,1,PORTUARIA,1,Centro,1.1
+002,2,Gamboa,1,PORTUARIA,1,Centro,1.1
+003,3,Santo Cristo,1,PORTUARIA,1,Centro,1.1
+004,4,Caju,1,PORTUARIA,1,Centro,1.1
+005,5,Centro,2,CENTRO,1,Centro,1.1
+161,161,Lapa,2,CENTRO,1,Centro,1.1
+006,6,Catumbi,3,RIO COMPRIDO,1,Centro,1.1
+007,7,Rio Comprido,3,RIO COMPRIDO,1,Centro,1.1
+008,8,Cidade Nova,3,RIO COMPRIDO,1,Centro,1.1
+009,9,Estácio,3,RIO COMPRIDO,1,Centro,1.1
+015,15,Flamengo,4,BOTAFOGO,2,Zona Sul,2.1
+016,16,Glória,4,BOTAFOGO,2,Zona Sul,2.1
+017,17,Laranjeiras,4,BOTAFOGO,2,Zona Sul,2.1
+018,18,Catete,4,BOTAFOGO,2,Zona Sul,2.1
+019,19,Cosme Velho,4,BOTAFOGO,2,Zona Sul,2.1
+020,20,Botafogo,4,BOTAFOGO,2,Zona Sul,2.1
+021,21,Humaitá,4,BOTAFOGO,2,Zona Sul,2.1
+022,22,Urca,4,BOTAFOGO,2,Zona Sul,2.1
+023,23,Leme,5,COPACABANA,2,Zona Sul,2.1
+024,24,Copacabana,5,COPACABANA,2,Zona Sul,2.1
+025,25,Ipanema,6,LAGOA,2,Zona Sul,2.1
+026,26,Leblon,6,LAGOA,2,Zona Sul,2.1
+027,27,Lagoa,6,LAGOA,2,Zona Sul,2.1
+028,28,Jardim Botânico,6,LAGOA,2,Zona Sul,2.1
+029,29,Gávea,6,LAGOA,2,Zona Sul,2.1
+030,30,Vidigal,6,LAGOA,2,Zona Sul,2.1
+031,31,São Conrado,6,LAGOA,2,Zona Sul,2.1
+010,10,Imperial de São Cristóvão,7,SAO CRISTOVAO,1,Centro,1.1
+011,11,Mangueira,7,SAO CRISTOVAO,1,Centro,1.1
+012,12,Benfica,7,SAO CRISTOVAO,1,Centro,1.1
+158,158,Vasco da Gama,7,SAO CRISTOVAO,1,Centro,1.1
+032,32,Praça da Bandeira,8,TIJUCA,2,Tijuca,2.2
+033,33,Tijuca,8,TIJUCA,2,Tijuca,2.2
+034,34,Alto da Boa Vista,8,TIJUCA,2,Tijuca,2.2
+035,35,Maracanã,9,VILA ISABEL,2,Tijuca,2.2
+036,36,Vila Isabel,9,VILA ISABEL,2,Tijuca,2.2
+037,37,Andaraí,9,VILA ISABEL,2,Tijuca,2.2
+038,38,Grajaú,9,VILA ISABEL,2,Tijuca,2.2
+039,39,Manguinhos,10,RAMOS,3,Ramos,3.1
+040,40,Bonsucesso,10,RAMOS,3,Ramos,3.1
+041,41,Ramos,10,RAMOS,3,Ramos,3.1
+042,42,Olaria,10,RAMOS,3,Ramos,3.1
+043,43,Penha,11,PENHA,3,Penha,3.5
+044,44,Penha Circular,11,PENHA,3,Penha,3.5
+045,45,Brás de Pina,11,PENHA,3,Penha,3.5
+166,166,Argentino,11,PENHA,3,Penha,3.5
+050,50,Higienópolis,12,INHAUMA,3,Inhaúma,3.4
+052,52,Maria da Graça,12,INHAUMA,3,Inhaúma,3.4
+053,53,Del Castilho,12,INHAUMA,3,Inhaúma,3.4
+054,54,Inhaúma,12,INHAUMA,3,Inhaúma,3.4
+055,55,Engenho da Rainha,12,INHAUMA,3,Inhaúma,3.4
+056,56,Tomás Coelho,12,INHAUMA,3,Inhaúma,3.4
+051,51,Jacaré,13,MEIER,3,Méier,3.2
+057,57,São Francisco Xavier,13,MEIER,3,Méier,3.2
+058,58,Rocha,13,MEIER,3,Méier,3.2
+059,59,Riachuelo,13,MEIER,3,Méier,3.2
+060,60,Sampaio,13,MEIER,3,Méier,3.2
+061,61,Engenho Novo,13,MEIER,3,Méier,3.2
+062,62,Lins de Vasconcelos,13,MEIER,3,Méier,3.2
+063,63,Méier,13,MEIER,3,Méier,3.2
+064,64,Todos os Santos,13,MEIER,3,Méier,3.2
+065,65,Cachambi,13,MEIER,3,Méier,3.2
+066,66,Engenho de Dentro,13,MEIER,3,Méier,3.2
+067,67,Água Santa,13,MEIER,3,Méier,3.2
+068,68,Encantado,13,MEIER,3,Méier,3.2
+069,69,Piedade,13,MEIER,3,Méier,3.2
+070,70,Abolição,13,MEIER,3,Méier,3.2
+071,71,Pilares,13,MEIER,3,Méier,3.2
+072,72,Vila Kosmos,14,IRAJA,3,Madureira,3.3
+073,73,Vicente de Carvalho,14,IRAJA,3,Madureira,3.3
+074,74,Vila da Penha,14,IRAJA,3,Madureira,3.3
+075,75,Vista Alegre,14,IRAJA,3,Madureira,3.3
+076,76,Irajá,14,IRAJA,3,Madureira,3.3
+077,77,Colégio,14,IRAJA,3,Madureira,3.3
+078,78,Campinho,15,MADUREIRA,3,Madureira,3.3
+079,79,Quintino Bocaiúva,15,MADUREIRA,3,Madureira,3.3
+080,80,Cavalcanti,15,MADUREIRA,3,Madureira,3.3
+081,81,Engenheiro Leal,15,MADUREIRA,3,Madureira,3.3
+082,82,Cascadura,15,MADUREIRA,3,Madureira,3.3
+083,83,Madureira,15,MADUREIRA,3,Madureira,3.3
+084,84,Vaz Lobo,15,MADUREIRA,3,Madureira,3.3
+085,85,Turiaçú,15,MADUREIRA,3,Madureira,3.3
+086,86,Rocha Miranda,15,MADUREIRA,3,Madureira,3.3
+087,87,Honório Gurgel,15,MADUREIRA,3,Madureira,3.3
+088,88,Osvaldo Cruz,15,MADUREIRA,3,Madureira,3.3
+089,89,Bento Ribeiro,15,MADUREIRA,3,Madureira,3.3
+090,90,Marechal Hermes,15,MADUREIRA,3,Madureira,3.3
+115,115,Jacarepaguá,16,JACAREPAGUA,4,Jacarepaguá,4.1
+116,116,Anil,16,JACAREPAGUA,4,Jacarepaguá,4.1
+117,117,Gardênia Azul,16,JACAREPAGUA,4,Jacarepaguá,4.1
+119,119,Curicica,16,JACAREPAGUA,4,Jacarepaguá,4.1
+120,120,Freguesia (Jacarepaguá),16,JACAREPAGUA,4,Jacarepaguá,4.1
+121,121,Pechincha,16,JACAREPAGUA,4,Jacarepaguá,4.1
+122,122,Taquara,16,JACAREPAGUA,4,Jacarepaguá,4.1
+123,123,Tanque,16,JACAREPAGUA,4,Jacarepaguá,4.1
+124,124,Praça Seca,16,JACAREPAGUA,4,Jacarepaguá,4.1
+125,125,Vila Valqueire,16,JACAREPAGUA,4,Jacarepaguá,4.1
+165,165,Barra Olímpica,16,JACAREPAGUA,4,Jacarepaguá,4.1
+140,140,Padre Miguel,17,BANGU,5,Bangu,5.1
+141,141,Bangu,17,BANGU,5,Bangu,5.1
+142,142,Senador Camará,17,BANGU,5,Bangu,5.1
+160,160,Gericinó,17,BANGU,5,Bangu,5.1
+162,162,Vila Kennedy,17,BANGU,5,Bangu,5.1
+163,163,Jabour,17,BANGU,5,Bangu,5.1
+143,143,Santíssimo,18,CAMPO GRANDE,5,Campo Grande,5.2
+144,144,Campo Grande,18,CAMPO GRANDE,5,Campo Grande,5.2
+145,145,Senador Vasconcelos,18,CAMPO GRANDE,5,Campo Grande,5.2
+146,146,Inhoaíba,18,CAMPO GRANDE,5,Campo Grande,5.2
+147,147,Cosmos,18,CAMPO GRANDE,5,Campo Grande,5.2
+148,148,Paciência,19,SANTA CRUZ,5,Santa Cruz,5.3
+149,149,Santa Cruz,19,SANTA CRUZ,5,Santa Cruz,5.3
+150,150,Sepetiba,19,SANTA CRUZ,5,Santa Cruz,5.3
+091,91,Ribeira,20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+092,92,Zumbi,20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+093,93,Cacuia,20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+094,94,Pitangueiras,20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+095,95,Praia da Bandeira,20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+096,96,Cocotá,20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+097,97,Bancários,20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+098,98,Freguesia (Ilha),20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+099,99,Jardim Guanabara,20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+100,100,Jardim Carioca,20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+101,101,Tauá,20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+102,102,Moneró,20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+103,103,Portuguesa,20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+104,104,Galeão,20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+105,105,Cidade Universitária,20,ILHA DO GOVERNADOR,3,Ilha do Governador,3.7
+013,13,Paquetá,21,PAQUETA,1,Centro,1.1
+106,106,Guadalupe,22,ANCHIETA,3,Pavuna,3.6
+107,107,Anchieta,22,ANCHIETA,3,Pavuna,3.6
+108,108,Parque Anchieta,22,ANCHIETA,3,Pavuna,3.6
+109,109,Ricardo de Albuquerque,22,ANCHIETA,3,Pavuna,3.6
+014,14,Santa Teresa,23,SANTA TEREZA,1,Centro,1.1
+126,126,Joá,24,BARRA DA TIJUCA,4,Barra da Tijuca,4.2
+127,127,Itanhangá,24,BARRA DA TIJUCA,4,Barra da Tijuca,4.2
+128,128,Barra da Tijuca,24,BARRA DA TIJUCA,4,Barra da Tijuca,4.2
+129,129,Camorim,24,BARRA DA TIJUCA,4,Barra da Tijuca,4.2
+130,130,Vargem Pequena,24,BARRA DA TIJUCA,4,Barra da Tijuca,4.2
+131,131,Vargem Grande,24,BARRA DA TIJUCA,4,Barra da Tijuca,4.2
+132,132,Recreio dos Bandeirantes,24,BARRA DA TIJUCA,4,Barra da Tijuca,4.2
+133,133,Grumari,24,BARRA DA TIJUCA,4,Barra da Tijuca,4.2
+110,110,Coelho Neto,25,PAVUNA,3,Pavuna,3.6
+111,111,Acari,25,PAVUNA,3,Pavuna,3.6
+112,112,Barros Filho,25,PAVUNA,3,Pavuna,3.6
+113,113,Costa Barros,25,PAVUNA,3,Pavuna,3.6
+114,114,Pavuna,25,PAVUNA,3,Pavuna,3.6
+159,159,Parque Colúmbia,25,PAVUNA,3,Pavuna,3.6
+151,151,Guaratiba,26,GUARATIBA,5,Guaratiba,5.4
+152,152,Barra de Guaratiba,26,GUARATIBA,5,Guaratiba,5.4
+153,153,Pedra de Guaratiba,26,GUARATIBA,5,Guaratiba,5.4
+164,164,Ilha de Guaratiba,26,GUARATIBA,5,Guaratiba,5.4
+154,154,Rocinha,27,ROCINHA,2,Zona Sul,2.1
+155,155,Jacarezinho,28,JACAREZINHO,3,Méier,3.2
+156,156,Complexo do Alemão,29,COMPLEXO DO ALEMÃO,3,Inhaúma,3.4
+157,157,Maré,30,COMPLEXO DA MARE,3,Ramos,3.1
+046,46,Cordovil,31,VIGARIO GERAL,3,Penha,3.5
+047,47,Parada de Lucas,31,VIGARIO GERAL,3,Penha,3.5
+048,48,Vigário Geral,31,VIGARIO GERAL,3,Penha,3.5
+049,49,Jardim América,31,VIGARIO GERAL,3,Penha,3.5
+134,134,Deodoro,33,REALENGO,5,Bangu,5.1
+135,135,Vila Militar,33,REALENGO,5,Bangu,5.1
+136,136,Campo dos Afonsos,33,REALENGO,5,Bangu,5.1
+137,137,Jardim Sulacap,33,REALENGO,5,Bangu,5.1
+138,138,Magalhães Bastos,33,REALENGO,5,Bangu,5.1
+139,139,Realengo,33,REALENGO,5,Bangu,5.1
+118,118,Cidade de Deus,34,CIDADE DE DEUS,4,Jacarepaguá,4.1

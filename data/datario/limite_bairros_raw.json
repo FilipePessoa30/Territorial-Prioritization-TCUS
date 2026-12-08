@@ -1,0 +1,2053 @@
+[
+ {
+  "objectIdFieldName": "objectid",
+  "globalIdFieldName": "",
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+   "wkid": 31983,
+   "latestWkid": 31983
+  },
+  "fields": [
+   {
+    "name": "nome",
+    "alias": "NOME",
+    "type": "esriFieldTypeString",
+    "length": 50
+   },
+   {
+    "name": "regiao_adm",
+    "alias": "REGIAO_ADM",
+    "type": "esriFieldTypeString",
+    "length": 24
+   },
+   {
+    "name": "codbairro",
+    "alias": "CODBAIRRO",
+    "type": "esriFieldTypeString",
+    "length": 3
+   },
+   {
+    "name": "codra",
+    "alias": "CODRA",
+    "type": "esriFieldTypeSmallInteger"
+   },
+   {
+    "name": "codbnum",
+    "alias": "CODBNUM",
+    "type": "esriFieldTypeSmallInteger"
+   },
+   {
+    "name": "area_plane",
+    "alias": "AREA_PLANE",
+    "type": "esriFieldTypeString",
+    "length": 1
+   },
+   {
+    "name": "rp",
+    "alias": "RP",
+    "type": "esriFieldTypeString",
+    "length": 50
+   },
+   {
+    "name": "cod_rp",
+    "alias": "Cod_RP",
+    "type": "esriFieldTypeString",
+    "length": 50
+   }
+  ],
+  "features": [
+   {
+    "attributes": {
+     "nome": "Saúde",
+     "regiao_adm": "PORTUARIA               ",
+     "codbairro": "001",
+     "codra": 1,
+     "codbnum": 1,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Gamboa",
+     "regiao_adm": "PORTUARIA               ",
+     "codbairro": "002",
+     "codra": 1,
+     "codbnum": 2,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Santo Cristo",
+     "regiao_adm": "PORTUARIA               ",
+     "codbairro": "003",
+     "codra": 1,
+     "codbnum": 3,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Caju",
+     "regiao_adm": "PORTUARIA               ",
+     "codbairro": "004",
+     "codra": 1,
+     "codbnum": 4,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Centro",
+     "regiao_adm": "CENTRO                  ",
+     "codbairro": "005",
+     "codra": 2,
+     "codbnum": 5,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Catumbi",
+     "regiao_adm": "RIO COMPRIDO            ",
+     "codbairro": "006",
+     "codra": 3,
+     "codbnum": 6,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Rio Comprido",
+     "regiao_adm": "RIO COMPRIDO            ",
+     "codbairro": "007",
+     "codra": 3,
+     "codbnum": 7,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Cidade Nova",
+     "regiao_adm": "RIO COMPRIDO            ",
+     "codbairro": "008",
+     "codra": 3,
+     "codbnum": 8,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Estácio",
+     "regiao_adm": "RIO COMPRIDO            ",
+     "codbairro": "009",
+     "codra": 3,
+     "codbnum": 9,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Imperial de São Cristóvão",
+     "regiao_adm": "SAO CRISTOVAO           ",
+     "codbairro": "010",
+     "codra": 7,
+     "codbnum": 10,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Mangueira",
+     "regiao_adm": "SAO CRISTOVAO           ",
+     "codbairro": "011",
+     "codra": 7,
+     "codbnum": 11,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Benfica",
+     "regiao_adm": "SAO CRISTOVAO           ",
+     "codbairro": "012",
+     "codra": 7,
+     "codbnum": 12,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Paquetá",
+     "regiao_adm": "PAQUETA                 ",
+     "codbairro": "013",
+     "codra": 21,
+     "codbnum": 13,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Santa Teresa",
+     "regiao_adm": "SANTA TEREZA            ",
+     "codbairro": "014",
+     "codra": 23,
+     "codbnum": 14,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Flamengo",
+     "regiao_adm": "BOTAFOGO                ",
+     "codbairro": "015",
+     "codra": 4,
+     "codbnum": 15,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Glória",
+     "regiao_adm": "BOTAFOGO                ",
+     "codbairro": "016",
+     "codra": 4,
+     "codbnum": 16,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Laranjeiras",
+     "regiao_adm": "BOTAFOGO                ",
+     "codbairro": "017",
+     "codra": 4,
+     "codbnum": 17,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Catete",
+     "regiao_adm": "BOTAFOGO                ",
+     "codbairro": "018",
+     "codra": 4,
+     "codbnum": 18,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Cosme Velho",
+     "regiao_adm": "BOTAFOGO                ",
+     "codbairro": "019",
+     "codra": 4,
+     "codbnum": 19,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Botafogo",
+     "regiao_adm": "BOTAFOGO                ",
+     "codbairro": "020",
+     "codra": 4,
+     "codbnum": 20,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Humaitá",
+     "regiao_adm": "BOTAFOGO                ",
+     "codbairro": "021",
+     "codra": 4,
+     "codbnum": 21,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Urca",
+     "regiao_adm": "BOTAFOGO                ",
+     "codbairro": "022",
+     "codra": 4,
+     "codbnum": 22,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Leme",
+     "regiao_adm": "COPACABANA              ",
+     "codbairro": "023",
+     "codra": 5,
+     "codbnum": 23,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Copacabana",
+     "regiao_adm": "COPACABANA              ",
+     "codbairro": "024",
+     "codra": 5,
+     "codbnum": 24,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Ipanema",
+     "regiao_adm": "LAGOA                   ",
+     "codbairro": "025",
+     "codra": 6,
+     "codbnum": 25,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Leblon",
+     "regiao_adm": "LAGOA                   ",
+     "codbairro": "026",
+     "codra": 6,
+     "codbnum": 26,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Lagoa",
+     "regiao_adm": "LAGOA                   ",
+     "codbairro": "027",
+     "codra": 6,
+     "codbnum": 27,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Jardim Botânico",
+     "regiao_adm": "LAGOA                   ",
+     "codbairro": "028",
+     "codra": 6,
+     "codbnum": 28,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Gávea",
+     "regiao_adm": "LAGOA                   ",
+     "codbairro": "029",
+     "codra": 6,
+     "codbnum": 29,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Vidigal",
+     "regiao_adm": "LAGOA                   ",
+     "codbairro": "030",
+     "codra": 6,
+     "codbnum": 30,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "São Conrado",
+     "regiao_adm": "LAGOA                   ",
+     "codbairro": "031",
+     "codra": 6,
+     "codbnum": 31,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Praça da Bandeira",
+     "regiao_adm": "TIJUCA                  ",
+     "codbairro": "032",
+     "codra": 8,
+     "codbnum": 32,
+     "area_plane": "2",
+     "rp": "Tijuca",
+     "cod_rp": "2.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Tijuca",
+     "regiao_adm": "TIJUCA                  ",
+     "codbairro": "033",
+     "codra": 8,
+     "codbnum": 33,
+     "area_plane": "2",
+     "rp": "Tijuca",
+     "cod_rp": "2.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Alto da Boa Vista",
+     "regiao_adm": "TIJUCA                  ",
+     "codbairro": "034",
+     "codra": 8,
+     "codbnum": 34,
+     "area_plane": "2",
+     "rp": "Tijuca",
+     "cod_rp": "2.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Maracanã",
+     "regiao_adm": "VILA ISABEL             ",
+     "codbairro": "035",
+     "codra": 9,
+     "codbnum": 35,
+     "area_plane": "2",
+     "rp": "Tijuca",
+     "cod_rp": "2.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Vila Isabel",
+     "regiao_adm": "VILA ISABEL             ",
+     "codbairro": "036",
+     "codra": 9,
+     "codbnum": 36,
+     "area_plane": "2",
+     "rp": "Tijuca",
+     "cod_rp": "2.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Andaraí",
+     "regiao_adm": "VILA ISABEL             ",
+     "codbairro": "037",
+     "codra": 9,
+     "codbnum": 37,
+     "area_plane": "2",
+     "rp": "Tijuca",
+     "cod_rp": "2.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Grajaú",
+     "regiao_adm": "VILA ISABEL             ",
+     "codbairro": "038",
+     "codra": 9,
+     "codbnum": 38,
+     "area_plane": "2",
+     "rp": "Tijuca",
+     "cod_rp": "2.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Manguinhos",
+     "regiao_adm": "RAMOS                   ",
+     "codbairro": "039",
+     "codra": 10,
+     "codbnum": 39,
+     "area_plane": "3",
+     "rp": "Ramos",
+     "cod_rp": "3.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Bonsucesso",
+     "regiao_adm": "RAMOS                   ",
+     "codbairro": "040",
+     "codra": 10,
+     "codbnum": 40,
+     "area_plane": "3",
+     "rp": "Ramos",
+     "cod_rp": "3.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Ramos",
+     "regiao_adm": "RAMOS                   ",
+     "codbairro": "041",
+     "codra": 10,
+     "codbnum": 41,
+     "area_plane": "3",
+     "rp": "Ramos",
+     "cod_rp": "3.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Olaria",
+     "regiao_adm": "RAMOS                   ",
+     "codbairro": "042",
+     "codra": 10,
+     "codbnum": 42,
+     "area_plane": "3",
+     "rp": "Ramos",
+     "cod_rp": "3.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Penha",
+     "regiao_adm": "PENHA                   ",
+     "codbairro": "043",
+     "codra": 11,
+     "codbnum": 43,
+     "area_plane": "3",
+     "rp": "Penha",
+     "cod_rp": "3.5"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Penha Circular",
+     "regiao_adm": "PENHA                   ",
+     "codbairro": "044",
+     "codra": 11,
+     "codbnum": 44,
+     "area_plane": "3",
+     "rp": "Penha",
+     "cod_rp": "3.5"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Brás de Pina",
+     "regiao_adm": "PENHA                   ",
+     "codbairro": "045",
+     "codra": 11,
+     "codbnum": 45,
+     "area_plane": "3",
+     "rp": "Penha",
+     "cod_rp": "3.5"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Cordovil",
+     "regiao_adm": "VIGARIO GERAL           ",
+     "codbairro": "046",
+     "codra": 31,
+     "codbnum": 46,
+     "area_plane": "3",
+     "rp": "Penha",
+     "cod_rp": "3.5"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Parada de Lucas",
+     "regiao_adm": "VIGARIO GERAL           ",
+     "codbairro": "047",
+     "codra": 31,
+     "codbnum": 47,
+     "area_plane": "3",
+     "rp": "Penha",
+     "cod_rp": "3.5"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Vigário Geral",
+     "regiao_adm": "VIGARIO GERAL           ",
+     "codbairro": "048",
+     "codra": 31,
+     "codbnum": 48,
+     "area_plane": "3",
+     "rp": "Penha",
+     "cod_rp": "3.5"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Jardim América",
+     "regiao_adm": "VIGARIO GERAL           ",
+     "codbairro": "049",
+     "codra": 31,
+     "codbnum": 49,
+     "area_plane": "3",
+     "rp": "Penha",
+     "cod_rp": "3.5"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Higienópolis",
+     "regiao_adm": "INHAUMA                 ",
+     "codbairro": "050",
+     "codra": 12,
+     "codbnum": 50,
+     "area_plane": "3",
+     "rp": "Inhaúma",
+     "cod_rp": "3.4"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Jacaré",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "051",
+     "codra": 13,
+     "codbnum": 51,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Maria da Graça",
+     "regiao_adm": "INHAUMA                 ",
+     "codbairro": "052",
+     "codra": 12,
+     "codbnum": 52,
+     "area_plane": "3",
+     "rp": "Inhaúma",
+     "cod_rp": "3.4"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Del Castilho",
+     "regiao_adm": "INHAUMA                 ",
+     "codbairro": "053",
+     "codra": 12,
+     "codbnum": 53,
+     "area_plane": "3",
+     "rp": "Inhaúma",
+     "cod_rp": "3.4"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Inhaúma",
+     "regiao_adm": "INHAUMA                 ",
+     "codbairro": "054",
+     "codra": 12,
+     "codbnum": 54,
+     "area_plane": "3",
+     "rp": "Inhaúma",
+     "cod_rp": "3.4"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Engenho da Rainha",
+     "regiao_adm": "INHAUMA                 ",
+     "codbairro": "055",
+     "codra": 12,
+     "codbnum": 55,
+     "area_plane": "3",
+     "rp": "Inhaúma",
+     "cod_rp": "3.4"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Tomás Coelho",
+     "regiao_adm": "INHAUMA                 ",
+     "codbairro": "056",
+     "codra": 12,
+     "codbnum": 56,
+     "area_plane": "3",
+     "rp": "Inhaúma",
+     "cod_rp": "3.4"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "São Francisco Xavier",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "057",
+     "codra": 13,
+     "codbnum": 57,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Rocha",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "058",
+     "codra": 13,
+     "codbnum": 58,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Riachuelo",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "059",
+     "codra": 13,
+     "codbnum": 59,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Sampaio",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "060",
+     "codra": 13,
+     "codbnum": 60,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Engenho Novo",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "061",
+     "codra": 13,
+     "codbnum": 61,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Lins de Vasconcelos",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "062",
+     "codra": 13,
+     "codbnum": 62,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Méier",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "063",
+     "codra": 13,
+     "codbnum": 63,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Todos os Santos",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "064",
+     "codra": 13,
+     "codbnum": 64,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Cachambi",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "065",
+     "codra": 13,
+     "codbnum": 65,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Engenho de Dentro",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "066",
+     "codra": 13,
+     "codbnum": 66,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Água Santa",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "067",
+     "codra": 13,
+     "codbnum": 67,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Encantado",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "068",
+     "codra": 13,
+     "codbnum": 68,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Piedade",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "069",
+     "codra": 13,
+     "codbnum": 69,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Abolição",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "070",
+     "codra": 13,
+     "codbnum": 70,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Pilares",
+     "regiao_adm": "MEIER                   ",
+     "codbairro": "071",
+     "codra": 13,
+     "codbnum": 71,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Vila Kosmos",
+     "regiao_adm": "IRAJA                   ",
+     "codbairro": "072",
+     "codra": 14,
+     "codbnum": 72,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Vicente de Carvalho",
+     "regiao_adm": "IRAJA                   ",
+     "codbairro": "073",
+     "codra": 14,
+     "codbnum": 73,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Vila da Penha",
+     "regiao_adm": "IRAJA                   ",
+     "codbairro": "074",
+     "codra": 14,
+     "codbnum": 74,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Vista Alegre",
+     "regiao_adm": "IRAJA                   ",
+     "codbairro": "075",
+     "codra": 14,
+     "codbnum": 75,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Irajá",
+     "regiao_adm": "IRAJA                   ",
+     "codbairro": "076",
+     "codra": 14,
+     "codbnum": 76,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Colégio",
+     "regiao_adm": "IRAJA                   ",
+     "codbairro": "077",
+     "codra": 14,
+     "codbnum": 77,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Campinho",
+     "regiao_adm": "MADUREIRA               ",
+     "codbairro": "078",
+     "codra": 15,
+     "codbnum": 78,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Quintino Bocaiúva",
+     "regiao_adm": "MADUREIRA               ",
+     "codbairro": "079",
+     "codra": 15,
+     "codbnum": 79,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Cavalcanti",
+     "regiao_adm": "MADUREIRA               ",
+     "codbairro": "080",
+     "codra": 15,
+     "codbnum": 80,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Engenheiro Leal",
+     "regiao_adm": "MADUREIRA               ",
+     "codbairro": "081",
+     "codra": 15,
+     "codbnum": 81,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Cascadura",
+     "regiao_adm": "MADUREIRA               ",
+     "codbairro": "082",
+     "codra": 15,
+     "codbnum": 82,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Madureira",
+     "regiao_adm": "MADUREIRA               ",
+     "codbairro": "083",
+     "codra": 15,
+     "codbnum": 83,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Vaz Lobo",
+     "regiao_adm": "MADUREIRA               ",
+     "codbairro": "084",
+     "codra": 15,
+     "codbnum": 84,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Turiaçú",
+     "regiao_adm": "MADUREIRA               ",
+     "codbairro": "085",
+     "codra": 15,
+     "codbnum": 85,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Rocha Miranda",
+     "regiao_adm": "MADUREIRA               ",
+     "codbairro": "086",
+     "codra": 15,
+     "codbnum": 86,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Honório Gurgel",
+     "regiao_adm": "MADUREIRA               ",
+     "codbairro": "087",
+     "codra": 15,
+     "codbnum": 87,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Osvaldo Cruz",
+     "regiao_adm": "MADUREIRA               ",
+     "codbairro": "088",
+     "codra": 15,
+     "codbnum": 88,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Bento Ribeiro",
+     "regiao_adm": "MADUREIRA               ",
+     "codbairro": "089",
+     "codra": 15,
+     "codbnum": 89,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Marechal Hermes",
+     "regiao_adm": "MADUREIRA               ",
+     "codbairro": "090",
+     "codra": 15,
+     "codbnum": 90,
+     "area_plane": "3",
+     "rp": "Madureira",
+     "cod_rp": "3.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Ribeira",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "091",
+     "codra": 20,
+     "codbnum": 91,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Zumbi",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "092",
+     "codra": 20,
+     "codbnum": 92,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Cacuia",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "093",
+     "codra": 20,
+     "codbnum": 93,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Pitangueiras",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "094",
+     "codra": 20,
+     "codbnum": 94,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Praia da Bandeira",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "095",
+     "codra": 20,
+     "codbnum": 95,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Cocotá",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "096",
+     "codra": 20,
+     "codbnum": 96,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Bancários",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "097",
+     "codra": 20,
+     "codbnum": 97,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Freguesia (Ilha)",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "098",
+     "codra": 20,
+     "codbnum": 98,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Jardim Guanabara",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "099",
+     "codra": 20,
+     "codbnum": 99,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Jardim Carioca",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "100",
+     "codra": 20,
+     "codbnum": 100,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Tauá",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "101",
+     "codra": 20,
+     "codbnum": 101,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Moneró",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "102",
+     "codra": 20,
+     "codbnum": 102,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Portuguesa",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "103",
+     "codra": 20,
+     "codbnum": 103,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Galeão",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "104",
+     "codra": 20,
+     "codbnum": 104,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Cidade Universitária",
+     "regiao_adm": "ILHA DO GOVERNADOR      ",
+     "codbairro": "105",
+     "codra": 20,
+     "codbnum": 105,
+     "area_plane": "3",
+     "rp": "Ilha do Governador",
+     "cod_rp": "3.7"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Guadalupe",
+     "regiao_adm": "ANCHIETA                ",
+     "codbairro": "106",
+     "codra": 22,
+     "codbnum": 106,
+     "area_plane": "3",
+     "rp": "Pavuna",
+     "cod_rp": "3.6"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Anchieta",
+     "regiao_adm": "ANCHIETA                ",
+     "codbairro": "107",
+     "codra": 22,
+     "codbnum": 107,
+     "area_plane": "3",
+     "rp": "Pavuna",
+     "cod_rp": "3.6"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Parque Anchieta",
+     "regiao_adm": "ANCHIETA                ",
+     "codbairro": "108",
+     "codra": 22,
+     "codbnum": 108,
+     "area_plane": "3",
+     "rp": "Pavuna",
+     "cod_rp": "3.6"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Ricardo de Albuquerque",
+     "regiao_adm": "ANCHIETA                ",
+     "codbairro": "109",
+     "codra": 22,
+     "codbnum": 109,
+     "area_plane": "3",
+     "rp": "Pavuna",
+     "cod_rp": "3.6"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Coelho Neto",
+     "regiao_adm": "PAVUNA                  ",
+     "codbairro": "110",
+     "codra": 25,
+     "codbnum": 110,
+     "area_plane": "3",
+     "rp": "Pavuna",
+     "cod_rp": "3.6"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Acari",
+     "regiao_adm": "PAVUNA                  ",
+     "codbairro": "111",
+     "codra": 25,
+     "codbnum": 111,
+     "area_plane": "3",
+     "rp": "Pavuna",
+     "cod_rp": "3.6"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Barros Filho",
+     "regiao_adm": "PAVUNA                  ",
+     "codbairro": "112",
+     "codra": 25,
+     "codbnum": 112,
+     "area_plane": "3",
+     "rp": "Pavuna",
+     "cod_rp": "3.6"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Costa Barros",
+     "regiao_adm": "PAVUNA                  ",
+     "codbairro": "113",
+     "codra": 25,
+     "codbnum": 113,
+     "area_plane": "3",
+     "rp": "Pavuna",
+     "cod_rp": "3.6"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Pavuna",
+     "regiao_adm": "PAVUNA                  ",
+     "codbairro": "114",
+     "codra": 25,
+     "codbnum": 114,
+     "area_plane": "3",
+     "rp": "Pavuna",
+     "cod_rp": "3.6"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Jacarepaguá",
+     "regiao_adm": "JACAREPAGUA             ",
+     "codbairro": "115",
+     "codra": 16,
+     "codbnum": 115,
+     "area_plane": "4",
+     "rp": "Jacarepaguá",
+     "cod_rp": "4.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Anil",
+     "regiao_adm": "JACAREPAGUA             ",
+     "codbairro": "116",
+     "codra": 16,
+     "codbnum": 116,
+     "area_plane": "4",
+     "rp": "Jacarepaguá",
+     "cod_rp": "4.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Gardênia Azul",
+     "regiao_adm": "JACAREPAGUA             ",
+     "codbairro": "117",
+     "codra": 16,
+     "codbnum": 117,
+     "area_plane": "4",
+     "rp": "Jacarepaguá",
+     "cod_rp": "4.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Cidade de Deus",
+     "regiao_adm": "CIDADE DE DEUS          ",
+     "codbairro": "118",
+     "codra": 34,
+     "codbnum": 118,
+     "area_plane": "4",
+     "rp": "Jacarepaguá",
+     "cod_rp": "4.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Curicica",
+     "regiao_adm": "JACAREPAGUA             ",
+     "codbairro": "119",
+     "codra": 16,
+     "codbnum": 119,
+     "area_plane": "4",
+     "rp": "Jacarepaguá",
+     "cod_rp": "4.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Freguesia (Jacarepaguá)",
+     "regiao_adm": "JACAREPAGUA             ",
+     "codbairro": "120",
+     "codra": 16,
+     "codbnum": 120,
+     "area_plane": "4",
+     "rp": "Jacarepaguá",
+     "cod_rp": "4.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Pechincha",
+     "regiao_adm": "JACAREPAGUA             ",
+     "codbairro": "121",
+     "codra": 16,
+     "codbnum": 121,
+     "area_plane": "4",
+     "rp": "Jacarepaguá",
+     "cod_rp": "4.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Taquara",
+     "regiao_adm": "JACAREPAGUA             ",
+     "codbairro": "122",
+     "codra": 16,
+     "codbnum": 122,
+     "area_plane": "4",
+     "rp": "Jacarepaguá",
+     "cod_rp": "4.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Tanque",
+     "regiao_adm": "JACAREPAGUA             ",
+     "codbairro": "123",
+     "codra": 16,
+     "codbnum": 123,
+     "area_plane": "4",
+     "rp": "Jacarepaguá",
+     "cod_rp": "4.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Praça Seca",
+     "regiao_adm": "JACAREPAGUA             ",
+     "codbairro": "124",
+     "codra": 16,
+     "codbnum": 124,
+     "area_plane": "4",
+     "rp": "Jacarepaguá",
+     "cod_rp": "4.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Vila Valqueire",
+     "regiao_adm": "JACAREPAGUA             ",
+     "codbairro": "125",
+     "codra": 16,
+     "codbnum": 125,
+     "area_plane": "4",
+     "rp": "Jacarepaguá",
+     "cod_rp": "4.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Joá",
+     "regiao_adm": "BARRA DA TIJUCA         ",
+     "codbairro": "126",
+     "codra": 24,
+     "codbnum": 126,
+     "area_plane": "4",
+     "rp": "Barra da Tijuca",
+     "cod_rp": "4.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Itanhangá",
+     "regiao_adm": "BARRA DA TIJUCA         ",
+     "codbairro": "127",
+     "codra": 24,
+     "codbnum": 127,
+     "area_plane": "4",
+     "rp": "Barra da Tijuca",
+     "cod_rp": "4.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Barra da Tijuca",
+     "regiao_adm": "BARRA DA TIJUCA         ",
+     "codbairro": "128",
+     "codra": 24,
+     "codbnum": 128,
+     "area_plane": "4",
+     "rp": "Barra da Tijuca",
+     "cod_rp": "4.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Camorim",
+     "regiao_adm": "BARRA DA TIJUCA         ",
+     "codbairro": "129",
+     "codra": 24,
+     "codbnum": 129,
+     "area_plane": "4",
+     "rp": "Barra da Tijuca",
+     "cod_rp": "4.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Vargem Pequena",
+     "regiao_adm": "BARRA DA TIJUCA         ",
+     "codbairro": "130",
+     "codra": 24,
+     "codbnum": 130,
+     "area_plane": "4",
+     "rp": "Barra da Tijuca",
+     "cod_rp": "4.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Vargem Grande",
+     "regiao_adm": "BARRA DA TIJUCA         ",
+     "codbairro": "131",
+     "codra": 24,
+     "codbnum": 131,
+     "area_plane": "4",
+     "rp": "Barra da Tijuca",
+     "cod_rp": "4.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Recreio dos Bandeirantes",
+     "regiao_adm": "BARRA DA TIJUCA         ",
+     "codbairro": "132",
+     "codra": 24,
+     "codbnum": 132,
+     "area_plane": "4",
+     "rp": "Barra da Tijuca",
+     "cod_rp": "4.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Grumari",
+     "regiao_adm": "BARRA DA TIJUCA         ",
+     "codbairro": "133",
+     "codra": 24,
+     "codbnum": 133,
+     "area_plane": "4",
+     "rp": "Barra da Tijuca",
+     "cod_rp": "4.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Deodoro",
+     "regiao_adm": "REALENGO                ",
+     "codbairro": "134",
+     "codra": 33,
+     "codbnum": 134,
+     "area_plane": "5",
+     "rp": "Bangu",
+     "cod_rp": "5.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Vila Militar",
+     "regiao_adm": "REALENGO                ",
+     "codbairro": "135",
+     "codra": 33,
+     "codbnum": 135,
+     "area_plane": "5",
+     "rp": "Bangu",
+     "cod_rp": "5.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Campo dos Afonsos",
+     "regiao_adm": "REALENGO                ",
+     "codbairro": "136",
+     "codra": 33,
+     "codbnum": 136,
+     "area_plane": "5",
+     "rp": "Bangu",
+     "cod_rp": "5.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Jardim Sulacap",
+     "regiao_adm": "REALENGO                ",
+     "codbairro": "137",
+     "codra": 33,
+     "codbnum": 137,
+     "area_plane": "5",
+     "rp": "Bangu",
+     "cod_rp": "5.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Magalhães Bastos",
+     "regiao_adm": "REALENGO                ",
+     "codbairro": "138",
+     "codra": 33,
+     "codbnum": 138,
+     "area_plane": "5",
+     "rp": "Bangu",
+     "cod_rp": "5.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Realengo",
+     "regiao_adm": "REALENGO                ",
+     "codbairro": "139",
+     "codra": 33,
+     "codbnum": 139,
+     "area_plane": "5",
+     "rp": "Bangu",
+     "cod_rp": "5.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Padre Miguel",
+     "regiao_adm": "BANGU                   ",
+     "codbairro": "140",
+     "codra": 17,
+     "codbnum": 140,
+     "area_plane": "5",
+     "rp": "Bangu",
+     "cod_rp": "5.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Bangu",
+     "regiao_adm": "BANGU                   ",
+     "codbairro": "141",
+     "codra": 17,
+     "codbnum": 141,
+     "area_plane": "5",
+     "rp": "Bangu",
+     "cod_rp": "5.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Senador Camará",
+     "regiao_adm": "BANGU                   ",
+     "codbairro": "142",
+     "codra": 17,
+     "codbnum": 142,
+     "area_plane": "5",
+     "rp": "Bangu",
+     "cod_rp": "5.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Santíssimo",
+     "regiao_adm": "CAMPO GRANDE            ",
+     "codbairro": "143",
+     "codra": 18,
+     "codbnum": 143,
+     "area_plane": "5",
+     "rp": "Campo Grande",
+     "cod_rp": "5.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Campo Grande",
+     "regiao_adm": "CAMPO GRANDE            ",
+     "codbairro": "144",
+     "codra": 18,
+     "codbnum": 144,
+     "area_plane": "5",
+     "rp": "Campo Grande",
+     "cod_rp": "5.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Senador Vasconcelos",
+     "regiao_adm": "CAMPO GRANDE            ",
+     "codbairro": "145",
+     "codra": 18,
+     "codbnum": 145,
+     "area_plane": "5",
+     "rp": "Campo Grande",
+     "cod_rp": "5.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Inhoaíba",
+     "regiao_adm": "CAMPO GRANDE            ",
+     "codbairro": "146",
+     "codra": 18,
+     "codbnum": 146,
+     "area_plane": "5",
+     "rp": "Campo Grande",
+     "cod_rp": "5.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Cosmos",
+     "regiao_adm": "CAMPO GRANDE            ",
+     "codbairro": "147",
+     "codra": 18,
+     "codbnum": 147,
+     "area_plane": "5",
+     "rp": "Campo Grande",
+     "cod_rp": "5.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Paciência",
+     "regiao_adm": "SANTA CRUZ              ",
+     "codbairro": "148",
+     "codra": 19,
+     "codbnum": 148,
+     "area_plane": "5",
+     "rp": "Santa Cruz",
+     "cod_rp": "5.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Santa Cruz",
+     "regiao_adm": "SANTA CRUZ              ",
+     "codbairro": "149",
+     "codra": 19,
+     "codbnum": 149,
+     "area_plane": "5",
+     "rp": "Santa Cruz",
+     "cod_rp": "5.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Sepetiba",
+     "regiao_adm": "SANTA CRUZ              ",
+     "codbairro": "150",
+     "codra": 19,
+     "codbnum": 150,
+     "area_plane": "5",
+     "rp": "Santa Cruz",
+     "cod_rp": "5.3"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Guaratiba",
+     "regiao_adm": "GUARATIBA               ",
+     "codbairro": "151",
+     "codra": 26,
+     "codbnum": 151,
+     "area_plane": "5",
+     "rp": "Guaratiba",
+     "cod_rp": "5.4"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Barra de Guaratiba",
+     "regiao_adm": "GUARATIBA               ",
+     "codbairro": "152",
+     "codra": 26,
+     "codbnum": 152,
+     "area_plane": "5",
+     "rp": "Guaratiba",
+     "cod_rp": "5.4"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Pedra de Guaratiba",
+     "regiao_adm": "GUARATIBA               ",
+     "codbairro": "153",
+     "codra": 26,
+     "codbnum": 153,
+     "area_plane": "5",
+     "rp": "Guaratiba",
+     "cod_rp": "5.4"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Rocinha",
+     "regiao_adm": "ROCINHA                 ",
+     "codbairro": "154",
+     "codra": 27,
+     "codbnum": 154,
+     "area_plane": "2",
+     "rp": "Zona Sul",
+     "cod_rp": "2.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Jacarezinho",
+     "regiao_adm": "JACAREZINHO             ",
+     "codbairro": "155",
+     "codra": 28,
+     "codbnum": 155,
+     "area_plane": "3",
+     "rp": "Méier",
+     "cod_rp": "3.2"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Complexo do Alemão",
+     "regiao_adm": "COMPLEXO DO ALEMÃO      ",
+     "codbairro": "156",
+     "codra": 29,
+     "codbnum": 156,
+     "area_plane": "3",
+     "rp": "Inhaúma",
+     "cod_rp": "3.4"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Maré",
+     "regiao_adm": "COMPLEXO DA MARE        ",
+     "codbairro": "157",
+     "codra": 30,
+     "codbnum": 157,
+     "area_plane": "3",
+     "rp": "Ramos",
+     "cod_rp": "3.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Vasco da Gama",
+     "regiao_adm": "SAO CRISTOVAO           ",
+     "codbairro": "158",
+     "codra": 7,
+     "codbnum": 158,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Parque Colúmbia",
+     "regiao_adm": "PAVUNA                  ",
+     "codbairro": "159",
+     "codra": 25,
+     "codbnum": 159,
+     "area_plane": "3",
+     "rp": "Pavuna",
+     "cod_rp": "3.6"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Gericinó",
+     "regiao_adm": "BANGU                   ",
+     "codbairro": "160",
+     "codra": 17,
+     "codbnum": 160,
+     "area_plane": "5",
+     "rp": "Bangu",
+     "cod_rp": "5.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Lapa",
+     "regiao_adm": "CENTRO",
+     "codbairro": "161",
+     "codra": 2,
+     "codbnum": 161,
+     "area_plane": "1",
+     "rp": "Centro",
+     "cod_rp": "1.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Vila Kennedy",
+     "regiao_adm": "BANGU                   ",
+     "codbairro": "162",
+     "codra": 17,
+     "codbnum": 162,
+     "area_plane": "5",
+     "rp": "Bangu",
+     "cod_rp": "5.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Jabour",
+     "regiao_adm": "BANGU",
+     "codbairro": "163",
+     "codra": 17,
+     "codbnum": 163,
+     "area_plane": "5",
+     "rp": "Bangu",
+     "cod_rp": "5.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Ilha de Guaratiba",
+     "regiao_adm": "GUARATIBA               ",
+     "codbairro": "164",
+     "codra": 26,
+     "codbnum": 164,
+     "area_plane": "5",
+     "rp": "Guaratiba",
+     "cod_rp": "5.4"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Barra Olímpica",
+     "regiao_adm": "JACAREPAGUA             ",
+     "codbairro": "165",
+     "codra": 16,
+     "codbnum": 165,
+     "area_plane": "4",
+     "rp": "Jacarepaguá",
+     "cod_rp": "4.1"
+    }
+   },
+   {
+    "attributes": {
+     "nome": "Argentino",
+     "regiao_adm": "PENHA",
+     "codbairro": "166",
+     "codra": 11,
+     "codbnum": 166,
+     "area_plane": "3",
+     "rp": "Penha",
+     "cod_rp": "3.5"
+    }
+   }
+  ]
+ }
+]

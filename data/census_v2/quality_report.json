@@ -1,0 +1,84 @@
+{
+  "generated_utc": "2026-11-10T06:21:50.831665+00:00",
+  "sectors": {
+    "total_rio": 13782,
+    "with_waste_data": 13474,
+    "without_waste_data_all_zero_occupied": 308,
+    "without_bairro": 0,
+    "ambiguous_ra_assignment": 0,
+    "unassigned": 0,
+    "suppressed_X_by_category": {
+      "Direct": 362,
+      "Container": 2524,
+      "Burned": 596,
+      "Buried": 175,
+      "Dumped": 688,
+      "Other": 634
+    }
+  },
+  "crosswalk": {
+    "method": "geocodigo oficial CD_BAIRRO (IBGE) -> codra (DataRio/IPP)",
+    "ibge_bairros": 162,
+    "matched_by_name": 159,
+    "matched_by_alias": 3,
+    "aliases": {
+      "freguesia (ilha do governador)": "freguesia (ilha)",
+      "oswaldo cruz": "osvaldo cruz",
+      "sao cristovao": "imperial de sao cristovao"
+    },
+    "datario_only_bairros_post2022": [
+      "Argentino (RA 11)",
+      "Barra Olimpica (RA 16)",
+      "Ilha de Guaratiba (RA 26)",
+      "Jabour (RA 17)"
+    ],
+    "spatial_join_needed": false
+  },
+  "municipal_control": {
+    "sidra_total_dppo": 2436971,
+    "sectors_sum": 2431255,
+    "difference": -5716,
+    "difference_pct": -0.2346,
+    "explanation": "supressao de sigilo (X) nos agregados por setor; sem ajuste proporcional (decisao registrada)",
+    "tolerance_justification": "diferenca integralmente atribuivel a supressao; 0.23% do total municipal"
+  },
+  "universes": {
+    "denominator_v2": "HH_occupied = soma das 6 categorias de destino (universo DPPO)",
+    "legacy_denominator_identified_as": "v0002 (total de domicilios de TODAS as especies)",
+    "vacant_excluded_from_rates": true,
+    "occasional_excluded_from_rates": true
+  },
+  "paqueta_ra32": {
+    "paqueta_present_municipal_base": true,
+    "paqueta_HH_occupied": 1542,
+    "paqueta_NoCollection": 0,
+    "ra32_exists_in_official_division": false,
+    "ra32_evidence": "DataRio Limite de Bairros: codra assume 1-31, 33, 34 (33 RAs); numeracao pula 32",
+    "analytical_base_n_ras": 32
+  },
+  "indicators": {
+    "spearman_explicit_vs_nocollection_abs": 0.9862,
+    "spearman_explicit_vs_nocollection_rate": 0.9857,
+    "other_share_municipal": 0.1108
+  },
+  "totals": {
+    "municipal_33ra": {
+      "HH_occupied": 2431255,
+      "HH_collected": 2412317,
+      "ExplicitInadequate": 16840,
+      "NoCollection": 18938,
+      "Pop": 6211223,
+      "Vacant": 388344,
+      "Occasional": 90992,
+      "TotalUnits": 2920214
+    },
+    "analytical_32ra": {
+      "HH_occupied": 2429713,
+      "HH_collected": 2410775,
+      "ExplicitInadequate": 16840,
+      "NoCollection": 18938,
+      "Pop": 6207737
+    },
+    "paqueta_exclusion_effect_HH_occupied": 1542
+  }
+}

@@ -1,0 +1,51 @@
+{
+ "rio_extract_identical_to_fresh_BR_extraction": true,
+ "municipality": "Recife",
+ "ibge_code": "2611606",
+ "sidra_url": "https://apisidra.ibge.gov.br/values/t/6892/n6/2611606/v/381/p/2022/c67/all?formato=json",
+ "tracts_with_waste_data": 2814,
+ "neighbourhoods": 94,
+ "suppressed_cells": 1327,
+ "published_values_1_or_2": 0,
+ "residual_households": 1576,
+ "residual_by_category": {
+  "Direct": 19,
+  "Container": 845,
+  "Burned": 70,
+  "Buried": 19,
+  "Dumped": 401,
+  "Other": 222
+ },
+ "cells_fixed_L_eq_U": 620,
+ "category_feasible_by_sums": true,
+ "feasible": true,
+ "units_certified": 94,
+ "units_excluded_zero_households_or_no_vulnerability": 0,
+ "anchors": "Q05/Q95 of published-subtotal rates and of illiteracy (no balanced scenario computed)",
+ "directed_comparisons": 8742,
+ "classification_counts": {
+  "dominance_certified": 4336,
+  "nondominance_demonstrated_by_witness": 4336,
+  "incomparability_by_feasible_reversal": 68,
+  "equality_certified": 2
+ },
+ "inconclusive": 0,
+ "nondominated_units": [
+  "Ilha Joana Bezerra",
+  "Cabanga"
+ ],
+ "rank_intervals_attained_both_ends": 94,
+ "mean_rank_interval_width": 0.723404255319149,
+ "robust_top5": [
+  "Ilha Joana Bezerra",
+  "Cabanga",
+  "Passarinho",
+  "Guabiraba",
+  "Nova Descoberta"
+ ],
+ "lp_calls": 526,
+ "time_extremes_s": 98.19056840000121,
+ "time_dominance_s": 4.571896100000231,
+ "time_ranks_s": 7.770858699999735,
+ "total_time_s": 282.00597050000033
+}

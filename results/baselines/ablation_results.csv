@@ -1,0 +1,7 @@
+comparison,reference,compared,spearman,kendall_tau_b,jaccard_top5,jaccard_top10,mean_abs_rank_shift,max_abs_rank_shift,n_changed
+"legacy denominator/specification -> corrected published data, S0",A_legacy_original_SAW (thesis v0; all-dwellings denominator),A0_published_data + S0/N0 SAW,1.0,1.0,1.0,1.0,0.0,0,0
+data quality only (published -> reconciled point),A0_published_data + S0/N0 SAW,A1_point_reconciliation + S0/N0 SAW,0.9978005865102637,0.9879032258064518,1.0,1.0,0.1875,3,4
+"index specification only (4 criteria -> rate+vulnerability, both N0)",A1_point_reconciliation + S0/N0 SAW,"A1b_point_reconciliation + S3/N0 (2 criteria, sample min-max)",0.720307917888563,0.5846774193548389,0.42857142857142855,0.5384615384615384,4.875,17,30
+normalisation only (N0 -> N3 fixed anchors),"A1b_point_reconciliation + S3/N0 (2 criteria, sample min-max)",A3_point_reconciliation + TCUS (S3/N3),0.9768123952674121,0.8819378859473458,0.6666666666666666,0.8181818181818182,1.40625,4,20
+data quality only under TCUS,A3p_published_data + TCUS (S3/N3),A3_point_reconciliation + TCUS (S3/N3),0.9992667277726859,0.991919191919192,1.0,1.0,0.125,1,4
+A0 -> A3 (all changes),A0_published_data + S0/N0 SAW,A3_point_reconciliation + TCUS (S3/N3),0.704610029537987,0.5630678951471613,0.42857142857142855,0.42857142857142855,5.40625,17,31

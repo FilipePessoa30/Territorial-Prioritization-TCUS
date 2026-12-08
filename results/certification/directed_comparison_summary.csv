@@ -1,0 +1,9 @@
+setting,pair_class,unordered_pairs,directed_classes,directed_comparisons,directed_equals_2x_unordered,inconclusive_directed
+fixed_vulnerability,dominance,488,dominance_certified=488; nondominance_demonstrated_by_witness=488,976,True,0
+fixed_vulnerability,equality,1,equality_certified=2,2,True,0
+fixed_vulnerability,incomparability,7,incomparability_by_feasible_reversal=14,14,True,0
+fixed_vulnerability,TOTAL,496,,992,True,0
+vulnerability_box_0.005,dominance,475,dominance_certified=475; nondominance_demonstrated_by_witness=475,950,True,0
+vulnerability_box_0.005,equality,1,equality_certified=2,2,True,0
+vulnerability_box_0.005,incomparability,20,incomparability_by_feasible_reversal=40,40,True,0
+vulnerability_box_0.005,TOTAL,496,,992,True,0

@@ -1,0 +1,6 @@
+hypothesis,feasible,cells,cells_fixed_L_eq_U,fixed_dominance,fixed_equalities,fixed_incomparable_directed,fixed_inconclusive,fixed_nondominated,fixed_robust_top3,fixed_robust_top5,fixed_robust_top10_size,fixed_mean_rank_width,fixed_all_attained,box_dominance,box_equalities,box_incomparable_directed,box_inconclusive,box_nondominated,box_robust_top3,box_robust_top5,box_robust_top10_size,box_mean_rank_width,box_all_attained,runtime_s
+H0_canonical,True,4979,2738,488,2,14,0,28,26;27;28,7;19;26;27;28,10,0.4375,True,475,2,40,0,28,26;27;28,7;19;26;27;28,10,1.25,True,128.0
+H1_no_partial_floor,True,4979,318,477,0,38,0,28,26;27;28,7;19;26;27;28,10,1.21875,True,471,0,50,0,28,26;27;28,7;19;26;27;28,10,1.59375,True,119.0
+H2_partial_upper_4,True,4979,2738,488,2,14,0,28,26;27;28,7;19;26;27;28,10,0.4375,True,474,2,42,0,28,26;27;28,7;19;26;27;28,10,1.3125,True,87.8
+H3_full_row_cap_4,True,4979,2738,489,2,12,0,28,26;27;28,7;19;26;27;28,10,0.375,True,476,2,38,0,28,26;27;28,7;19;26;27;28,10,1.1875,True,74.8
+H4_no_tract_coupling,True,4979,2738,485,0,22,0,28,26;27;28,7;26;27;28,10,0.71875,True,470,0,52,0,28,26;27;28,26;27;28,10,1.65625,True,79.4

@@ -1,0 +1,6 @@
+chain,init,seed,samples,burn_in,thin,acceptance_A,acceptance_B,duplicates,unique,time_s
+canonical_seed42,balanced,42,10000,1000000,2000,0.0757,0.0284,0,10000,
+independent_balanced,balanced,101,2000,200000,1000,0.07515757835278458,0.028651787021019552,0,2000,17.8
+independent_max_noc_vertex,max_noc_vertex,102,2000,200000,1000,0.07524823423818301,0.02815056896412268,0,2000,16.5
+independent_min_noc_vertex,min_noc_vertex,103,2000,200000,1000,0.07483284470807482,0.0287479260892293,0,2000,17.7
+independent_random_cost_vertex,random_cost_vertex,104,2000,200000,1000,0.07534433110981194,0.028401994093463116,0,2000,17.5

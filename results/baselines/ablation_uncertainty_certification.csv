@@ -1,0 +1,4 @@
+configuration,mean_rank_width_sampled,regions_with_rank_change,robust_top10_sampled,observed_dominance_relations,certified_dominance,certified_rank_intervals
+A2_coupled_set + intervals (sampled) + S0/N0 (fixed anchors not used; sample min-max per allocation),0.125,4,10,494.0,,
+A3_coupled_set + intervals (sampled) + TCUS,0.25,7,10,491.0,,
+A4_full framework: coupled set + TCUS + exact certification,0.4375,11,10,,488.0,32.0

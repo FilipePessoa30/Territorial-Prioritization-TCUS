@@ -1,0 +1,7 @@
+check,n,passed,failed,note
+"region count bounds: HiGHS LP (exact dual) vs network simplex (networkx, integer) vs CBC (B&B)",132,132.0,0.0,
+dual certificates (rational Lagrangian bound proves optimality),132,132.0,0.0,
+certified_dominance_vs_10000_samples,488,488.0,0.0,
+certified_equality_vs_samples,2,2.0,0.0,
+directed_reversals_found_by_samples_alone,992,,,499 reversals found by samples (exact procedure: 502)
+brute-force enumeration on artificial instances (tests/article1/test_exact_certification.py),29,29.0,0.0,"bounds, rate extremes, dominance/equality/incomparability, rank intervals, ties, infeasibility, near-ties, nonlinear transforms, weight intervals"

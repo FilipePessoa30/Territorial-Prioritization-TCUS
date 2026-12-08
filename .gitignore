@@ -1,0 +1,28 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+# downloads and local work (see data/README.md)
+data/external/
+# execution logs written by the experiment scripts (not results)
+*.log
+results/**/run_log.txt
+results/**/*_log.txt
+results/run_registry.jsonl
+results/local_preparation_report.json
+data/ibge_2022/*_local.json
+# inputs not distributed (provenance/not_distributed.json); IBGE files are obtained with 'reproduce.py fetch'; never redistribute
+data/census_v2/feasible_balanced.csv
+data/census_v2/suppressed_cells_inventory.csv
+data/census_v2/suppression_bounds_by_ra.csv
+data/census_v2/suppression_model.npz
+data/mcdm_v2/base_mcdm_v2.csv
+data/datario/484_2022.csv
+data/ibge_2022/dicionario_agregados_setores_20260520.xlsx
+data/ibge_2022/dicionario_malha_agregados.xlsx
+data/ibge_2022/sectors_rio_basico.csv
+data/ibge_2022/sectors_rio_domicilio2_lixo.csv
+data/ibge_2022/sectors_rio_malha_atributos.csv
+data/ibge_2022/sidra_6892_metadata_raw.json
+data/ibge_2022/sidra_6892_rio_processed.csv
+data/ibge_2022/sidra_6892_rio_raw.json

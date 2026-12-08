@@ -1,0 +1,16 @@
+\begin{table}[t]\centering
+\caption{Solver calls by strategy.}
+\label{tab:tabS5_solver_calls}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+strategy & solver\_calls\_total & solver\_calls\_rate\_extremes & solver\_calls\_pairwise & pairs\_by\_marginal\_bounds & pairs\_needing\_lp & inconclusive & classification\_counts & identical\_to\_hybrid \\
+\midrule
+bounds\_only & 192 & 192.000 & 0.000 & 0.000 & 0.000 & 502.000 & {"inconclusive": 502, "dominance\_candidate\_without\_strict\_witness": 488, "weak\_or\_equality": 2} & False \\
+hybrid & 197 & 192.000 & 5.000 & 490.000 & 2.000 & 0.000 & {"dominance\_certified": 488, "nondominance\_demonstrated\_by\_witness": 488, "incomparability\_by\_feasible\_reversal": 14, "equality\_certified": 2} & True \\
+direct & 1248 & 192.000 & 1056.000 & 490.000 & 2.000 & 0.000 & {"dominance\_certified": 488, "nondominance\_demonstrated\_by\_witness": 488, "incomparability\_by\_feasible\_reversal": 14, "equality\_certified": 2} & True \\
+weight\_sweep\_21\_without\_reuse & 4146 &  &  &  &  &  &  &  \\
+weight\_sweep\_21\_with\_reuse & 258 &  &  &  &  &  &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}

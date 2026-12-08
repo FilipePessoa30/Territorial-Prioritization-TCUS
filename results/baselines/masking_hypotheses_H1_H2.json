@@ -1,0 +1,109 @@
+{
+ "H1_min_coverage_B5": 1.0,
+ "H2_total_false_certifications_B5": 0,
+ "B3_total_false_certifications": 0,
+ "runs_completed": 450,
+ "runs_with_errors": 0,
+ "runs_errored_then_rerun_successfully": [
+  "MAR_tract|0.3|6",
+  "MCAR|0.3|17"
+ ],
+ "B4_runs_stopped_at_time_limit_feasible_incumbent": [
+  "MAR_tract|0.3|2",
+  "MAR_tract|0.3|3",
+  "MAR_tract|0.3|5",
+  "MAR_tract|0.3|7",
+  "MCAR|0.3|1",
+  "MCAR|0.3|10",
+  "MCAR|0.3|11",
+  "MCAR|0.3|3",
+  "MCAR|0.3|4",
+  "MCAR|0.3|5",
+  "MCAR|0.3|6",
+  "MCAR|0.3|7",
+  "MCAR|0.3|8",
+  "MCAR|0.3|9",
+  "MNAR_size|0.3|17"
+ ],
+ "runs_structurally_infeasible": 30,
+ "infeasible_configurations": [
+  "RULE_k|0.3"
+ ],
+ "seeds_per_configuration": [
+  {
+   "mechanism": "MAR_tract",
+   "level": 0.05,
+   "n_seeds": 30
+  },
+  {
+   "mechanism": "MAR_tract",
+   "level": 0.1,
+   "n_seeds": 30
+  },
+  {
+   "mechanism": "MAR_tract",
+   "level": 0.2,
+   "n_seeds": 30
+  },
+  {
+   "mechanism": "MAR_tract",
+   "level": 0.3,
+   "n_seeds": 30
+  },
+  {
+   "mechanism": "MCAR",
+   "level": 0.05,
+   "n_seeds": 30
+  },
+  {
+   "mechanism": "MCAR",
+   "level": 0.1,
+   "n_seeds": 30
+  },
+  {
+   "mechanism": "MCAR",
+   "level": 0.2,
+   "n_seeds": 30
+  },
+  {
+   "mechanism": "MCAR",
+   "level": 0.3,
+   "n_seeds": 30
+  },
+  {
+   "mechanism": "MNAR_size",
+   "level": 0.05,
+   "n_seeds": 30
+  },
+  {
+   "mechanism": "MNAR_size",
+   "level": 0.1,
+   "n_seeds": 30
+  },
+  {
+   "mechanism": "MNAR_size",
+   "level": 0.2,
+   "n_seeds": 30
+  },
+  {
+   "mechanism": "MNAR_size",
+   "level": 0.3,
+   "n_seeds": 30
+  },
+  {
+   "mechanism": "RULE_k",
+   "level": 0.05,
+   "n_seeds": 30
+  },
+  {
+   "mechanism": "RULE_k",
+   "level": 0.1,
+   "n_seeds": 30
+  },
+  {
+   "mechanism": "RULE_k",
+   "level": 0.2,
+   "n_seeds": 30
+  }
+ ]
+}

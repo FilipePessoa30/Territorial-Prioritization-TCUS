@@ -1,0 +1,82 @@
+{
+  "generated_utc": "2026-11-10T06:21:59.462477+00:00",
+  "seed": 42,
+  "n_samples": 10000,
+  "rule": {
+    "source": "IBGE, Nota metodologica n. 06 (Agregados por Setores, 2024), p. 28",
+    "partial_row": "frequencia 1 ou 2 -> x; limites [1, min(2, residuo da linha)]",
+    "full_row": "setor com menos de 5 domicilios particulares permanentes; limites [0, residuo da linha]",
+    "sector_total": "soma das celulas suprimidas do setor <= v0007 - publicado (folga = domicilios improvisados ocupados)",
+    "complementary_suppression": "nao prevista na Nota 06; 3.561 linhas com um unico X confirmam ausencia de supressao complementar sistematica"
+  },
+  "duplicates_removed_info": {
+    "n_duplicates": 0,
+    "n_unique": 10000,
+    "feasible_space_small": false
+  },
+  "cells": {
+    "total_suppressed": 4979,
+    "by_category": {
+      "Direct": 362,
+      "Container": 2524,
+      "Burned": 596,
+      "Buried": 175,
+      "Dumped": 688,
+      "Other": 634
+    },
+    "full_row_X": 618,
+    "partial_row_X": 4361,
+    "determined_exactly_L_eq_U": 2738
+  },
+  "residuals": {
+    "Direct": 437,
+    "Container": 3210,
+    "Burned": 607,
+    "Buried": 78,
+    "Dumped": 752,
+    "Other": 632
+  },
+  "residual_total": 5716,
+  "improvised_occupied_in_X_rows": 742,
+  "feasibility": "conjunto acoplado (celulas, setores, categorias) factivel (MILP HiGHS, status 0)",
+  "ra_bounds_method": "MILP exato por RA e indicador (min e max)",
+  "published_in_identified_set": {
+    "NoCollection": 0,
+    "ExplicitInadequate": 0
+  },
+  "balanced_method": "alocacao factivel inteira que minimiza a distancia L1 ao alvo L + theta_c (U - L), theta_c = (R_c - soma L)/(soma U - soma L)",
+  "balanced_l1_distance": 1015.6645,
+  "sampling_method": "MCMC (Metropolis, propostas simetricas, alvo uniforme sobre os pontos inteiros factiveis); movimentos A e B restritos as celulas livres (L < U); burn-in 1000000, desbaste 2000; irredutibilidade nao demonstrada; rotulado como ANALISE DE SENSIBILIDADE sobre o conjunto factivel, nao imputacao probabilistica",
+  "acceptance": {
+    "A": 0.0757,
+    "B": 0.0284
+  },
+  "all_samples_feasible": true,
+  "indicator_correlation_by_scenario": {
+    "published": {
+      "spearman": 0.9862,
+      "kendall": 0.9384
+    },
+    "lower": {
+      "spearman": 0.9858,
+      "kendall": 0.9304
+    },
+    "upper": {
+      "spearman": 0.9847,
+      "kendall": 0.9223
+    },
+    "balanced": {
+      "spearman": 0.9843,
+      "kendall": 0.9223
+    }
+  },
+  "balanced_vs_published_rank_shifts_NoCollection": {
+    "max": 3,
+    "n_ras_shifted": 11
+  },
+  "notes": [
+    "valores publicados fixos; nenhum ajuste proporcional",
+    "taxas com limites conservadores (num/den separados)",
+    "cenario publicado (X=0) fora do conjunto identificado nas RAs com limite inferior positivo"
+  ]
+}

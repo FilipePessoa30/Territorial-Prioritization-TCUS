@@ -1,0 +1,37 @@
+# English translation of the frozen record config/mcdm_v2.yaml (kept byte-identical in its original
+# Portuguese wording because it is part of provenance/snapshot_sha256.json). Not read by code or tests.
+# MCDM v2 stage: specifications on the corrected census base.
+# Historical configuration of the legacy census/MCDM pipeline (tools/mcdm_v2.py); the
+# script does not read this file, the tests check it. Does not modify the legacy baseline (v1).
+# The certified procedure of the article is in src/tcus and experiments/certification.
+config_version: mcdm_v2
+base: data/mcdm_v2/base_mcdm_v2.csv
+point_scenario: PublishedLowerBound   # labelled point reference; NOT the true position. Note: tools/mcdm_v2.py uses FeasibleBalanced as the reference scenario (see its part 1)
+normalization_reference: minmax       # comparability with the legacy ranking; sensitivity reported
+
+criteria_pool:
+  Population:             {source: v0001,            provenance: observed,  role: descriptive_or_criterion}
+  HH_occupied:            {source: sum_of_6_categories, provenance: derived, role: denominator}
+  NoCollection:           {source: "Burned+Buried+Dumped+Other", provenance: derived, role: main}
+  NoCollectionRate:       {source: "NoCollection/HH_occupied",   provenance: derived, role: main}
+  ExplicitInadequate:     {source: "Burned+Buried+Dumped",       provenance: derived, role: sensitivity}
+  ExplicitInadequateRate: {source: "ExplicitInadequate/HH_occupied", provenance: derived, role: sensitivity}
+  Vulnerability:          {source: "1 - IPS_2024/100",           provenance: derived, role: criterion}
+
+specifications:
+  S0_legacy_corrected:
+    criteria: {NoCollectionRate: 0.25, Vulnerability: 0.25, Population: 0.25, NoCollection: 0.25}
+    purpose: "isolate the effect of the census correction; NOT recommended by default"
+  S1_nonredundant3:
+    criteria: {NoCollectionRate: 0.3333333333, Vulnerability: 0.3333333333, NoCollection: 0.3333333334}
+    purpose: "simple alternative without Population (scale already represented by NoCollection)"
+  S2_hierarchical_need:
+    criteria: {NoCollectionRate: 0.25, NoCollection: 0.25, Vulnerability: 0.50}
+    purpose: "Need dimension (0.50 = rate 0.25 + quantity 0.25) + Vulnerability (0.50)"
+  S3_intensity_vulnerability:
+    criteria: {NoCollectionRate: 0.50, Vulnerability: 0.50}
+    purpose: "intensity + vulnerability (the TCUS); magnitude and population enter later as demand or benefit"
+
+sensitivity_rule: "each spec has a *_E variant replacing NoCollection* by ExplicitInadequate*; the two indicators NEVER appear together in the same index"
+fahp_v2: "NOT generated: without a new elicitation there is no judgement matrix; the legacy FAHP is cited only as a historical baseline (v1)"
+paqueta: "outside the analytical base (32 regions); kept in the municipal control of census_v2"

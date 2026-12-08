@@ -1,0 +1,20 @@
+{
+ "description": "SHA-256 (line endings normalised to LF) of the frozen certification results. Checked by tests/method/test_certification_provenance.py (scenario 11).",
+ "files": {
+  "results/certification/dominance_certificates_raw.csv": "c68ee81b24ce38c76f64a6cb3e63be5c2ab7c2c6ce360b15b2fa940120318a9a",
+  "results/certification/dominance_certificates.csv": "082b955856fd1e11bf1daa4d985879e8d778f7313085e86500ee4f77e46b3c0b",
+  "results/certification/rank_certificates.csv": "155254de1f3ad24b95607aac9417f6cd057bfcf8c6451ce2b8106626835a54c1",
+  "results/certification/region_exact_bounds.csv": "44490f29dfb6132b10cafaabd0999f468ea3ad1137c7453f1800f46670058aff",
+  "results/certification/pairwise_classification.csv": "21860d0be1de9d3243882f97c41159fbf53a471a9e241a5f1abefa8542622320",
+  "results/certification/directed_comparison_summary.csv": "f3da1d1f9db5c44c44be1b30a970b1b0e9857b8789e5f1bb9b6e195c059f57aa",
+  "results/certification/independent_verification.csv": "dc033aa4f71c153151187c80dd4e48f0924d9d5f938f5be81ad8ffc98256afb1",
+  "results/certification/independent_verification_bounds.csv": "4f4e62ae5a86a3de245e1d5b0b893e79399126d4bbf24c14a6195f2c6c2d80cf",
+  "results/certification/independent_verification_samples.csv": "5fc5ccadafdf1b5ba1217e6080bcd31ff0d8bfdf75f1d2bd863330394da819ca",
+  "results/certification/dominance_comparison.csv": "66fa0031781616f9a73f6dd09aa83c937d016547cdeb30329965e65075b4c3e2",
+  "results/certification/dominance_change_decomposition.csv": "06a3028bbe7900c5bb0a041177ac7c68531a2673473c1861e44abe721c01a52e",
+  "results/certification/summary.json": "878703f593812fb6be852dd650f15b5930319c7ffaf5e0ebd6cd61fd12589324",
+  "results/certification/solver_diagnostics.csv": "713eb9af70a8935d9456c6aaf9e2fb5464ce809bbf385745db3bed3b1d9d2c6f",
+  "results/certification/suppression_hypothesis_sensitivity.csv": "1ce8597ca01c62281d11b2a6c6f20d6dd6bdf22df61b51cdfd052fecfd087c99",
+  "results/certification/suppression_hypothesis_region_detail.csv": "c1b5d7f7a392c5b8551158e6db87b7b55308b30547be4d9579e813958ffd9c8f"
+ }
+}

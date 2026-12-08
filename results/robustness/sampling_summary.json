@@ -1,0 +1,10 @@
+{
+ "regions_rhat_gt_1.1": 0,
+ "regions_rhat_gt_1.01": 2,
+ "max_rhat": 1.059173805932623,
+ "median_canonical_range_coverage": 0.8321678321678322,
+ "min_canonical_range_coverage": 0.30303030303030304,
+ "regions_canonical_reaching_both_exact_extremes": 11,
+ "median_canonical_ess": 1270.3905792958367,
+ "min_canonical_ess": 106.43982335224366
+}

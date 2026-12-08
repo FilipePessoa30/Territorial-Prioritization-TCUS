@@ -1,0 +1,36 @@
+# Configuração da base censitária corrigida (Fase 1). NÃO altera baseline_v1.
+config_version: census_corrected_v2
+description: >
+  Base por RA com universos estatísticos corretos (denominador = DPPO via soma
+  das 6 categorias de destino), crosswalk setor→bairro→RA por geocódigo
+  oficial, e dois indicadores mantidos em paralelo (sem decisão silenciosa).
+
+inputs:
+  variables: config/census_variables_v2.yaml
+  crosswalk: config/spatial_crosswalk_v2.yaml
+  sources: config/source_registry_v2.yaml
+
+outputs_dir: Data/Corrected/census_v2
+
+bases:
+  municipal: {file: census_v2_municipal_by_ra.csv, n_ras: 33, includes_paqueta: true, provenance_class: derived}
+  analytical: {file: census_v2_analytical_by_ra.csv, n_ras: 32, excludes: [21], exclusion_rule: "regra legada preservada (IPS 2024 ausente p/ RA 21); revisável em fase futura", provenance_class: derived}
+
+indicators:      # DOIS indicadores mantidos; decisão de índice principal PENDENTE de aprovação
+  ExplicitInadequate: {formula: "Burned+Buried+Dumped", provenance_class: derived,
+                       recommendation: principal_proposto}
+  NoCollection: {formula: "Burned+Buried+Dumped+Other", provenance_class: derived,
+                 recommendation: sensibilidade_proposta, legacy_equivalent: HhNoColl}
+  denominators: "taxas SEMPRE sobre HH_occupied (DPPO); vagos/uso ocasional NUNCA no denominador"
+
+tolerances:
+  municipal_control_abs: 5716          # supressão X documentada (0.2346%)
+  municipal_control_note: "diferença = sigilo estatístico; proibido ajuste proporcional"
+  ra_vs_sector_abs: 0                  # agregação por RA deve fechar exata com setores
+  max_unassigned_sector_fraction: 0.001
+
+paqueta_ra32:
+  paqueta_in_municipal: true
+  paqueta_in_analytical: false
+  ra32: "inexistente na divisão oficial vigente (DataRio codra: 1-31,33,34)"
+  cost_denominator_note: "Paquetá NÃO deve entrar silenciosamente em denominadores da base analítica (correção da prática legada, a aplicar na fase de custos)"

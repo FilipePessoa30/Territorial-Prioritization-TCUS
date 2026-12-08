@@ -1,0 +1,33 @@
+# MCDM v2 (Fase 2) — especificações sobre a base censitária corrigida.
+# NÃO altera baseline_v1, custos, MILP, cenários ou outputs do paper.
+config_version: mcdm_v2
+base: Data/Corrected/mcdm_v2/base_mcdm_v2.csv
+point_scenario: PublishedLowerBound   # referência pontual, rotulada; NÃO é posição verdadeira
+normalization_reference: minmax       # comparabilidade com o legado; sensibilidade reportada
+
+criteria_pool:
+  Population:             {source: v0001,            provenance: observed,  role: descritiva_ou_criterio}
+  HH_occupied:            {source: soma_6_categorias, provenance: derived,  role: denominador}
+  NoCollection:           {source: "Burned+Buried+Dumped+Other", provenance: derived, role: principal}
+  NoCollectionRate:       {source: "NoCollection/HH_occupied",   provenance: derived, role: principal}
+  ExplicitInadequate:     {source: "Burned+Buried+Dumped",       provenance: derived, role: sensibilidade}
+  ExplicitInadequateRate: {source: "ExplicitInadequate/HH_occupied", provenance: derived, role: sensibilidade}
+  Vulnerability:          {source: "1 - IPS_2024/100",           provenance: derived, role: criterio}
+
+specifications:
+  S0_legacy_corrected:
+    criteria: {NoCollectionRate: 0.25, Vulnerability: 0.25, Population: 0.25, NoCollection: 0.25}
+    purpose: "medir isoladamente o efeito da correção censitária; NÃO recomendada automaticamente"
+  S1_nonredundant3:
+    criteria: {NoCollectionRate: 0.3333333333, Vulnerability: 0.3333333333, NoCollection: 0.3333333334}
+    purpose: "alternativa simples sem Population (escala já representada por NoCollection)"
+  S2_hierarchical_need:
+    criteria: {NoCollectionRate: 0.25, NoCollection: 0.25, Vulnerability: 0.50}
+    purpose: "dimensão Need (0.50 = taxa 0.25 + quantidade 0.25) + Vulnerability (0.50)"
+  S3_intensity_vulnerability:
+    criteria: {NoCollectionRate: 0.50, Vulnerability: 0.50}
+    purpose: "intensidade + vulnerabilidade; magnitude/população entram depois na otimização como demanda/benefício"
+
+sensitivity_rule: "cada spec tem variante *_E trocando NoCollection*→ExplicitInadequate*; os dois indicadores NUNCA aparecem simultaneamente no mesmo índice"
+fahp_v2: "NÃO gerado — sem nova elicitação não há matriz de julgamentos; FAHP legado citado apenas como baseline histórico do baseline_v1"
+paqueta: "fora da base analítica (32 RAs); preservada no controle municipal census_v2"

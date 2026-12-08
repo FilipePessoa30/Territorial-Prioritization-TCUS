@@ -1,0 +1,9 @@
+method_id,method,municipal_total_deviation_33RA,regions_outside_identified_set,kendall_tau_b,interval_dominance_relations_conservative,mean_rank_interval_width_conservative,time_s
+B0 zero substitution,B0_zero,-5716.0,32.0,0.991919191919192,,,0.003
+B1 complete case,B1_complete_case,-736375.0,32.0,0.9676767676767676,,,0.002
+B2 raking,B2_raking,9.313225746154783e-10,31.0,0.987878787878788,,,0.003
+B4 point reconciliation,B4_point_reconciliation,0.0,0.0,1.0,,,1.562
+B3 independent intervals,B3_independent_intervals,,,,481.0,0.96875,0.006
+B3c category totals only,B3c_category_totals_only,,,,484.0,0.78125,5.741
+B5-conservative (interval dominance),B5_coupled_set,,,,488.0,0.4375,7.23
+B5-full (P1 exact certification),B5_coupled_certified_exact (P1),,,,,,

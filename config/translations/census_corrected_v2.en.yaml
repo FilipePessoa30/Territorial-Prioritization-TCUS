@@ -1,0 +1,41 @@
+# English translation of the frozen record config/census_corrected_v2.yaml (kept byte-identical in its original
+# Portuguese wording because it is part of provenance/snapshot_sha256.json). Not read by code or tests.
+# Configuration of the corrected census base (tools/build_census_v2.py). Does not modify the legacy baseline (v1).
+# Historical configuration: the script does not read this file, the tests check it.
+config_version: census_corrected_v2
+description: >
+  Base by administrative region with the correct statistical universes (denominator =
+  DPPO, the sum of the 6 waste-destination categories), tract -> neighbourhood -> region
+  crosswalk by official geocode, and two indicators kept in parallel (no silent decision).
+
+inputs:
+  variables: config/census_variables_v2.yaml
+  crosswalk: config/spatial_crosswalk_v2.yaml   # not included (upstream file; the crosswalk is documented in data/census_v2/sector_to_ra_crosswalk.csv)
+  sources: config/source_registry_v2.yaml       # not included (upstream file; see data/README.md)
+
+outputs_dir: data/census_v2
+
+bases:
+  municipal: {file: census_v2_municipal_by_ra.csv, n_ras: 33, includes_paqueta: true, provenance_class: derived}
+  analytical: {file: census_v2_analytical_by_ra.csv, n_ras: 32, excludes: [21], exclusion_rule: "legacy rule kept (no 2024 SPI for region 21, Paqueta)", provenance_class: derived}
+
+indicators:      # TWO indicators kept; main-index decision was pending at this stage.
+                 # Later decision (config/mcdm_v2_final.yaml): NoCollection is the TCUS indicator,
+                 # ExplicitInadequate the sensitivity indicator.
+  ExplicitInadequate: {formula: "Burned+Buried+Dumped", provenance_class: derived,
+                       recommendation: proposed_main}
+  NoCollection: {formula: "Burned+Buried+Dumped+Other", provenance_class: derived,
+                 recommendation: proposed_sensitivity, legacy_equivalent: HhNoColl}
+  denominators: "rates ALWAYS over HH_occupied (DPPO); vacant and occasional-use units NEVER in the denominator"
+
+tolerances:
+  municipal_control_abs: 5716          # documented X suppression (0.2346%)
+  municipal_control_note: "difference = statistical disclosure control; proportional adjustment not allowed"
+  ra_vs_sector_abs: 0                  # region aggregation must match the tracts exactly
+  max_unassigned_sector_fraction: 0.001
+
+paqueta_ra32:
+  paqueta_in_municipal: true
+  paqueta_in_analytical: false
+  ra32: "does not exist in the current official division (DataRio codra: 1-31, 33, 34)"
+  cost_denominator_note: "Paqueta must not enter the analytical denominators silently (correction of the legacy practice)"

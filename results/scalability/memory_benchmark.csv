@@ -1,0 +1,25 @@
+experiment,rep,stage,peak_process_rss_mb,process_rss_mb
+S1_stages,0,read_tract_tables,110.7734375,110.64453125
+S1_stages,0,build_coupled_set (reconciliation),102.2578125,110.64453125
+S1_stages,0,region_count_bounds (indicators),113.125,110.64453125
+S1_stages,0,exact_rate_extremes,114.15234375,110.64453125
+S1_stages,0,tcus_score_bounds,106.11328125,110.64453125
+S1_stages,0,dominance_certification,112.3828125,110.64453125
+S1_stages,0,rank_interval_certification,112.734375,110.64453125
+S1_stages,0,balanced_point_reconciliation (MILP),146.55859375,110.64453125
+S1_stages,1,read_tract_tables,128.375,113.51171875
+S1_stages,1,build_coupled_set (reconciliation),124.203125,113.51171875
+S1_stages,1,region_count_bounds (indicators),125.48046875,113.51171875
+S1_stages,1,exact_rate_extremes,120.02734375,113.51171875
+S1_stages,1,tcus_score_bounds,119.37109375,113.51171875
+S1_stages,1,dominance_certification,119.375,113.51171875
+S1_stages,1,rank_interval_certification,119.3828125,113.51171875
+S1_stages,1,balanced_point_reconciliation (MILP),150.17578125,113.51171875
+S1_stages,2,read_tract_tables,128.125,113.23828125
+S1_stages,2,build_coupled_set (reconciliation),123.23046875,113.23828125
+S1_stages,2,region_count_bounds (indicators),124.7265625,113.23828125
+S1_stages,2,exact_rate_extremes,121.16796875,113.23828125
+S1_stages,2,tcus_score_bounds,119.88671875,113.23828125
+S1_stages,2,dominance_certification,119.88671875,113.23828125
+S1_stages,2,rank_interval_certification,119.88671875,113.23828125
+S1_stages,2,balanced_point_reconciliation (MILP),151.70703125,113.23828125

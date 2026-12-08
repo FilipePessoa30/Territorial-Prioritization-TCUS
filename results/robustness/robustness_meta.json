@@ -1,0 +1,7 @@
+{
+ "runtime_s": 519.4108602999995,
+ "lp_calls_base": 192,
+ "joint_configs": 80,
+ "joint_top3_robust_share": 0.6125,
+ "joint_top10_robust_share": 0.2625
+}

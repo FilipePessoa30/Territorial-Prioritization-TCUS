@@ -1,0 +1,52 @@
+# English translation of the frozen record config/mcdm_v2_final.yaml (kept byte-identical in its original
+# Portuguese wording because it is part of provenance/snapshot_sha256.json). Not read by code or tests.
+# Final MCDM v2 specification (TCUS), legacy census/MCDM pipeline (tools/mcdm_v2_final.py).
+# Historical configuration: the script does not read this file, the tests check it.
+# Does not modify the legacy baseline (v1) or the mcdm_v2 outputs.
+# Fields marked SUPERSEDED describe the earlier procedure; the certified results of the
+# article come from src/tcus and experiments/certification (see docs/methods/).
+config_version: mcdm_v2_final
+spec_principal: S3            # NoCollectionRate 0.50 + Vulnerability 0.50 (adopted)
+spec_sensibilidade_estrutural: S2   # structural sensitivity specification
+spec_ponte_legado: S0               # bridge to the legacy ranking
+indicador_sensibilidade: ExplicitInadequate   # sensitivity indicator; never together with NoCollection in the same index
+
+score:
+  name: "Territorial Collection Urgency Score (TCUS)"
+  version: "1.0"
+  criteria: {NoCollectionRate: 0.50, Vulnerability: 0.50}
+  collection_indicator: NoCollection (Burned+Buried+Dumped+Other)
+  territorial_unit: "Administrative region (32 analytical regions)"
+  census_universe: "DPPO: occupied permanent private households (final Census 2022)"
+  suppression_treatment: "SUPERSEDED: interval treatment with conservative bounds and reported rank intervals; the article uses the exact tract-coupled identified set (exact rate extremes)"
+  semantics_note: "territorial urgency index; NOT a risk, probability or causal impact"
+
+normalizations:
+  N0_sample_minmax: {role: legacy_bridge}
+  N1_theoretical_range: {bounds: [0.0, 1.0], note: "equal weights on a theoretical scale do not guarantee equal empirical dispersion"}
+  N2_percentile_ecdf: {ties: average, note: "relative position; loses magnitude"}
+  N3_robust_minmax: {q_low: 0.05, q_high: 0.95, role: MAIN_RECOMMENDED}
+  N4_robust_zscore: {center: median, scale: MAD*1.4826, map: "z/(1+|z|)/2+0.5 (monotone, bounded)", mad_zero: "constant column -> 0.5"}
+  N5_policy_value: {status: exploratory_interface, thresholds_exploratorios: {aceitavel_q: 0.25, atencao_q: 0.75, critico_q: 0.95}, note: "no normative source or elicitation; scenarios labelled exploratory (aceitavel = acceptable, atencao = attention, critico = critical)"}
+
+perturbation:
+  n_samples: 2000
+  seed: 45
+  ncr_scale: "suppression intervals by region (census_v2 bounds)"
+  vulnerability_abs: 0.005   # +-0.5 SPI point (plausible precision; configurable)
+bootstrap: {n_reps: 1000, seed: 46, note: "n = 32 is small; limited and documented interpretation"}
+
+promethee:
+  weights: {NoCollectionRate: 0.5, Vulnerability: 0.5}
+  functions: [usual, linear, vshape_indiff, vshape_pure]
+  thresholds_exploratorios:   # exploratory thresholds
+    pairdiff_percentis: {q: 0.25, p: 0.75}   # percentiles of the positive pairwise differences
+    mad_based: {q_mult: 0.5, p_mult: 2.0}    # q = 0.5*MAD, p = 2*MAD
+    suppression_based: "q = median half-width of the NoCollectionRate interval"
+  note: "thresholds never set silently; without elicitation, scenarios are exploratory"
+
+exact_dominance:
+  method: "SUPERSEDED: closed form with conservative rate bounds plus MILP refinement (464 relations in that version). The article's certification (496 pairs: 488 dominance, 1 equality, 7 incomparable) uses exact rate extremes and dual certificates (src/tcus, experiments/certification)"
+  normalization: "N3 with fixed anchors from the published data"
+  tolerance: 1e-9
+seeds: {perturbation: 45, bootstrap: 46, dirichlet: 47}

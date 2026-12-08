@@ -1,0 +1,12 @@
+{
+  "source": "DataRio / IPP - Instituto Pereira Passos",
+  "service": "https://pgeo3.rio.rj.gov.br/arcgis/rest/services/Cartografia/Limites_administrativos/FeatureServer/4",
+  "layer_name": "Limite de Bairros",
+  "query_template": "https://pgeo3.rio.rj.gov.br/arcgis/rest/services/Cartografia/Limites_administrativos/FeatureServer/4/query?where=1=1&outFields=nome,regiao_adm,codbairro,codra,codbnum,area_plane,rp,cod_rp&returnGeometry=false&f=json&resultOffset=<n>",
+  "extraction_timestamp_utc": "2026-07-18T15:36:31.543441+00:00",
+  "n_bairros": 166,
+  "n_ras_distintas": 33,
+  "sha256_raw": "8fe501ba7c0891db533c72d45455ee294eefa293445541742f309df53c80cb90",
+  "sha256_processed": "4e6f8249b8a66e1bd3fa131e4854fc23d535c2bbbfe82c715643d7eb7ad67bfa",
+  "note": "mapeamento oficial bairro -> RA (codra) do municipio do Rio"
+}

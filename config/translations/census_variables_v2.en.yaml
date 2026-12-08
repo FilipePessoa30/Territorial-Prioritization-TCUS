@@ -1,0 +1,46 @@
+# English translation of the frozen record config/census_variables_v2.yaml (kept byte-identical in its original
+# Portuguese wording because it is part of provenance/snapshot_sha256.json). Not read by code or tests.
+# Official Census 2022 variables used by the corrected census base (census_corrected_v2).
+# Codes taken from the official IBGE data dictionary (no guessing from column names):
+# dicionario_de_dados_agregados_por_setores_censitarios_20260520.xlsx
+# (sha256 0b8aedece57f6125...; sheets "Dicionário não PCT" and "Dicionário Básico").
+# Universe of the waste-destination variables: DPPO (occupied permanent private
+# households, "Domicílios Particulares Permanentes Ocupados"). Class: observed.
+# Variable definitions are English translations of the official Portuguese labels.
+
+dictionary:
+  file: data/ibge_2022/dicionario_agregados_setores_20260520.xlsx   # not distributed publicly; download from source_url
+  sha256: 0b8aedece57f6125d785b6aa2234cfd587e92dfb6ce5ca6ace8c67f140831344
+  source_url: https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/dicionario_de_dados_agregados_por_setores_censitarios_20260520.xlsx
+
+waste_destination:   # theme "Características do Domicílio - Parte 2" (erratum 2025-04-17)
+  file_version: Agregados_por_setores_caracteristicas_domicilio2_BR_20250417.zip
+  file_sha256: 513f8a0d9c84b1325487f651f6d5d90bbc6f5ad7af60460b53598555ac008759
+  universe: "Occupied permanent private households (DPPO)"
+  variables:
+    V00397: {name: Direct,    definition: "Waste collected at the dwelling by a cleaning service"}
+    V00398: {name: Container, definition: "Waste deposited in a cleaning-service container"}
+    V00399: {name: Burned,    definition: "Waste burned on the property"}
+    V00400: {name: Buried,    definition: "Waste buried on the property"}
+    V00401: {name: Dumped,    definition: "Waste dumped on vacant land, a hillside or a public area"}
+    V00402: {name: Other,     definition: "Other waste destination"}
+  suppression: "cells with 'X' = statistical disclosure control (IBGE methodological note n. 06, p. 28); counted as 0 only in the published sum (diagnostic); bounds and scenarios in tools/suppression_analysis_v2.py"
+
+basico:              # theme "Básico" (revision 2026-05-20); includes the territorial hierarchy
+  file_version: Agregados_por_setores_basico_BR_20260520.zip
+  file_sha256: ec04624286233d699ebe69c7b9625744a1cfdfc8352126f30245bdef5e9bdc63
+  variables:
+    v0001: {name: Pop,          definition: "Total persons (resident population)"}
+    v0002: {name: TotalUnits,   definition: "Total dwellings (DPPO+DPPV+DPPUO+DPIO+collective)", note: "THIS is the incorrect legacy denominator (2,920,214)"}
+    v0003: {name: TotalPart,    definition: "Total private dwellings"}
+    v0007: {name: OccupiedPart, definition: "Total occupied private dwellings (DPPO+DPIO)"}
+    v0008: {name: Occasional,   definition: "Private dwellings for occasional use (DPPUO)"}
+    v0009: {name: Vacant,       definition: "Vacant permanent private dwellings (DPPV)"}
+  territorial_codes: [CD_SETOR, CD_MUN, CD_DIST, CD_SUBDIST, CD_BAIRRO, NM_BAIRRO, CD_TIPO, CD_SIT, AREA_KM2]
+
+sidra_control:       # municipal control
+  table: 6892
+  variable: 381
+  classification: 67
+  municipality: 3304557
+  query: data/ibge_2022/sidra_6892_query.json

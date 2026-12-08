@@ -1,0 +1,6 @@
+strategy,wall_time_s,peak_process_rss_mb,speedup_vs_direct,speedup_reuse
+bounds_only,66.75916620000135,124.25390625,10.914096338728475,
+hybrid,73.12618660000044,126.796875,9.963817413117999,
+direct,728.6159714000005,126.90234375,1.0,
+weight_sweep_21_without_reuse,2213.3900708,,,
+weight_sweep_21_with_reuse,126.53000649999922,,,17.49300527223172

@@ -1,0 +1,106 @@
+{
+  "generated_utc": "2026-11-10T06:23:03.184931+00:00",
+  "n_ras": 32,
+  "seeds": {
+    "suppression": 42,
+    "weights_only": 43,
+    "joint": 44
+  },
+  "point_scenario": "FeasibleBalanced (Nota 06; rotulado; nao e posicao verdadeira)",
+  "frequency_semantics": "frequencias sob o esquema de amostragem; NAO probabilidades sobre valores verdadeiros",
+  "rate_denominator_approximation": "HH_occupied publicado (<0.3%/RA)",
+  "dominance_label": "dominancia observada no ensemble",
+  "fahp_v2": "nao gerado (sem nova elicitacao)",
+  "top10_by_spec": {
+    "S0": [
+      27,
+      19,
+      26,
+      18,
+      16,
+      17,
+      25,
+      28,
+      7,
+      15
+    ],
+    "S1": [
+      27,
+      19,
+      26,
+      25,
+      28,
+      7,
+      17,
+      1,
+      34,
+      29
+    ],
+    "S2": [
+      27,
+      19,
+      26,
+      28,
+      25,
+      34,
+      1,
+      7,
+      17,
+      29
+    ],
+    "S3": [
+      27,
+      26,
+      28,
+      19,
+      34,
+      25,
+      1,
+      7,
+      29,
+      17
+    ]
+  },
+  "robust_core_top10": {
+    "S2": [
+      1,
+      7,
+      17,
+      19,
+      25,
+      26,
+      27,
+      28,
+      29,
+      34
+    ],
+    "S3": [
+      1,
+      7,
+      17,
+      19,
+      25,
+      26,
+      27,
+      28,
+      29,
+      34
+    ]
+  },
+  "dominance_pairs": {
+    "S2": 496,
+    "S3": 495
+  },
+  "legacy_top10": [
+    27,
+    19,
+    26,
+    18,
+    16,
+    17,
+    25,
+    28,
+    7,
+    15
+  ]
+}

@@ -1,0 +1,23 @@
+# English translation of the frozen record config/mcdm_uncertainty_v2.yaml (kept byte-identical in its original
+# Portuguese wording because it is part of provenance/snapshot_sha256.json). Not read by code or tests.
+# Uncertainty decomposition of the MCDM v2 stage (tools/mcdm_v2.py, part 7).
+# Historical configuration of the legacy pipeline; the script does not read this file.
+# Reported frequencies depend on the sampling scheme; they are NOT probabilities
+# about true values.
+seeds:
+  suppression_ensemble: 42     # reuses feasible_allocations_ra_samples.npz
+  weights_only: 43
+  joint: 44
+n_samples: 10000
+analyses:
+  suppression_only: {weights: fixed_by_specification, data: feasible_ensemble}
+  weights_only:     {weights: uniform_dirichlet_over_criteria, data: PublishedLowerBound}
+  joint:            {weights: uniform_dirichlet, data: feasible_ensemble}
+normalization_in_uncertainty: fixed_anchors   # anchors = published min/max; comparison with per-scenario renormalisation in normalization_sensitivity.csv
+rate_denominator_approximation: >
+  In the propagations, NoCollectionRate uses the published HH_occupied as denominator
+  (the variation of the denominator due to suppression is < 0.3% per region); a
+  documented approximation, conservative with respect to the ordering.
+dominance:
+  definition: "a dominates b if Score_a >= Score_b in ALL analysed allocations and > in at least one"
+  label: "dominance observed in the ensemble (exact verification by optimisation not run at this stage; the article's exact certification is in experiments/certification)"

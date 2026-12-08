@@ -1,0 +1,97 @@
+{
+  "extraction_timestamp_utc": "2026-07-18T15:29:38.200520+00:00",
+  "municipality_code": "3304557",
+  "sources": {
+    "domicilio2_BR_20250417.zip": {
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/Agregados_por_setores_caracteristicas_domicilio2_BR_20250417.zip",
+      "sha256": "513f8a0d9c84b1325487f651f6d5d90bbc6f5ad7af60460b53598555ac008759",
+      "note": "versao definitiva corrigida de 2025-04-17 (errata IBGE)",
+      "bytes": 83971374,
+      "sha256_verified": true
+    },
+    "basico_BR_20260520.zip": {
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/Agregados_por_setores_basico_BR_20260520.zip",
+      "sha256": "ec04624286233d699ebe69c7b9625744a1cfdfc8352126f30245bdef5e9bdc63",
+      "note": "revisao de 2026-05-20",
+      "bytes": 15418417,
+      "sha256_verified": true
+    },
+    "BR_setores_CD2022.csv": {
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/malha_com_atributos/setores/csv/BR_setores_CD2022.csv",
+      "sha256": "798f616a667475c4abaab1960c5ff3f90fe106bbc6531fecefa2ddb4ab19f1d3",
+      "note": "tabela de atributos da malha de setores CD2022 (sem geometria)",
+      "bytes": 107106204,
+      "sha256_verified": true
+    }
+  },
+  "outputs": {
+    "sectors_rio_domicilio2_lixo.csv": {
+      "inner_file": "Agregados_por_setores_caracteristicas_domicilio2_BR_20250417.csv",
+      "sep": ";",
+      "n_sectors_rio": 13474,
+      "columns": [
+        "setor",
+        "V00397",
+        "V00398",
+        "V00399",
+        "V00400",
+        "V00401",
+        "V00402"
+      ],
+      "sha256": "419adfeaf72d2c0152e44e504bae62a4dd48fe68b73e2e849c23720127fceeba"
+    },
+    "sectors_rio_basico.csv": {
+      "inner_file": "Agregados_por_setores_basico_BR.csv",
+      "sep": ";",
+      "n_sectors_rio": 13782,
+      "columns": [
+        "CD_SETOR",
+        "SITUACAO",
+        "CD_SIT",
+        "CD_TIPO",
+        "AREA_KM2",
+        "CD_DIST",
+        "NM_DIST",
+        "CD_SUBDIST",
+        "NM_SUBDIST",
+        "CD_BAIRRO",
+        "NM_BAIRRO",
+        "v0001",
+        "v0002",
+        "v0003",
+        "v0004",
+        "v0005",
+        "v0006",
+        "v0007",
+        "v0008",
+        "v0009"
+      ],
+      "sha256": "66a63c30d16ee67a2a29b860f3bd82f05b8e2edc9d925a8c47835b3821e26358"
+    },
+    "sectors_rio_malha_atributos.csv": {
+      "sep": ",",
+      "n_sectors_rio": 13782,
+      "columns": [
+        "CD_SETOR",
+        "SITUACAO",
+        "CD_SIT",
+        "CD_TIPO",
+        "AREA_KM2",
+        "CD_MUN",
+        "NM_MUN",
+        "CD_DIST",
+        "NM_DIST",
+        "CD_SUBDIST",
+        "NM_SUBDIST",
+        "CD_BAIRRO",
+        "NM_BAIRRO"
+      ],
+      "columns_missing_in_source": [],
+      "sha256": "7c56dc94ab982bc81fe38a850efd59c7518e4594717d0d6400a08868238eae4b"
+    }
+  },
+  "notes": [
+    "Arquivos BR-completos mantidos FORA do repositorio (tamanho); hashes registrados permitem redownload e verificacao.",
+    "Filtro territorial: CD_MUN == 3304557 (malha) e prefixo do CD_SETOR == 3304557 (agregados)."
+  ]
+}

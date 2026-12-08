@@ -1,0 +1,19 @@
+\begin{table}[t]\centering
+\caption{Baselines on the real suppressed data (no reference values exist; errors are not computed).}
+\label{tab:tab07_baselines_real_data}
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+method\_id & method & municipal\_total\_deviation\_33RA & regions\_outside\_identified\_set & kendall\_tau\_b & interval\_dominance\_relations\_conservative & mean\_rank\_interval\_width\_conservative & time\_s \\
+\midrule
+B0 zero substitution & B0\_zero & -5716.000 & 32.000 & 0.992 &  &  & 0.003 \\
+B1 complete case & B1\_complete\_case & -736375.000 & 32.000 & 0.968 &  &  & 0.002 \\
+B2 raking & B2\_raking & 0.000 & 31.000 & 0.988 &  &  & 0.003 \\
+B4 point reconciliation & B4\_point\_reconciliation & 0.000 & 0.000 & 1.000 &  &  & 1.562 \\
+B3 independent intervals & B3\_independent\_intervals &  &  &  & 481.000 & 0.969 & 0.006 \\
+B3c category totals only & B3c\_category\_totals\_only &  &  &  & 484.000 & 0.781 & 5.741 \\
+B5-conservative (interval dominance) & B5\_coupled\_set &  &  &  & 488.000 & 0.438 & 7.230 \\
+B5-full (P1 exact certification) & B5\_coupled\_certified\_exact (P1) &  &  &  &  &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}

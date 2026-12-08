@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "producer": "experiments/certification/independent_verification.py",
+ "run_id": "9585b5fad0b69cd0",
+ "upstream_run_ids": {
+  "certification": "48a2902a497a8b43"
+ },
+ "files": {
+  "independent_verification_bounds.csv": {
+   "sha256": "4f4e62ae5a86a3de245e1d5b0b893e79399126d4bbf24c14a6195f2c6c2d80cf",
+   "rows": 132
+  },
+  "independent_verification_samples.csv": {
+   "sha256": "5fc5ccadafdf1b5ba1217e6080bcd31ff0d8bfdf75f1d2bd863330394da819ca",
+   "rows": 3
+  },
+  "dominance_change_decomposition.csv": {
+   "sha256": "06a3028bbe7900c5bb0a041177ac7c68531a2673473c1861e44abe721c01a52e",
+   "rows": 5
+  }
+ },
+ "created_utc": "2026-12-07T20:47:37+00:00",
+ "origin": "frozen results produced before provenance tracking; manifest created on 2026-12-07 for the unchanged frozen files, after a re-run of the certification stage reproduced them"
+}

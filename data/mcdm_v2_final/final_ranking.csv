@@ -1,0 +1,33 @@
+﻿RA,RA_Name,TCUS,rank,scenario,rank_min_suppression,rank_max_suppression,rank_min_sampled,rank_max_sampled,interval_exact
+28,JACAREZINHO,0.980987,1,FeasibleBalanced (Nota 06; rotulado),1,1,1,1,True
+26,GUARATIBA,0.939868,2,FeasibleBalanced (Nota 06; rotulado),2,2,2,2,True
+27,ROCINHA,0.89542,3,FeasibleBalanced (Nota 06; rotulado),3,3,3,3,True
+7,SAO CRISTOVAO,0.82762,4,FeasibleBalanced (Nota 06; rotulado),4,5,4,5,True
+19,SANTA CRUZ,0.816207,5,FeasibleBalanced (Nota 06; rotulado),4,5,4,5,True
+25,PAVUNA,0.700195,6,FeasibleBalanced (Nota 06; rotulado),6,7,6,6,True
+1,PORTUARIA,0.672461,7,FeasibleBalanced (Nota 06; rotulado),6,7,7,7,True
+34,CIDADE DE DEUS,0.57026,8,FeasibleBalanced (Nota 06; rotulado),8,9,8,9,True
+29,COMPLEXO DO ALEMÃO,0.564408,9,FeasibleBalanced (Nota 06; rotulado),8,9,8,9,True
+3,RIO COMPRIDO,0.542528,10,FeasibleBalanced (Nota 06; rotulado),10,10,10,10,True
+30,COMPLEXO DA MARE,0.495807,11,FeasibleBalanced (Nota 06; rotulado),11,13,11,13,True
+17,BANGU,0.486803,12,FeasibleBalanced (Nota 06; rotulado),11,13,11,13,True
+12,INHAUMA,0.484675,13,FeasibleBalanced (Nota 06; rotulado),11,13,11,13,True
+31,VIGARIO GERAL,0.429297,14,FeasibleBalanced (Nota 06; rotulado),14,15,14,15,True
+2,CENTRO,0.425168,15,FeasibleBalanced (Nota 06; rotulado),14,15,14,15,True
+10,RAMOS,0.387239,16,FeasibleBalanced (Nota 06; rotulado),16,18,16,18,True
+15,MADUREIRA,0.383877,17,FeasibleBalanced (Nota 06; rotulado),16,18,16,18,True
+18,CAMPO GRANDE,0.373076,18,FeasibleBalanced (Nota 06; rotulado),16,19,16,19,True
+33,REALENGO,0.359518,19,FeasibleBalanced (Nota 06; rotulado),18,20,18,20,True
+22,ANCHIETA,0.34578,20,FeasibleBalanced (Nota 06; rotulado),19,21,19,21,True
+11,PENHA,0.339517,21,FeasibleBalanced (Nota 06; rotulado),20,21,20,21,True
+16,JACAREPAGUA,0.310907,22,FeasibleBalanced (Nota 06; rotulado),22,22,22,22,True
+20,ILHA DO GOVERNADOR,0.285554,23,FeasibleBalanced (Nota 06; rotulado),23,26,23,26,True
+13,MEIER,0.28187,24,FeasibleBalanced (Nota 06; rotulado),23,26,23,26,True
+23,SANTA TEREZA,0.280484,25,FeasibleBalanced (Nota 06; rotulado),23,26,23,26,True
+14,IRAJA,0.274367,26,FeasibleBalanced (Nota 06; rotulado),23,26,23,26,True
+24,BARRA DA TIJUCA,0.221352,27,FeasibleBalanced (Nota 06; rotulado),27,28,27,28,True
+9,VILA ISABEL,0.21586,28,FeasibleBalanced (Nota 06; rotulado),27,28,27,28,True
+8,TIJUCA,0.089422,29,FeasibleBalanced (Nota 06; rotulado),29,29,29,29,True
+5,COPACABANA,0.0108,30,FeasibleBalanced (Nota 06; rotulado),30,30,30,30,True
+4,BOTAFOGO,0.0,31,FeasibleBalanced (Nota 06; rotulado),31,31,31,31,True
+6,LAGOA,0.0,31,FeasibleBalanced (Nota 06; rotulado),31,31,31,31,True

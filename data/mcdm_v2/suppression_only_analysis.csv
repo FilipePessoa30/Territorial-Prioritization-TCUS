@@ -1,0 +1,129 @@
+﻿spec,analysis,RA,RA_Name,rank_min,rank_max,rank_median,rank_range,sample_top5_frequency,sample_top10_frequency
+S0,suppression_only,1,PORTUARIA,15,16,16,1,0.0,0.0
+S0,suppression_only,2,CENTRO,26,26,26,0,0.0,0.0
+S0,suppression_only,3,RIO COMPRIDO,19,19,19,0,0.0,0.0
+S0,suppression_only,4,BOTAFOGO,30,31,30,1,0.0,0.0
+S0,suppression_only,5,COPACABANA,30,31,31,1,0.0,0.0
+S0,suppression_only,6,LAGOA,32,32,32,0,0.0,0.0
+S0,suppression_only,7,SAO CRISTOVAO,9,9,9,0,0.0,1.0
+S0,suppression_only,8,TIJUCA,29,29,29,0,0.0,0.0
+S0,suppression_only,9,VILA ISABEL,27,27,27,0,0.0,0.0
+S0,suppression_only,10,RAMOS,21,21,21,0,0.0,0.0
+S0,suppression_only,11,PENHA,23,23,23,0,0.0,0.0
+S0,suppression_only,12,INHAUMA,17,17,17,0,0.0,0.0
+S0,suppression_only,13,MEIER,11,11,11,0,0.0,0.0
+S0,suppression_only,14,IRAJA,25,25,25,0,0.0,0.0
+S0,suppression_only,15,MADUREIRA,10,10,10,0,0.0,1.0
+S0,suppression_only,16,JACAREPAGUA,5,5,5,0,1.0,1.0
+S0,suppression_only,17,BANGU,6,6,6,0,0.0,1.0
+S0,suppression_only,18,CAMPO GRANDE,4,4,4,0,1.0,1.0
+S0,suppression_only,19,SANTA CRUZ,2,2,2,0,1.0,1.0
+S0,suppression_only,20,ILHA DO GOVERNADOR,24,24,24,0,0.0,0.0
+S0,suppression_only,22,ANCHIETA,22,22,22,0,0.0,0.0
+S0,suppression_only,23,SANTA TEREZA,28,28,28,0,0.0,0.0
+S0,suppression_only,24,BARRA DA TIJUCA,12,12,12,0,0.0,0.0
+S0,suppression_only,25,PAVUNA,7,7,7,0,0.0,1.0
+S0,suppression_only,26,GUARATIBA,3,3,3,0,1.0,1.0
+S0,suppression_only,27,ROCINHA,1,1,1,0,1.0,1.0
+S0,suppression_only,28,JACAREZINHO,8,8,8,0,0.0,1.0
+S0,suppression_only,29,COMPLEXO DO ALEMÃO,18,18,18,0,0.0,0.0
+S0,suppression_only,30,COMPLEXO DA MARE,14,14,14,0,0.0,0.0
+S0,suppression_only,31,VIGARIO GERAL,20,20,20,0,0.0,0.0
+S0,suppression_only,33,REALENGO,13,13,13,0,0.0,0.0
+S0,suppression_only,34,CIDADE DE DEUS,15,16,15,1,0.0,0.0
+S1,suppression_only,1,PORTUARIA,9,9,9,0,0.0,1.0
+S1,suppression_only,2,CENTRO,16,17,17,1,0.0,0.0
+S1,suppression_only,3,RIO COMPRIDO,14,14,14,0,0.0,0.0
+S1,suppression_only,4,BOTAFOGO,32,32,32,0,0.0,0.0
+S1,suppression_only,5,COPACABANA,30,30,30,0,0.0,0.0
+S1,suppression_only,6,LAGOA,31,31,31,0,0.0,0.0
+S1,suppression_only,7,SAO CRISTOVAO,6,6,6,0,0.0,1.0
+S1,suppression_only,8,TIJUCA,29,29,29,0,0.0,0.0
+S1,suppression_only,9,VILA ISABEL,28,28,28,0,0.0,0.0
+S1,suppression_only,10,RAMOS,18,19,19,1,0.0,0.0
+S1,suppression_only,11,PENHA,23,23,23,0,0.0,0.0
+S1,suppression_only,12,INHAUMA,13,13,13,0,0.0,0.0
+S1,suppression_only,13,MEIER,21,22,22,1,0.0,0.0
+S1,suppression_only,14,IRAJA,25,25,25,0,0.0,0.0
+S1,suppression_only,15,MADUREIRA,16,17,16,1,0.0,0.0
+S1,suppression_only,16,JACAREPAGUA,18,19,18,1,0.0,0.0
+S1,suppression_only,17,BANGU,7,7,7,0,0.0,1.0
+S1,suppression_only,18,CAMPO GRANDE,11,11,11,0,0.0,0.0
+S1,suppression_only,19,SANTA CRUZ,2,2,2,0,1.0,1.0
+S1,suppression_only,20,ILHA DO GOVERNADOR,24,24,24,0,0.0,0.0
+S1,suppression_only,22,ANCHIETA,21,22,21,1,0.0,0.0
+S1,suppression_only,23,SANTA TEREZA,26,27,27,1,0.0,0.0
+S1,suppression_only,24,BARRA DA TIJUCA,26,27,26,1,0.0,0.0
+S1,suppression_only,25,PAVUNA,4,4,4,0,1.0,1.0
+S1,suppression_only,26,GUARATIBA,3,3,3,0,1.0,1.0
+S1,suppression_only,27,ROCINHA,1,1,1,0,1.0,1.0
+S1,suppression_only,28,JACAREZINHO,5,5,5,0,1.0,1.0
+S1,suppression_only,29,COMPLEXO DO ALEMÃO,10,10,10,0,0.0,1.0
+S1,suppression_only,30,COMPLEXO DA MARE,12,12,12,0,0.0,0.0
+S1,suppression_only,31,VIGARIO GERAL,15,15,15,0,0.0,0.0
+S1,suppression_only,33,REALENGO,20,20,20,0,0.0,0.0
+S1,suppression_only,34,CIDADE DE DEUS,8,8,8,0,0.0,1.0
+S2,suppression_only,1,PORTUARIA,8,8,8,0,0.0,1.0
+S2,suppression_only,2,CENTRO,13,13,13,0,0.0,0.0
+S2,suppression_only,3,RIO COMPRIDO,17,17,17,0,0.0,0.0
+S2,suppression_only,4,BOTAFOGO,32,32,32,0,0.0,0.0
+S2,suppression_only,5,COPACABANA,30,30,30,0,0.0,0.0
+S2,suppression_only,6,LAGOA,31,31,31,0,0.0,0.0
+S2,suppression_only,7,SAO CRISTOVAO,7,7,7,0,0.0,1.0
+S2,suppression_only,8,TIJUCA,29,29,29,0,0.0,0.0
+S2,suppression_only,9,VILA ISABEL,28,28,28,0,0.0,0.0
+S2,suppression_only,10,RAMOS,19,19,19,0,0.0,0.0
+S2,suppression_only,11,PENHA,22,22,22,0,0.0,0.0
+S2,suppression_only,12,INHAUMA,15,15,15,0,0.0,0.0
+S2,suppression_only,13,MEIER,23,23,23,0,0.0,0.0
+S2,suppression_only,14,IRAJA,24,24,24,0,0.0,0.0
+S2,suppression_only,15,MADUREIRA,14,14,14,0,0.0,0.0
+S2,suppression_only,16,JACAREPAGUA,20,20,20,0,0.0,0.0
+S2,suppression_only,17,BANGU,9,9,9,0,0.0,1.0
+S2,suppression_only,18,CAMPO GRANDE,12,12,12,0,0.0,0.0
+S2,suppression_only,19,SANTA CRUZ,2,2,2,0,1.0,1.0
+S2,suppression_only,20,ILHA DO GOVERNADOR,26,26,26,0,0.0,0.0
+S2,suppression_only,22,ANCHIETA,21,21,21,0,0.0,0.0
+S2,suppression_only,23,SANTA TEREZA,25,25,25,0,0.0,0.0
+S2,suppression_only,24,BARRA DA TIJUCA,27,27,27,0,0.0,0.0
+S2,suppression_only,25,PAVUNA,5,5,5,0,1.0,1.0
+S2,suppression_only,26,GUARATIBA,3,3,3,0,1.0,1.0
+S2,suppression_only,27,ROCINHA,1,1,1,0,1.0,1.0
+S2,suppression_only,28,JACAREZINHO,4,4,4,0,1.0,1.0
+S2,suppression_only,29,COMPLEXO DO ALEMÃO,10,10,10,0,0.0,1.0
+S2,suppression_only,30,COMPLEXO DA MARE,11,11,11,0,0.0,0.0
+S2,suppression_only,31,VIGARIO GERAL,16,16,16,0,0.0,0.0
+S2,suppression_only,33,REALENGO,18,18,18,0,0.0,0.0
+S2,suppression_only,34,CIDADE DE DEUS,6,6,6,0,0.0,1.0
+S3,suppression_only,1,PORTUARIA,7,7,7,0,0.0,1.0
+S3,suppression_only,2,CENTRO,12,12,12,0,0.0,0.0
+S3,suppression_only,3,RIO COMPRIDO,14,14,14,0,0.0,0.0
+S3,suppression_only,4,BOTAFOGO,32,32,32,0,0.0,0.0
+S3,suppression_only,5,COPACABANA,30,30,30,0,0.0,0.0
+S3,suppression_only,6,LAGOA,31,31,31,0,0.0,0.0
+S3,suppression_only,7,SAO CRISTOVAO,8,8,8,0,0.0,1.0
+S3,suppression_only,8,TIJUCA,29,29,29,0,0.0,0.0
+S3,suppression_only,9,VILA ISABEL,28,28,28,0,0.0,0.0
+S3,suppression_only,10,RAMOS,18,18,18,0,0.0,0.0
+S3,suppression_only,11,PENHA,21,21,21,0,0.0,0.0
+S3,suppression_only,12,INHAUMA,16,16,16,0,0.0,0.0
+S3,suppression_only,13,MEIER,25,25,25,0,0.0,0.0
+S3,suppression_only,14,IRAJA,23,23,23,0,0.0,0.0
+S3,suppression_only,15,MADUREIRA,13,13,13,0,0.0,0.0
+S3,suppression_only,16,JACAREPAGUA,22,22,22,0,0.0,0.0
+S3,suppression_only,17,BANGU,10,10,10,0,0.0,1.0
+S3,suppression_only,18,CAMPO GRANDE,19,19,19,0,0.0,0.0
+S3,suppression_only,19,SANTA CRUZ,4,4,4,0,1.0,1.0
+S3,suppression_only,20,ILHA DO GOVERNADOR,26,27,27,1,0.0,0.0
+S3,suppression_only,22,ANCHIETA,20,20,20,0,0.0,0.0
+S3,suppression_only,23,SANTA TEREZA,24,24,24,0,0.0,0.0
+S3,suppression_only,24,BARRA DA TIJUCA,26,27,26,1,0.0,0.0
+S3,suppression_only,25,PAVUNA,6,6,6,0,0.0,1.0
+S3,suppression_only,26,GUARATIBA,2,2,2,0,1.0,1.0
+S3,suppression_only,27,ROCINHA,1,1,1,0,1.0,1.0
+S3,suppression_only,28,JACAREZINHO,3,3,3,0,1.0,1.0
+S3,suppression_only,29,COMPLEXO DO ALEMÃO,9,9,9,0,0.0,1.0
+S3,suppression_only,30,COMPLEXO DA MARE,11,11,11,0,0.0,0.0
+S3,suppression_only,31,VIGARIO GERAL,15,15,15,0,0.0,0.0
+S3,suppression_only,33,REALENGO,17,17,17,0,0.0,0.0
+S3,suppression_only,34,CIDADE DE DEUS,5,5,5,0,1.0,1.0

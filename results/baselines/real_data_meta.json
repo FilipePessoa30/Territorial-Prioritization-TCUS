@@ -1,0 +1,13 @@
+{
+ "b4_equals_canonical_balanced": true,
+ "lp_calls_B5_bounds": 130,
+ "timing_s": {
+  "B0_zero": 0.0026495000001887092,
+  "B1_complete_case": 0.002118000000336906,
+  "B2_raking": 0.0026557000001048436,
+  "B4_point_reconciliation": 1.5624526000001424,
+  "B5_bounds": 7.23024069999974,
+  "B3c_bounds": 5.741429600000629,
+  "B3_independent_intervals": 0.006240499999876192
+ }
+}

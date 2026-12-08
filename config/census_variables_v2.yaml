@@ -1,0 +1,43 @@
+# Variáveis oficiais do Censo 2022 usadas na base census_corrected_v2.
+# Códigos extraídos do dicionário oficial (sem adivinhação por nome de coluna):
+# dicionario_de_dados_agregados_por_setores_censitarios_20260520.xlsx
+# (sha256 0b8aedece57f6125...; aba "Dicionário não PCT" e "Dicionário Básico").
+# Universo das variáveis de destino do lixo: DPPO (Domicílios Particulares
+# Permanentes Ocupados). classe: observed.
+
+dictionary:
+  file: Dataset_DataRio/IBGE_2022_official/dicionario_agregados_setores_20260520.xlsx
+  sha256: 0b8aedece57f6125d785b6aa2234cfd587e92dfb6ce5ca6ace8c67f140831344
+  source_url: https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/dicionario_de_dados_agregados_por_setores_censitarios_20260520.xlsx
+
+waste_destination:   # tema "Características do Domicílio - Parte 2" (errata 2025-04-17)
+  file_version: Agregados_por_setores_caracteristicas_domicilio2_BR_20250417.zip
+  file_sha256: 513f8a0d9c84b1325487f651f6d5d90bbc6f5ad7af60460b53598555ac008759
+  universe: "Domicílios Particulares Permanentes Ocupados (DPPO)"
+  variables:
+    V00397: {name: Direct,    definition: "Lixo coletado no domicílio por serviço de limpeza"}
+    V00398: {name: Container, definition: "Lixo depositado em caçamba de serviço de limpeza"}
+    V00399: {name: Burned,    definition: "Lixo queimado na propriedade"}
+    V00400: {name: Buried,    definition: "Lixo enterrado na propriedade"}
+    V00401: {name: Dumped,    definition: "Lixo jogado em terreno baldio, encosta ou área pública"}
+    V00402: {name: Other,     definition: "Outro destino do lixo"}
+  suppression: "células com 'X' = sigilo estatístico (Nota metodológica n. 06, p. 28); somadas como 0 apenas na soma publicada (diagnóstico); limites e cenários em suppression_analysis_v2.yaml"
+
+basico:              # tema "Básico" (revisão 2026-05-20); inclui hierarquia territorial
+  file_version: Agregados_por_setores_basico_BR_20260520.zip
+  file_sha256: ec04624286233d699ebe69c7b9625744a1cfdfc8352126f30245bdef5e9bdc63
+  variables:
+    v0001: {name: Pop,          definition: "Total de pessoas (população residente)"}
+    v0002: {name: TotalUnits,   definition: "Total de Domicílios (DPPO+DPPV+DPPUO+DPIO+coletivos)", note: "ESTE é o denominador legado incorreto (2.920.214)"}
+    v0003: {name: TotalPart,    definition: "Total de Domicílios Particulares"}
+    v0007: {name: OccupiedPart, definition: "Total de Domicílios Particulares Ocupados (DPPO+DPIO)"}
+    v0008: {name: Occasional,   definition: "Domicílios Particulares de Uso Ocasional (DPPUO)"}
+    v0009: {name: Vacant,       definition: "Domicílios Particulares Permanentes Vagos (DPPV)"}
+  territorial_codes: [CD_SETOR, CD_MUN, CD_DIST, CD_SUBDIST, CD_BAIRRO, NM_BAIRRO, CD_TIPO, CD_SIT, AREA_KM2]
+
+sidra_control:       # controle municipal
+  table: 6892
+  variable: 381
+  classification: 67
+  municipality: 3304557
+  query: Dataset_DataRio/IBGE_2022_official/sidra_6892_query.json

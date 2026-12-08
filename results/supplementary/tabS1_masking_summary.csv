@@ -1,0 +1,91 @@
+mechanism,level,method_id,method,n_seeds,rate_MAE_median,kendall_tau_b_median,jaccard_top10_median,coverage_rate_median,certified_share_of_true_order_median,false_certifications_mean
+MAR_tract,0.05,B0 zero substitution,B0_zero,30,0.0004513457955422,0.991919191919192,1.0,,,
+MAR_tract,0.05,B1 complete case,B1_complete_case,30,0.0016040906464976,0.9575757575757576,1.0,,,
+MAR_tract,0.05,B2 raking,B2_raking,30,0.0004386559081704,0.991919191919192,1.0,,,
+MAR_tract,0.05,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.8323232323232324,0.0
+MAR_tract,0.05,B4 point reconciliation,B4_point_reconciliation,30,0.0002783634966651,0.98989898989899,1.0,,,
+MAR_tract,0.05,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.907070707070707,0.0
+MAR_tract,0.1,B0 zero substitution,B0_zero,30,0.0007918817568714,0.9777777777777776,1.0,,,
+MAR_tract,0.1,B1 complete case,B1_complete_case,30,0.0027094384516293,0.9389181781314708,0.8181818181818182,,,
+MAR_tract,0.1,B2 raking,B2_raking,30,0.0007614030617601,0.9777777777777776,1.0,,,
+MAR_tract,0.1,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.4101010101010101,0.0
+MAR_tract,0.1,B4 point reconciliation,B4_point_reconciliation,30,0.0005926794208692,0.9838383838383836,1.0,,,
+MAR_tract,0.1,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.7292929292929293,0.0
+MAR_tract,0.2,B0 zero substitution,B0_zero,30,0.0013411529845305,0.9636363636363636,1.0,,,
+MAR_tract,0.2,B1 complete case,B1_complete_case,30,0.0040614151861388,0.8747474747474748,0.8181818181818182,,,
+MAR_tract,0.2,B2 raking,B2_raking,30,0.0012705191950709,0.9676767676767676,1.0,,,
+MAR_tract,0.2,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.1636363636363636,0.0
+MAR_tract,0.2,B4 point reconciliation,B4_point_reconciliation,30,0.0013593947853517,0.9692069457842344,1.0,,,
+MAR_tract,0.2,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.3131313131313131,0.0
+MAR_tract,0.3,B0 zero substitution,B0_zero,30,0.0019689154533815,0.9494949494949494,1.0,,,
+MAR_tract,0.3,B1 complete case,B1_complete_case,30,0.0068792531681381,0.8218075866037539,0.6666666666666666,,,
+MAR_tract,0.3,B2 raking,B2_raking,30,0.0019612611610335,0.9494949494949494,0.9090909090909092,,,
+MAR_tract,0.3,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.1323232323232323,0.0
+MAR_tract,0.3,B4 point reconciliation,B4_point_reconciliation,30,0.002137821182549,0.9586281368992888,1.0,,,
+MAR_tract,0.3,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.205050505050505,0.0
+MCAR,0.05,B0 zero substitution,B0_zero,30,0.0006972710757817,0.987878787878788,1.0,,,
+MCAR,0.05,B1 complete case,B1_complete_case,30,0.0019727016010904,0.9510353152097496,0.8181818181818182,,,
+MCAR,0.05,B2 raking,B2_raking,30,0.0006073058868845,0.987878787878788,1.0,,,
+MCAR,0.05,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.8414141414141414,0.0
+MCAR,0.05,B4 point reconciliation,B4_point_reconciliation,30,0.0002629953337005,0.9934371448978584,1.0,,,
+MCAR,0.05,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.9222222222222224,0.0
+MCAR,0.1,B0 zero substitution,B0_zero,30,0.0008930675626717,0.9797979797979798,1.0,,,
+MCAR,0.1,B1 complete case,B1_complete_case,30,0.0029132955308926,0.9142285179271112,0.8181818181818182,,,
+MCAR,0.1,B2 raking,B2_raking,30,0.0008503181239631,0.9797979797979798,1.0,,,
+MCAR,0.1,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.3555555555555555,0.0
+MCAR,0.1,B4 point reconciliation,B4_point_reconciliation,30,0.0006444893790068,0.982846110884113,1.0,,,
+MCAR,0.1,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.694949494949495,0.0
+MCAR,0.2,B0 zero substitution,B0_zero,30,0.001817037275494,0.9515151515151516,0.8181818181818182,,,
+MCAR,0.2,B1 complete case,B1_complete_case,30,0.0061683506414342,0.8218055490822872,0.6666666666666666,,,
+MCAR,0.2,B2 raking,B2_raking,30,0.0017629369091777,0.9449787841920768,0.8181818181818182,,,
+MCAR,0.2,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.1424242424242424,0.0
+MCAR,0.2,B4 point reconciliation,B4_point_reconciliation,30,0.0017774099841917,0.9626644658967596,1.0,,,
+MCAR,0.2,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.2818181818181818,0.0
+MCAR,0.3,B0 zero substitution,B0_zero,30,0.0024116067932367,0.9384464919119354,0.8181818181818182,,,
+MCAR,0.3,B1 complete case,B1_complete_case,30,0.0094093497127615,0.7858585858585859,0.6666666666666666,,,
+MCAR,0.3,B2 raking,B2_raking,30,0.0021698319985202,0.9369000136327356,0.8181818181818182,,,
+MCAR,0.3,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.1111111111111111,0.0
+MCAR,0.3,B4 point reconciliation,B4_point_reconciliation,30,0.0028022780736289,0.9485373144056122,0.9090909090909092,,,
+MCAR,0.3,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.1717171717171717,0.0
+MNAR_size,0.05,B0 zero substitution,B0_zero,30,2.5877443574553647e-05,1.0,1.0,,,
+MNAR_size,0.05,B1 complete case,B1_complete_case,30,0.0019305678504669,0.9530534797084848,0.8181818181818182,,,
+MNAR_size,0.05,B2 raking,B2_raking,30,3.61623204177558e-05,1.0,1.0,,,
+MNAR_size,0.05,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.995959595959596,0.0
+MNAR_size,0.05,B4 point reconciliation,B4_point_reconciliation,30,2.9197469237217386e-05,1.0,1.0,,,
+MNAR_size,0.05,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.997979797979798,0.0
+MNAR_size,0.1,B0 zero substitution,B0_zero,30,5.4467398538654e-05,1.0,1.0,,,
+MNAR_size,0.1,B1 complete case,B1_complete_case,30,0.0035899659131956,0.9151515151515152,0.8181818181818182,,,
+MNAR_size,0.1,B2 raking,B2_raking,30,6.895949457666368e-05,1.0,1.0,,,
+MNAR_size,0.1,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.98989898989899,0.0
+MNAR_size,0.1,B4 point reconciliation,B4_point_reconciliation,30,7.684411069876939e-05,0.995959595959596,1.0,,,
+MNAR_size,0.1,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.98989898989899,0.0
+MNAR_size,0.2,B0 zero substitution,B0_zero,30,8.655696768456508e-05,0.995959595959596,1.0,,,
+MNAR_size,0.2,B1 complete case,B1_complete_case,30,0.0068054879016193,0.8379610526795032,0.6666666666666666,,,
+MNAR_size,0.2,B2 raking,B2_raking,30,0.0001271731552648,0.995959595959596,1.0,,,
+MNAR_size,0.2,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.9565656565656566,0.0
+MNAR_size,0.2,B4 point reconciliation,B4_point_reconciliation,30,0.0001156745598043,0.995959595959596,1.0,,,
+MNAR_size,0.2,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.9737373737373738,0.0
+MNAR_size,0.3,B0 zero substitution,B0_zero,30,0.0001502078028042,0.995959595959596,1.0,,,
+MNAR_size,0.3,B1 complete case,B1_complete_case,30,0.0119685715671937,0.7511351537616165,0.5384615384615384,,,
+MNAR_size,0.3,B2 raking,B2_raking,30,0.0001896510168395,0.995959595959596,1.0,,,
+MNAR_size,0.3,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.8747474747474747,0.0
+MNAR_size,0.3,B4 point reconciliation,B4_point_reconciliation,30,0.0001819714852875,0.995959595959596,1.0,,,
+MNAR_size,0.3,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.9373737373737374,0.0
+RULE_k,0.05,B0 zero substitution,B0_zero,30,0.0014243325289551,0.9676767676767676,1.0,,,
+RULE_k,0.05,B1 complete case,B1_complete_case,30,0.0048451030691796,0.9353535353535354,0.8181818181818182,,,
+RULE_k,0.05,B2 raking,B2_raking,30,0.0015001330788256,0.9797979797979798,1.0,,,
+RULE_k,0.05,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.9696969696969696,0.0
+RULE_k,0.05,B4 point reconciliation,B4_point_reconciliation,30,0.0001306755412225,0.987878787878788,1.0,,,
+RULE_k,0.05,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.9777777777777776,0.0
+RULE_k,0.1,B0 zero substitution,B0_zero,30,0.0038695843876934,0.9151515151515152,1.0,,,
+RULE_k,0.1,B1 complete case,B1_complete_case,30,0.0092794783725228,0.8250762559419881,0.8181818181818182,,,
+RULE_k,0.1,B2 raking,B2_raking,30,0.0057747083358813,0.8747474747474748,0.8181818181818182,,,
+RULE_k,0.1,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.694949494949495,0.0
+RULE_k,0.1,B4 point reconciliation,B4_point_reconciliation,30,0.0013010729879979,0.9505554789043474,0.8181818181818182,,,
+RULE_k,0.1,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.7616161616161616,0.0
+RULE_k,0.2,B0 zero substitution,B0_zero,30,0.0079899176445345,0.8331652388433802,1.0,,,
+RULE_k,0.2,B1 complete case,B1_complete_case,30,0.0122923346179033,0.8129427815899001,0.6666666666666666,,,
+RULE_k,0.2,B2 raking,B2_raking,30,0.0082035032478053,0.804853798688508,0.8181818181818182,,,
+RULE_k,0.2,B3 independent intervals,B3_independent_intervals,30,,,,1.0,0.2282828282828282,0.0
+RULE_k,0.2,B4 point reconciliation,B4_point_reconciliation,30,0.0044547881470274,0.8767676767676769,0.8181818181818182,,,
+RULE_k,0.2,B5-conservative (benchmark certifier),B5_coupled_certified,30,,,,1.0,0.3757575757575757,0.0

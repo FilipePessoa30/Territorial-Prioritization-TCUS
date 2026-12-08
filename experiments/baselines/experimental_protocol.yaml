@@ -1,0 +1,45 @@
+# Experimental protocol of the masking benchmark. Written BEFORE the full masking benchmark was launched
+# (only two smoke-test runs, MCAR/RULE_k at 5% seed 0, had been executed).
+protocol_version: 1.0
+registered_utc: "2026-12-07"
+universe:
+  description: >-
+    Census tracts of Rio de Janeiro whose six waste-disposal cells (V00397-V00402) were
+    all published in the 2022 tract aggregates (9,429 tracts, 33 regions). No suppressed
+    (confidential) cell is used, estimated or targeted. The reference indicators are the
+    published counts aggregated to administrative regions (32 analysed regions).
+  reference_ranking: "TCUS with canonical fixed anchors (Q05/Q95 of the balanced real-data scenario) and real SPI 2024"
+masking:
+  mechanisms:
+    MCAR: "uniform random cells; analyst bounds [0, min(r_s, R_c)]"
+    MNAR_size: "probability proportional to 1/(1+value); analyst bounds [0, min(r_s, R_c)]"
+    MAR_tract: "probability proportional to 1/v0007 of the tract; analyst bounds [0, min(r_s, R_c)]"
+    RULE_k: "cells with 3<=value<=k (smallest k with enough candidates), analyst knows the rule: bounds [3, min(k, r_s)]"
+  note: "None of the mechanisms is equivalent to the IBGE suppression rule (published data contain no 1 or 2)."
+  levels: [0.05, 0.10, 0.20, 0.30]   # share of all tract-category cells of the universe
+  seeds: "numpy default_rng([20261207, mechanism_index, 100*level, seed]); target seeds 0-29; executed seeds recorded per configuration"
+  experimental_unit: "one masking draw (mechanism, level, seed); all methods evaluated on the same draw (paired design)"
+methods:
+  B0_zero: "masked cells set to zero"
+  B1_complete_case: "aggregate only tracts without masked cells"
+  B2_raking: "published region-category counts scaled by T_c/K_c"
+  B3_independent_intervals: "cell intervals added independently (no totals, no tract coupling); interval dominance"
+  B4_point_reconciliation: "L1-closest integer completion in the coupled set (canonical balanced rule)"
+  B5_coupled_certified: "coupled identified set; exact count bounds; certified dominance with witnesses (benchmark variant uses conservative rate bounds N_min/H_max, N_max/H_min instead of Dinkelbach extremes)"
+  equivalences: "B5 point estimate = B4; B0 equals published subtotals"
+metrics:
+  point: [rate_MAE, rate_RMSE, rate_max_abs_err, tcus_MAE, spearman, kendall_tau_b, jaccard_top5, jaccard_top10, mean_abs_rank_shift, max_abs_rank_shift, H_total_deviation]
+  interval: [coverage_N, coverage_H, coverage_rate, rate_interval_mean_width, tcus_interval_mean_width, certified_dominance, certified_share_of_true_order, false_certifications, inconclusive_directed]
+  cost: [time_s, lp_calls]
+hypotheses:
+  H1: "Coverage of B5 identified sets is 1.0 in every run under correctly specified bounds (mathematical property; tests implementation)."
+  H2: "B5 never certifies a dominance contradicted by the reference (false_certifications = 0)."
+  H3: "B4 has lower rate_MAE than B0, B1 and B2 (paired, per mechanism and level)."
+  H4: "B5 certifies a larger share of true orderings than B3 (paired)."
+  H5: "B4 has higher Kendall tau-b with the reference ranking than B0 and B2 (paired)."
+analysis:
+  test: "two-sided Wilcoxon signed-rank on paired run-level differences, per (mechanism, level)"
+  effect_size: "median paired difference with 95% percentile bootstrap CI (10,000 resamples of runs); matched-pairs rank-biserial correlation"
+  multiplicity: "Holm correction within each hypothesis family (all mechanism x level cells)"
+  pseudoreplication: "regions and pairs within a run are NOT treated as independent observations; the run is the unit"
+  reporting: "all configurations reported, including those where the proposed method is not better"

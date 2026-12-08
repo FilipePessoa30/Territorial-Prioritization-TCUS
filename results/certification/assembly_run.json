@@ -1,0 +1,25 @@
+{
+ "schema_version": 1,
+ "producer": "experiments/certification/assemble_certificates.py",
+ "run_id": "7527ea547c9539c7",
+ "upstream_run_ids": {
+  "certification": "48a2902a497a8b43",
+  "independent_verification": "9585b5fad0b69cd0"
+ },
+ "files": {
+  "dominance_certificates.csv": {
+   "sha256": "082b955856fd1e11bf1daa4d985879e8d778f7313085e86500ee4f77e46b3c0b",
+   "rows": 1984
+  },
+  "dominance_comparison.csv": {
+   "sha256": "66fa0031781616f9a73f6dd09aa83c937d016547cdeb30329965e65075b4c3e2",
+   "rows": 32
+  },
+  "independent_verification.csv": {
+   "sha256": "dc033aa4f71c153151187c80dd4e48f0924d9d5f938f5be81ad8ffc98256afb1",
+   "rows": 6
+  }
+ },
+ "created_utc": "2026-12-07T20:47:37+00:00",
+ "origin": "frozen results produced before provenance tracking; manifest created on 2026-12-07 for the unchanged frozen files, after a re-run of the certification stage reproduced them"
+}

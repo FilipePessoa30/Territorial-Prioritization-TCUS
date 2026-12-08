@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "territorial-prioritization-tcus"
+version = "1.0.0"
+description = "Census reconciliation under partial identification and certified multicriteria rankings (companion code of the associated article)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = {text = "MIT"}  # code only; data keep their own terms (README.md, Data sources and License)
+authors = [
+    {name = "Filipe Pessôa Sousa"},
+    {name = "Augusto Magalhães Pinto de Mendonça"},
+    {name = "Igor Machado Coelho"},
+    {name = "Laura Silva de Assis"},
+    {name = "Cristiane Oliveira de Faria"},
+]
+dependencies = [
+    "numpy==1.26.4",
+    "pandas==2.2.2",
+    "scipy==1.17.1",
+    "matplotlib==3.8.4",
+    "networkx==3.4.2",
+    "PuLP==3.3.0",
+    "PyYAML==6.0.1",
+    "openpyxl==3.1.5",
+    "xlrd==2.0.1",
+    "psutil==7.2.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.0.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

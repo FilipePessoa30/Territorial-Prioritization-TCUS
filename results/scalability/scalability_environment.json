@@ -1,0 +1,6 @@
+{
+ "cpu": 16,
+ "physical": 12,
+ "memory_total_gb": 15.7,
+ "note": "Timings measured while other experiments (masking benchmark, 6 worker processes) ran concurrently; absolute times are therefore conservative and comparable only within this file."
+}

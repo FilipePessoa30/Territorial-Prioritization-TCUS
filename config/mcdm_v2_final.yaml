@@ -1,0 +1,46 @@
+# MCDM v2 FINAL (Fase 2.1). Nao altera baseline_v1 nem outputs da Fase 2.
+config_version: mcdm_v2_final
+spec_principal: S3            # NoCollectionRate 0.50 + Vulnerability 0.50 (aprovado)
+spec_sensibilidade_estrutural: S2
+spec_ponte_legado: S0
+indicador_sensibilidade: ExplicitInadequate   # nunca junto com NoCollection no mesmo indice
+
+score:
+  name: "Territorial Collection Urgency Score (TCUS)"
+  version: "1.0"
+  criteria: {NoCollectionRate: 0.50, Vulnerability: 0.50}
+  collection_indicator: NoCollection (Burned+Buried+Dumped+Other)
+  territorial_unit: "Regiao Administrativa (32 RAs analiticas)"
+  census_universe: "DPPO — domicilios particulares permanentes ocupados (Censo 2022 definitivo)"
+  suppression_treatment: "intervalar (bounds conservadores empiricamente inferidos); intervalos de rank reportados"
+  semantics_note: "indice de urgencia territorial; NAO e risco, probabilidade nem impacto causal"
+
+normalizations:
+  N0_sample_minmax: {role: ponte_legado}
+  N1_theoretical_range: {bounds: [0.0, 1.0], note: "pesos iguais em escala teorica nao garantem igual dispersao empirica"}
+  N2_percentile_ecdf: {ties: average, note: "posicao relativa; perde magnitude"}
+  N3_robust_minmax: {q_low: 0.05, q_high: 0.95, role: PRINCIPAL_RECOMENDADA}
+  N4_robust_zscore: {center: median, scale: MAD*1.4826, map: "z/(1+|z|)/2+0.5 (monotonica, limitada)", mad_zero: "coluna constante -> 0.5"}
+  N5_policy_value: {status: interface_exploratoria, thresholds_exploratorios: {aceitavel_q: 0.25, atencao_q: 0.75, critico_q: 0.95}, note: "sem fonte normativa/elicitacao; cenarios rotulados exploratorios"}
+
+perturbation:
+  n_samples: 2000
+  seed: 45
+  ncr_scale: "intervalos de supressao por RA (bounds census_v2)"
+  vulnerability_abs: 0.005   # +-0.5 ponto de IPS (precisao plausivel; configuravel)
+bootstrap: {n_reps: 1000, seed: 46, note: "n=32 pequeno; interpretacao limitada e documentada"}
+
+promethee:
+  weights: {NoCollectionRate: 0.5, Vulnerability: 0.5}
+  functions: [usual, linear, vshape_indiff, vshape_pure]
+  thresholds_exploratorios:
+    pairdiff_percentis: {q: 0.25, p: 0.75}   # percentis das diferencas pareadas positivas
+    mad_based: {q_mult: 0.5, p_mult: 2.0}    # q=0.5*MAD, p=2*MAD
+    suppression_based: "q = mediana da meia-amplitude do intervalo de NoCollectionRate"
+  note: "thresholds nunca inventados silenciosamente; sem elicitacao, cenarios exploratorios"
+
+exact_dominance:
+  method: "forma fechada exata (objetivo separavel e monotono por categoria; extremos conjuntamente factiveis verificados)"
+  normalization: "N3 com ancoras fixas dos publicados"
+  tolerance: 1e-9
+seeds: {perturbation: 45, bootstrap: 46, dirichlet: 47}

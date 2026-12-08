@@ -1,0 +1,65 @@
+region,best_rank_bound,worst_rank_bound,best_attained,worst_attained,best_evidence,worst_evidence,n_always_above,n_sometimes_above,n_undecided_pairs,sometimes_above,setting,RA_Name,canonical_rank_min,canonical_rank_max,canonical_interval_exact_flag,canonical_point_rank
+1,7,7,True,True,single_pairwise_witness,single_pairwise_witness,6,0,0,,fixed_vulnerability,PORTUARIA,6,7,True,7
+2,14,15,True,True,single_pairwise_witness,single_pairwise_witness,13,1,0,31,fixed_vulnerability,CENTRO,14,15,True,15
+3,10,10,True,True,single_pairwise_witness,single_pairwise_witness,9,0,0,,fixed_vulnerability,RIO COMPRIDO,10,10,True,10
+4,31,31,True,True,single_pairwise_witness,single_pairwise_witness,30,0,0,,fixed_vulnerability,BOTAFOGO,31,31,True,31
+5,30,30,True,True,single_pairwise_witness,single_pairwise_witness,29,0,0,,fixed_vulnerability,COPACABANA,30,30,True,30
+6,31,31,True,True,single_pairwise_witness,single_pairwise_witness,30,0,0,,fixed_vulnerability,LAGOA,31,31,True,31
+7,4,4,True,True,single_pairwise_witness,single_pairwise_witness,3,0,0,,fixed_vulnerability,SAO CRISTOVAO,4,5,True,4
+8,29,29,True,True,single_pairwise_witness,single_pairwise_witness,28,0,0,,fixed_vulnerability,TIJUCA,29,29,True,29
+9,28,28,True,True,single_pairwise_witness,single_pairwise_witness,27,0,0,,fixed_vulnerability,VILA ISABEL,27,28,True,28
+10,16,17,True,True,single_pairwise_witness,single_pairwise_witness,15,1,0,15,fixed_vulnerability,RAMOS,16,18,True,16
+11,21,21,True,True,single_pairwise_witness,single_pairwise_witness,20,0,0,,fixed_vulnerability,PENHA,20,21,True,21
+12,12,13,True,True,single_pairwise_witness,single_pairwise_witness,11,1,0,17,fixed_vulnerability,INHAUMA,11,13,True,13
+13,23,25,True,True,joint_witness:targeted_lp,joint_witness:rate_min_RA2,22,2,0,20;23,fixed_vulnerability,MEIER,23,26,True,24
+14,26,26,True,True,single_pairwise_witness,single_pairwise_witness,25,0,0,,fixed_vulnerability,IRAJA,23,26,True,26
+15,16,17,True,True,single_pairwise_witness,single_pairwise_witness,15,1,0,10,fixed_vulnerability,MADUREIRA,16,18,True,17
+16,22,22,True,True,single_pairwise_witness,single_pairwise_witness,21,0,0,,fixed_vulnerability,JACAREPAGUA,22,22,True,22
+17,12,13,True,True,single_pairwise_witness,single_pairwise_witness,11,1,0,12,fixed_vulnerability,BANGU,11,13,True,12
+18,18,18,True,True,single_pairwise_witness,single_pairwise_witness,17,0,0,,fixed_vulnerability,CAMPO GRANDE,16,19,True,18
+19,5,5,True,True,single_pairwise_witness,single_pairwise_witness,4,0,0,,fixed_vulnerability,SANTA CRUZ,4,5,True,5
+20,23,25,True,True,joint_witness:rate_min_RA1,joint_witness:pair_relax_13_20,22,2,0,13;23,fixed_vulnerability,ILHA DO GOVERNADOR,23,26,True,23
+22,20,20,True,True,single_pairwise_witness,single_pairwise_witness,19,0,0,,fixed_vulnerability,ANCHIETA,19,21,True,20
+23,23,25,True,True,joint_witness:pair_relax_13_20,joint_witness:rate_min_RA1,22,2,0,13;20,fixed_vulnerability,SANTA TEREZA,23,26,True,25
+24,27,27,True,True,single_pairwise_witness,single_pairwise_witness,26,0,0,,fixed_vulnerability,BARRA DA TIJUCA,27,28,True,27
+25,6,6,True,True,single_pairwise_witness,single_pairwise_witness,5,0,0,,fixed_vulnerability,PAVUNA,6,7,True,6
+26,2,2,True,True,single_pairwise_witness,single_pairwise_witness,1,0,0,,fixed_vulnerability,GUARATIBA,2,2,True,2
+27,3,3,True,True,single_pairwise_witness,single_pairwise_witness,2,0,0,,fixed_vulnerability,ROCINHA,3,3,True,3
+28,1,1,True,True,single_pairwise_witness,single_pairwise_witness,0,0,0,,fixed_vulnerability,JACAREZINHO,1,1,True,1
+29,8,9,True,True,single_pairwise_witness,single_pairwise_witness,7,1,0,34,fixed_vulnerability,COMPLEXO DO ALEMÃO,8,9,True,9
+30,11,11,True,True,single_pairwise_witness,single_pairwise_witness,10,0,0,,fixed_vulnerability,COMPLEXO DA MARE,11,13,True,11
+31,14,15,True,True,single_pairwise_witness,single_pairwise_witness,13,1,0,2,fixed_vulnerability,VIGARIO GERAL,14,15,True,14
+33,19,19,True,True,single_pairwise_witness,single_pairwise_witness,18,0,0,,fixed_vulnerability,REALENGO,18,20,True,19
+34,8,9,True,True,single_pairwise_witness,single_pairwise_witness,7,1,0,29,fixed_vulnerability,CIDADE DE DEUS,8,9,True,8
+1,6,7,True,True,single_pairwise_witness,single_pairwise_witness,5,1,0,25,vulnerability_box_0.005,PORTUARIA,6,7,True,7
+2,14,15,True,True,single_pairwise_witness,single_pairwise_witness,13,1,0,31,vulnerability_box_0.005,CENTRO,14,15,True,15
+3,10,10,True,True,single_pairwise_witness,single_pairwise_witness,9,0,0,,vulnerability_box_0.005,RIO COMPRIDO,10,10,True,10
+4,31,31,True,True,single_pairwise_witness,single_pairwise_witness,30,0,0,,vulnerability_box_0.005,BOTAFOGO,31,31,True,31
+5,30,30,True,True,single_pairwise_witness,single_pairwise_witness,29,0,0,,vulnerability_box_0.005,COPACABANA,30,30,True,30
+6,31,31,True,True,single_pairwise_witness,single_pairwise_witness,30,0,0,,vulnerability_box_0.005,LAGOA,31,31,True,31
+7,4,5,True,True,single_pairwise_witness,single_pairwise_witness,3,1,0,19,vulnerability_box_0.005,SAO CRISTOVAO,4,5,True,4
+8,29,29,True,True,single_pairwise_witness,single_pairwise_witness,28,0,0,,vulnerability_box_0.005,TIJUCA,29,29,True,29
+9,27,28,True,True,single_pairwise_witness,single_pairwise_witness,26,1,0,24,vulnerability_box_0.005,VILA ISABEL,27,28,True,28
+10,16,18,True,True,joint_witness:rate_min_RA1,joint_witness:rate_min_RA1,15,2,0,15;18,vulnerability_box_0.005,RAMOS,16,18,True,16
+11,20,21,True,True,single_pairwise_witness,single_pairwise_witness,19,1,0,22,vulnerability_box_0.005,PENHA,20,21,True,21
+12,11,13,True,True,joint_witness:rate_min_RA1,joint_witness:rate_min_RA1,10,2,0,17;30,vulnerability_box_0.005,INHAUMA,11,13,True,13
+13,23,26,True,True,joint_witness:rate_min_RA1,joint_witness:rate_min_RA1,22,3,0,14;20;23,vulnerability_box_0.005,MEIER,23,26,True,24
+14,23,26,True,True,joint_witness:rate_min_RA1,joint_witness:rate_min_RA1,22,3,0,13;20;23,vulnerability_box_0.005,IRAJA,23,26,True,26
+15,16,18,True,True,joint_witness:rate_min_RA1,joint_witness:rate_min_RA1,15,2,0,10;18,vulnerability_box_0.005,MADUREIRA,16,18,True,17
+16,22,22,True,True,single_pairwise_witness,single_pairwise_witness,21,0,0,,vulnerability_box_0.005,JACAREPAGUA,22,22,True,22
+17,11,13,True,True,joint_witness:rate_min_RA1,joint_witness:rate_min_RA1,10,2,0,12;30,vulnerability_box_0.005,BANGU,11,13,True,12
+18,16,19,True,True,joint_witness:rate_min_RA1,joint_witness:rate_min_RA1,15,3,0,10;15;33,vulnerability_box_0.005,CAMPO GRANDE,16,19,True,18
+19,4,5,True,True,single_pairwise_witness,single_pairwise_witness,3,1,0,7,vulnerability_box_0.005,SANTA CRUZ,4,5,True,5
+20,23,26,True,True,joint_witness:rate_min_RA1,joint_witness:rate_min_RA1,22,3,0,13;14;23,vulnerability_box_0.005,ILHA DO GOVERNADOR,23,26,True,23
+22,19,21,True,True,joint_witness:rate_max_RA2,joint_witness:rate_min_RA1,18,2,0,11;33,vulnerability_box_0.005,ANCHIETA,19,21,True,20
+23,23,26,True,True,joint_witness:rate_min_RA1,joint_witness:rate_min_RA1,22,3,0,13;14;20,vulnerability_box_0.005,SANTA TEREZA,23,26,True,25
+24,27,28,True,True,single_pairwise_witness,single_pairwise_witness,26,1,0,9,vulnerability_box_0.005,BARRA DA TIJUCA,27,28,True,27
+25,6,7,True,True,single_pairwise_witness,single_pairwise_witness,5,1,0,1,vulnerability_box_0.005,PAVUNA,6,7,True,6
+26,2,2,True,True,single_pairwise_witness,single_pairwise_witness,1,0,0,,vulnerability_box_0.005,GUARATIBA,2,2,True,2
+27,3,3,True,True,single_pairwise_witness,single_pairwise_witness,2,0,0,,vulnerability_box_0.005,ROCINHA,3,3,True,3
+28,1,1,True,True,single_pairwise_witness,single_pairwise_witness,0,0,0,,vulnerability_box_0.005,JACAREZINHO,1,1,True,1
+29,8,9,True,True,single_pairwise_witness,single_pairwise_witness,7,1,0,34,vulnerability_box_0.005,COMPLEXO DO ALEMÃO,8,9,True,9
+30,11,13,True,True,joint_witness:rate_min_RA1,joint_witness:rate_min_RA1,10,2,0,12;17,vulnerability_box_0.005,COMPLEXO DA MARE,11,13,True,11
+31,14,15,True,True,single_pairwise_witness,single_pairwise_witness,13,1,0,2,vulnerability_box_0.005,VIGARIO GERAL,14,15,True,14
+33,18,20,True,True,joint_witness:rate_min_RA1,joint_witness:rate_max_RA2,17,2,0,18;22,vulnerability_box_0.005,REALENGO,18,20,True,19
+34,8,9,True,True,single_pairwise_witness,single_pairwise_witness,7,1,0,29,vulnerability_box_0.005,CIDADE DE DEUS,8,9,True,8

@@ -1,0 +1,97 @@
+﻿RA,RA_Name,normalization,sample_top5_frequency,sample_top10_frequency,rank_min,rank_max,rank_min_guaranteed,rank_max_guaranteed,bootstrap_max_shift_p95_N3
+1,PORTUARIA,N0_sample_minmax,0.0,1.0,7,8,,,6
+2,CENTRO,N0_sample_minmax,0.0,0.0,11,12,,,6
+3,RIO COMPRIDO,N0_sample_minmax,0.0,0.0,13,16,,,6
+4,BOTAFOGO,N0_sample_minmax,0.0,0.0,32,32,,,6
+5,COPACABANA,N0_sample_minmax,0.0,0.0,30,30,,,6
+6,LAGOA,N0_sample_minmax,0.0,0.0,31,31,,,6
+7,SAO CRISTOVAO,N0_sample_minmax,0.0,1.0,7,8,,,6
+8,TIJUCA,N0_sample_minmax,0.0,0.0,29,29,,,6
+9,VILA ISABEL,N0_sample_minmax,0.0,0.0,28,28,,,6
+10,RAMOS,N0_sample_minmax,0.0,0.0,17,19,,,6
+11,PENHA,N0_sample_minmax,0.0,0.0,20,21,,,6
+12,INHAUMA,N0_sample_minmax,0.0,0.0,13,16,,,6
+13,MEIER,N0_sample_minmax,0.0,0.0,24,25,,,6
+14,IRAJA,N0_sample_minmax,0.0,0.0,23,23,,,6
+15,MADUREIRA,N0_sample_minmax,0.0,0.0,13,16,,,6
+16,JACAREPAGUA,N0_sample_minmax,0.0,0.0,22,22,,,6
+17,BANGU,N0_sample_minmax,0.0,0.939,10,11,,,6
+18,CAMPO GRANDE,N0_sample_minmax,0.0,0.0,18,20,,,6
+19,SANTA CRUZ,N0_sample_minmax,1.0,1.0,4,4,,,6
+20,ILHA DO GOVERNADOR,N0_sample_minmax,0.0,0.0,26,27,,,6
+22,ANCHIETA,N0_sample_minmax,0.0,0.0,19,21,,,6
+23,SANTA TEREZA,N0_sample_minmax,0.0,0.0,24,25,,,6
+24,BARRA DA TIJUCA,N0_sample_minmax,0.0,0.0,26,27,,,6
+25,PAVUNA,N0_sample_minmax,0.1177,1.0,5,6,,,6
+26,GUARATIBA,N0_sample_minmax,1.0,1.0,2,2,,,6
+27,ROCINHA,N0_sample_minmax,1.0,1.0,1,1,,,6
+28,JACAREZINHO,N0_sample_minmax,1.0,1.0,3,3,,,6
+29,COMPLEXO DO ALEMÃO,N0_sample_minmax,0.0,1.0,9,9,,,6
+30,COMPLEXO DA MARE,N0_sample_minmax,0.0,0.061,10,12,,,6
+31,VIGARIO GERAL,N0_sample_minmax,0.0,0.0,13,16,,,6
+33,REALENGO,N0_sample_minmax,0.0,0.0,17,18,,,6
+34,CIDADE DE DEUS,N0_sample_minmax,0.8823,1.0,5,6,,,6
+1,PORTUARIA,N2_percentile,0.0007,1.0,5,7,,,6
+2,CENTRO,N2_percentile,0.0,0.0,14,16,,,6
+3,RIO COMPRIDO,N2_percentile,0.0,0.0,12,13,,,6
+4,BOTAFOGO,N2_percentile,0.0,0.0,31,31,,,6
+5,COPACABANA,N2_percentile,0.0,0.0,30,30,,,6
+6,LAGOA,N2_percentile,0.0,0.0,31,31,,,6
+7,SAO CRISTOVAO,N2_percentile,0.0,1.0,6,7,,,6
+8,TIJUCA,N2_percentile,0.0,0.0,27,29,,,6
+9,VILA ISABEL,N2_percentile,0.0,0.0,21,24,,,6
+10,RAMOS,N2_percentile,0.0,0.0,15,17,,,6
+11,PENHA,N2_percentile,0.0,0.0,17,26,,,6
+12,INHAUMA,N2_percentile,0.0,0.0,11,14,,,6
+13,MEIER,N2_percentile,0.0,0.0,21,24,,,6
+14,IRAJA,N2_percentile,0.0,0.0,27,27,,,6
+15,MADUREIRA,N2_percentile,0.0,0.0,17,21,,,6
+16,JACAREPAGUA,N2_percentile,0.0,0.0,24,26,,,6
+17,BANGU,N2_percentile,0.0,0.4963,10,11,,,6
+18,CAMPO GRANDE,N2_percentile,0.0,0.0,16,19,,,6
+19,SANTA CRUZ,N2_percentile,1.0,1.0,3,4,,,6
+20,ILHA DO GOVERNADOR,N2_percentile,0.0,0.0,17,21,,,6
+22,ANCHIETA,N2_percentile,0.0,0.0,16,23,,,6
+23,SANTA TEREZA,N2_percentile,0.0,0.0,24,25,,,6
+24,BARRA DA TIJUCA,N2_percentile,0.0,0.0,28,29,,,6
+25,PAVUNA,N2_percentile,1.0,1.0,5,5,,,6
+26,GUARATIBA,N2_percentile,1.0,1.0,1,2,,,6
+27,ROCINHA,N2_percentile,1.0,1.0,3,4,,,6
+28,JACAREZINHO,N2_percentile,1.0,1.0,1,2,,,6
+29,COMPLEXO DO ALEMÃO,N2_percentile,0.0,1.0,6,9,,,6
+30,COMPLEXO DA MARE,N2_percentile,0.0,0.8283,10,11,,,6
+31,VIGARIO GERAL,N2_percentile,0.0,0.0,12,15,,,6
+33,REALENGO,N2_percentile,0.0,0.0,19,22,,,6
+34,CIDADE DE DEUS,N2_percentile,0.0,1.0,8,9,,,6
+1,PORTUARIA,N3_robust_minmax,0.0,1.0,7,7,6.0,7.0,6
+2,CENTRO,N3_robust_minmax,0.0,0.0,14,15,14.0,15.0,6
+3,RIO COMPRIDO,N3_robust_minmax,0.0,1.0,10,10,10.0,10.0,6
+4,BOTAFOGO,N3_robust_minmax,0.0,0.0,31,31,31.0,31.0,6
+5,COPACABANA,N3_robust_minmax,0.0,0.0,30,30,30.0,30.0,6
+6,LAGOA,N3_robust_minmax,0.0,0.0,31,31,31.0,31.0,6
+7,SAO CRISTOVAO,N3_robust_minmax,1.0,1.0,4,5,4.0,5.0,6
+8,TIJUCA,N3_robust_minmax,0.0,0.0,29,29,29.0,29.0,6
+9,VILA ISABEL,N3_robust_minmax,0.0,0.0,27,28,27.0,28.0,6
+10,RAMOS,N3_robust_minmax,0.0,0.0,16,18,16.0,18.0,6
+11,PENHA,N3_robust_minmax,0.0,0.0,20,21,20.0,21.0,6
+12,INHAUMA,N3_robust_minmax,0.0,0.0,11,13,11.0,13.0,6
+13,MEIER,N3_robust_minmax,0.0,0.0,23,26,23.0,26.0,6
+14,IRAJA,N3_robust_minmax,0.0,0.0,23,26,23.0,26.0,6
+15,MADUREIRA,N3_robust_minmax,0.0,0.0,16,18,16.0,18.0,6
+16,JACAREPAGUA,N3_robust_minmax,0.0,0.0,22,22,22.0,22.0,6
+17,BANGU,N3_robust_minmax,0.0,0.0,11,13,11.0,13.0,6
+18,CAMPO GRANDE,N3_robust_minmax,0.0,0.0,16,19,16.0,19.0,6
+19,SANTA CRUZ,N3_robust_minmax,1.0,1.0,4,5,4.0,5.0,6
+20,ILHA DO GOVERNADOR,N3_robust_minmax,0.0,0.0,23,26,23.0,26.0,6
+22,ANCHIETA,N3_robust_minmax,0.0,0.0,19,21,19.0,21.0,6
+23,SANTA TEREZA,N3_robust_minmax,0.0,0.0,23,26,23.0,26.0,6
+24,BARRA DA TIJUCA,N3_robust_minmax,0.0,0.0,27,28,27.0,28.0,6
+25,PAVUNA,N3_robust_minmax,0.0,1.0,6,6,6.0,7.0,6
+26,GUARATIBA,N3_robust_minmax,1.0,1.0,2,2,2.0,2.0,6
+27,ROCINHA,N3_robust_minmax,1.0,1.0,3,3,3.0,3.0,6
+28,JACAREZINHO,N3_robust_minmax,1.0,1.0,1,1,1.0,1.0,6
+29,COMPLEXO DO ALEMÃO,N3_robust_minmax,0.0,1.0,8,9,8.0,9.0,6
+30,COMPLEXO DA MARE,N3_robust_minmax,0.0,0.0,11,13,11.0,13.0,6
+31,VIGARIO GERAL,N3_robust_minmax,0.0,0.0,14,15,14.0,15.0,6
+33,REALENGO,N3_robust_minmax,0.0,0.0,18,20,18.0,20.0,6
+34,CIDADE DE DEUS,N3_robust_minmax,0.0,1.0,8,9,8.0,9.0,6

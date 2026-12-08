@@ -1,0 +1,5 @@
+﻿method,w_NoCollectionRate,w_Vulnerability,pearson_criterios,sd_ncr,sd_vul,spearman,kendall,jaccard_top5,jaccard_top10,entries_top10,exits_top10,max_shift,n_changed,mean_shift
+Equal,0.5,0.5,0.5527,0.3119,0.2872,1.0,1.0,1.0,1.0,,,0,0,0.0
+CRITIC,0.520568,0.479432,0.5527,0.3119,0.2872,0.9993,0.9919,1.0,1.0,,,1,4,0.125
+Entropy,0.806196,0.193804,0.5527,0.3119,0.2872,0.9439,0.8384,1.0,0.818,12,34,9,21,1.938
+Hybrid,0.680028,0.319972,0.5527,0.3119,0.2872,0.985,0.9232,1.0,0.818,12,34,5,17,1.0

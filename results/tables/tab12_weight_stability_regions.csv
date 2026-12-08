@@ -1,0 +1,17 @@
+quantity,w_from,w_to,value,contains_canonical_0.50
+robust_top3,0.0,0.08,26;28;34,False
+robust_top3,0.09,0.09,26;28,False
+robust_top3,0.1,0.32,19;26;28,False
+robust_top3,0.33,0.33,26;28,False
+robust_top3,0.34,0.81,26;27;28,True
+robust_top3,0.82,0.89,27;28,False
+robust_top3,0.9,1.0,7;27;28,False
+nondominated,0.0,0.0,26;34,False
+nondominated,0.01,0.22,26,False
+nondominated,0.23,0.25,26;28,False
+nondominated,0.26,0.99,28,True
+nondominated,1.0,1.0,27;28,False
+dominance_valid_for_all_weights_in_interval,0.45,0.55,479 relations; nondominated 28,True
+dominance_valid_for_all_weights_in_interval,0.4,0.6,475 relations; nondominated 28,True
+dominance_valid_for_all_weights_in_interval,0.3,0.7,451 relations; nondominated 28,True
+dominance_valid_for_all_weights_in_interval,0.2,0.8,420 relations; nondominated 26;28,True
