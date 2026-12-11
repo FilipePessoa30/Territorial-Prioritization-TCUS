@@ -5,8 +5,9 @@ official IBGE geocode) -> administrative region (official DataRio/IPP codra mapp
 -> aggregation by region with the correct statistical universes.
 
 Does not modify the legacy baseline (v1) outputs or the raw legacy data.
-Text values written to the output files are kept in their original (Portuguese)
-wording so that the outputs remain byte-identical to the frozen snapshot.
+Text values and some column names written to the output files are kept in their
+original Portuguese wording so that the outputs remain byte-identical to the frozen
+snapshot. Their English meaning is given in the comments next to them.
 
 Usage:
     python tools/build_census_v2.py
@@ -26,7 +27,7 @@ IBGE = BASE / "data" / "ibge_2022"
 DATARIO = BASE / "data" / "datario"
 OUT = BASE / "data" / "census_v2"
 
-LIXO = {"V00397": "Direct", "V00398": "Container", "V00399": "Burned",
+WASTE_VARS = {"V00397": "Direct", "V00398": "Container", "V00399": "Burned",
         "V00400": "Buried", "V00401": "Dumped", "V00402": "Other"}
 
 # IBGE name -> DataRio name aliases (documented naming differences)
@@ -46,7 +47,7 @@ def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     ts = datetime.now(timezone.utc).isoformat()
 
-    lixo = pd.read_csv(IBGE / "sectors_rio_domicilio2_lixo.csv", dtype=str)
+    waste = pd.read_csv(IBGE / "sectors_rio_domicilio2_lixo.csv", dtype=str)
     bas = pd.read_csv(IBGE / "sectors_rio_basico.csv", dtype=str)
     dr = pd.read_csv(DATARIO / "limite_bairros_attributes.csv",
                      dtype={"codbairro": str})
@@ -61,21 +62,24 @@ def main() -> None:
 
     # ------------------------------------------- neighbourhood -> region (official)
     dr["k"] = dr["nome"].map(norm)
-    bairro_ra = dict(zip(dr["k"], dr["codra"].astype(int)))
+    nbhd_to_ra = dict(zip(dr["k"], dr["codra"].astype(int)))
 
-    ib_bairros = bas[["CD_BAIRRO", "NM_BAIRRO"]].drop_duplicates().copy()
-    ib_bairros["k"] = ib_bairros["NM_BAIRRO"].map(norm)
-    ib_bairros["k_match"] = ib_bairros["k"].map(lambda k: NAME_ALIASES.get(k, k))
-    ib_bairros["RA"] = ib_bairros["k_match"].map(bairro_ra)
-    ib_bairros["match_method"] = np.where(
-        ib_bairros["k"].isin(NAME_ALIASES), "alias_documentado", "nome_normalizado")
-    unmatched = ib_bairros[ib_bairros["RA"].isna()]
+    ibge_nbhds = bas[["CD_BAIRRO", "NM_BAIRRO"]].drop_duplicates().copy()
+    ibge_nbhds["k"] = ibge_nbhds["NM_BAIRRO"].map(norm)
+    ibge_nbhds["k_match"] = ibge_nbhds["k"].map(lambda k: NAME_ALIASES.get(k, k))
+    ibge_nbhds["RA"] = ibge_nbhds["k_match"].map(nbhd_to_ra)
+    # "alias_documentado" = documented alias; "nome_normalizado" = normalised name
+    ibge_nbhds["match_method"] = np.where(
+        ibge_nbhds["k"].isin(NAME_ALIASES), "alias_documentado", "nome_normalizado")
+    unmatched = ibge_nbhds[ibge_nbhds["RA"].isna()]
     assert unmatched.empty, f"IBGE neighbourhoods without a region: {unmatched}"
 
     # ------------------------------------------------ crosswalk tract -> region
     cw = bas[["CD_SETOR", "CD_BAIRRO", "NM_BAIRRO", "CD_TIPO", "SITUACAO"]].copy()
-    cw = cw.merge(ib_bairros[["CD_BAIRRO", "RA", "match_method"]], on="CD_BAIRRO")
+    cw = cw.merge(ibge_nbhds[["CD_BAIRRO", "RA", "match_method"]], on="CD_BAIRRO")
     assert len(cw) == len(bas), "tracts lost in the crosswalk"
+    # assignment_method: "official geocode (...)"; note: "whole-tract assignment by
+    # geocode; no spatial join needed (0 tracts without a neighbourhood)"
     crosswalk = pd.DataFrame({
         "sector_code": cw["CD_SETOR"],
         "ra_code": cw["RA"].astype(int),
@@ -92,11 +96,11 @@ def main() -> None:
                      encoding="utf-8")
 
     # ------------------------------------------ tracts: values + suppression
-    sec = bas.merge(lixo.rename(columns={"setor": "CD_SETOR"}),
+    sec = bas.merge(waste.rename(columns={"setor": "CD_SETOR"}),
                     on="CD_SETOR", how="left")
     sec = sec.merge(cw[["CD_SETOR", "RA"]], on="CD_SETOR")
     supp_counts = {}
-    for v, name in LIXO.items():
+    for v, name in WASTE_VARS.items():
         raw = sec[v]
         ok = raw.isna() | (raw == "X") | raw.str.fullmatch(r"\d+", na=False)
         assert ok.all(), f"{v}: unexpected symbol {set(raw[~ok])}"
@@ -110,7 +114,7 @@ def main() -> None:
         sec[name] = pd.to_numeric(sec[v], errors="coerce").fillna(0).astype(int)
 
     # --------------------------------------------------- aggregation by region
-    cats = list(LIXO.values())
+    cats = list(WASTE_VARS.values())
     agg_cols = cats + ["Pop", "TotalUnits", "OccupiedPart", "Occasional",
                        "Vacant"] + [f"supp_{c}" for c in cats]
     ra = sec.groupby("RA")[agg_cols].sum().reset_index()
@@ -140,6 +144,10 @@ def main() -> None:
     # ------------------------------------------ municipal reconciliation
     sid = dict(zip(sidra["category_code"].astype(str),
                    pd.to_numeric(sidra["value_households"])))
+    # columns: category, SIDRA total, sum over tracts, absolute and relative difference,
+    # tracts with suppressed cells (X), explanation. Explanations: "disclosure-control
+    # suppression (X) in small tracts, treated as 0 in the aggregation" and "sum of the
+    # 6 categories; deficit = suppression"
     rows = []
     for name, code in [("Direct", "72120"), ("Container", "72121"),
                        ("Burned", "72122"), ("Buried", "72123"),
@@ -190,6 +198,7 @@ def main() -> None:
         "Vacant_DPPV": t["Vacant"],
         "Occasional_DPPUO": t["Occasional"],
         "TotalUnits_v0002": t["TotalUnits"],
+        # "final aggregates, same territorial grid as the households"
         "recommended_pop_source": "sectors_v0001 (agregados definitivos, mesma "
                                   "malha territorial dos domicilios)",
         "flag_suppressed_sectors": t[[f"supp_{c}" for c in cats]].sum(axis=1),
@@ -224,12 +233,18 @@ def main() -> None:
     rho_rate = spearmanr(a["ExplicitInadequateRate"], a["NoCollectionRate"])[0]
 
     # ------------------------------------------------ quality report
+    # Portuguese values, in order: "official geocode CD_BAIRRO (IBGE) -> codra";
+    # "disclosure-control suppression (X) in the tract aggregates; no proportional
+    # adjustment (recorded decision)"; "difference entirely due to suppression; 0.23% of
+    # the municipal total"; "HH_occupied = sum of the 6 destination categories (DPPO
+    # universe)"; "v0002 (total dwellings of ALL kinds)"; "codra takes 1-31, 33, 34
+    # (33 regions); numbering skips 32".
     quality = {
         "generated_utc": ts,
         "sectors": {
             "total_rio": int(len(bas)),
-            "with_waste_data": int(len(lixo)),
-            "without_waste_data_all_zero_occupied": int(len(bas) - len(lixo)),
+            "with_waste_data": int(len(waste)),
+            "without_waste_data_all_zero_occupied": int(len(bas) - len(waste)),
             "without_bairro": 0,
             "ambiguous_ra_assignment": 0,
             "unassigned": 0,
@@ -237,10 +252,10 @@ def main() -> None:
         },
         "crosswalk": {
             "method": "geocodigo oficial CD_BAIRRO (IBGE) -> codra (DataRio/IPP)",
-            "ibge_bairros": int(len(ib_bairros)),
-            "matched_by_name": int((ib_bairros["match_method"]
+            "ibge_bairros": int(len(ibge_nbhds)),
+            "matched_by_name": int((ibge_nbhds["match_method"]
                                     == "nome_normalizado").sum()),
-            "matched_by_alias": int((ib_bairros["match_method"]
+            "matched_by_alias": int((ibge_nbhds["match_method"]
                                      == "alias_documentado").sum()),
             "aliases": NAME_ALIASES,
             "datario_only_bairros_post2022": ["Argentino (RA 11)",

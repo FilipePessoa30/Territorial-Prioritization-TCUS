@@ -2,8 +2,8 @@
 
 Does not modify the legacy baseline (v1). Writes data/mcdm_v2/, including
 base_mcdm_v2.csv, the input of the certification experiments. Text values written to the
-outputs keep their original (Portuguese) wording so that the files stay byte-identical
-to the frozen snapshot.
+outputs keep their original Portuguese wording so that the files stay byte-identical
+to the frozen snapshot; their English meaning is given in comments.
 Usage: python tools/mcdm_v2.py
 """
 import itertools
@@ -86,6 +86,8 @@ def main() -> None:
     for ind in ("NoCollection", "ExplicitInadequate", "HH_occupied"):
         b[f"{ind}_min"] = bounds.loc[b.index, f"{ind}_min"]
         b[f"{ind}_max"] = bounds.loc[b.index, f"{ind}_max"]
+    # "Nota 06" = IBGE methodological note 06; "indicadores" = indicators;
+    # "conservador" = conservative
     b["scenario_origin"] = "FeasibleBalanced (Nota 06)"
     b["provenance_class"] = ("observed(v0001,IPS)/derived(indicadores,"
                              "Vulnerability,area)/bounds:derived-conservador")
@@ -176,6 +178,7 @@ def main() -> None:
     for name in ("S0", "S1", "S2", "S3"):
         w = all_specs[name]
         base_rank = rank_desc(scores[name])
+        # "rank_percentil" = percentile rank; "zscore_sigmoide" = z-score + sigmoid
         for meth, fn in [("vector", vector_n), ("rank_percentil", rank_n),
                          ("zscore_sigmoide", z_sig)]:
             r = rank_desc(saw(b, w, fn))
@@ -295,7 +298,7 @@ def main() -> None:
         _, rk_fx = results[name]["A"]
         diff = np.abs(rk_rn - results[name]["A"][1]).max()
         nd = pd.concat([nd, pd.DataFrame([{
-            "spec": name, "normalization": "renorm_por_cenario_vs_ancoras_fixas",
+            "spec": name, "normalization": "renorm_por_cenario_vs_ancoras_fixas",  # per-scenario renormalisation vs fixed anchors
             "spearman_vs_minmax": np.nan, "max_rank_shift": int(diff)}])],
             ignore_index=True)
     nd.to_csv(OUT / "normalization_sensitivity.csv", index=False,
@@ -372,6 +375,8 @@ def main() -> None:
             "robust_core_top10_size": len(results[name].get("core", []))
             if name in ("S2", "S3") else np.nan,
             "loo_rocinha_rank_changes": loo.get(name, np.nan),
+            # S0 "yes (rate+count+population)", S1 "partial (rate+count)",
+            # S2 "explicit/hierarchical", S3 "no"
             "double_counting": {"S0": "sim (taxa+quantidade+populacao)",
                                 "S1": "parcial (taxa+quantidade)",
                                 "S2": "explicita/hierarquizada",
@@ -383,6 +388,10 @@ def main() -> None:
                             encoding="utf-8-sig")
 
     # ------------------------------------------------------- quality report
+    # point_scenario: "labelled; not the true position"; frequency_semantics:
+    # "frequencies under the sampling scheme; NOT probabilities over true values";
+    # rate_denominator_approximation: "published HH_occupied"; dominance_label:
+    # "dominance observed in the ensemble"; fahp_v2: "not generated (no new elicitation)"
     quality = {
         "generated_utc": ts, "n_ras": 32, "seeds":
             {"suppression": 42, "weights_only": SEED_W, "joint": SEED_J},

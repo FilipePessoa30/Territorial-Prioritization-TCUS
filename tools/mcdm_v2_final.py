@@ -8,7 +8,8 @@ a MILP refinement) is the earlier procedure and is superseded. The certified res
 of the article (496 pairs: 488 dominance, 1 equality, 7 incomparable; exact rank
 intervals) come from src/tcus and experiments/certification (exact rate extremes and dual
 certificates). This script is kept because its outputs are part of the frozen snapshot.
-Text values written to the outputs keep their original (Portuguese) wording.
+Text values written to the outputs keep their original Portuguese wording (frozen
+snapshot); their English meaning is given in comments.
 Usage: python tools/mcdm_v2_final.py
 """
 import itertools
@@ -224,7 +225,7 @@ def main():
         d = cmp_ranks(r_eq, r)
         wrows.append({"method": m, "w_NoCollectionRate": float(w.iloc[0]),
                       "w_Vulnerability": float(w.iloc[1]),
-                      "pearson_criterios": round(r_pearson, 4),
+                      "pearson_criterios": round(r_pearson, 4),   # Pearson between the criteria
                       "sd_ncr": round(float(sd.iloc[0]), 4),
                       "sd_vul": round(float(sd.iloc[1]), 4), **d})
         for ra in b.index:
@@ -444,7 +445,7 @@ def main():
     tcus = scores["N3_robust_minmax"]
     fr = pd.DataFrame({"RA_Name": b["RA_Name"],
                        "TCUS": tcus.round(6), "rank": r_s3,
-                       "scenario": "FeasibleBalanced (Nota 06; rotulado)",
+                       "scenario": "FeasibleBalanced (Nota 06; rotulado)",  # IBGE note 06; labelled
                        # GUARANTEED intervals (analytical, contain the set)
                        "rank_min_suppression":
                            stab["N3_robust_minmax"].set_index("RA")
@@ -472,6 +473,13 @@ def main():
     lg = pd.read_csv(M2 / "rankings_by_specification.csv", index_col=0)
     d_leg = cmp_ranks(lg["rank_legacy"], r_s3)
 
+    # Portuguese values, in order: "with 2 criteria, CRITIC reduces to the ratio of the
+    # standard deviations (common (1-r) factor); Entropy depends only on dispersion -
+    # limited discriminating power with n=32"; "guaranteed by exact bounds (MILP) and
+    # refuted by feasible allocations"; "analytical extremes (exact bounds of N and HH
+    # by region, vulnerability +-0.005, fixed N3 anchors)"; "extremes observed in n
+    # feasible allocations"; notes: "sample frequencies, not probabilities", "high
+    # agreement is NOT empirical validation", "N5 exploratory; FAHP v2 not generated".
     quality = {
         "generated_utc": ts, "score_name": "TCUS v1.0",
         "normalization_recommended": "N3_robust_minmax (Q05-Q95)",

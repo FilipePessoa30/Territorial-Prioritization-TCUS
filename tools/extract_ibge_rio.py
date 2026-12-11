@@ -43,21 +43,21 @@ SOURCES = {
         "url": FTP + "Agregados_por_Setor_csv/"
                "Agregados_por_setores_caracteristicas_domicilio2_BR_20250417.zip",
         "sha256": "513f8a0d9c84b1325487f651f6d5d90bbc6f5ad7af60460b53598555ac008759",
-        "note": "versao definitiva corrigida de 2025-04-17 (errata IBGE)",
+        "note": "versao definitiva corrigida de 2025-04-17 (errata IBGE)",  # final corrected version (IBGE erratum)
     },
     "basico_BR_20260520.zip": {
         "url": FTP + "Agregados_por_Setor_csv/Agregados_por_setores_basico_BR_20260520.zip",
         "sha256": "ec04624286233d699ebe69c7b9625744a1cfdfc8352126f30245bdef5e9bdc63",
-        "note": "revisao de 2026-05-20",
+        "note": "revisao de 2026-05-20",  # revision of 2026-05-20
     },
     "BR_setores_CD2022.csv": {
         "url": FTP + "malha_com_atributos/setores/csv/BR_setores_CD2022.csv",
         "sha256": "798f616a667475c4abaab1960c5ff3f90fe106bbc6531fecefa2ddb4ab19f1d3",
-        "note": "tabela de atributos da malha de setores CD2022 (sem geometria)",
+        "note": "tabela de atributos da malha de setores CD2022 (sem geometria)",  # tract attribute table, no geometry
     },
 }
 
-LIXO_VARS = ["V00397", "V00398", "V00399", "V00400", "V00401", "V00402"]
+WASTE_VARS = ["V00397", "V00398", "V00399", "V00400", "V00401", "V00402"]
 # In the 'Basico' CSV the variables are lower case (v0001..v0009) and the file
 # already includes the full territorial hierarchy (CD_BAIRRO etc.)
 BASICO_VARS = ["v0001", "v0002", "v0003", "v0004", "v0005", "v0006",
@@ -112,6 +112,9 @@ def main() -> None:
         "municipality_code": MUN,
         "sources": {},
         "outputs": {},
+        # "Full-Brazil files kept OUTSIDE the repository (size); recorded hashes allow
+        # re-download and verification." / "Territorial filter: CD_MUN == 3304557 (grid)
+        # and CD_SETOR prefix == 3304557 (aggregates)." Kept in Portuguese: frozen output.
         "notes": [
             "Arquivos BR-completos mantidos FORA do repositorio (tamanho); "
             "hashes registrados permitem redownload e verificacao.",
@@ -131,8 +134,8 @@ def main() -> None:
     df, inner, sep = read_zip_csv(staging / "domicilio2_BR_20250417.zip")
     setor_col = df.columns[0]
     rio = df[df[setor_col].str.startswith(MUN)].copy()
-    keep = [setor_col] + [c for c in LIXO_VARS if c in df.columns]
-    missing = [v for v in LIXO_VARS if v not in df.columns]
+    keep = [setor_col] + [c for c in WASTE_VARS if c in df.columns]
+    missing = [v for v in WASTE_VARS if v not in df.columns]
     assert not missing, f"variables missing in domicilio2: {missing}"
     out1 = OUT / "sectors_rio_domicilio2_lixo.csv"
     rio[keep].to_csv(out1, index=False, encoding="utf-8")

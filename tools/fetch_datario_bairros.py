@@ -89,7 +89,7 @@ def main() -> None:
         "n_ras_distintas": len({r["codra"] for r in rows}),
         "sha256_raw": hashlib.sha256(raw_path.read_bytes()).hexdigest(),
         "sha256_processed": hashlib.sha256(csv_path.read_bytes()).hexdigest(),
-        "note": "mapeamento oficial bairro -> RA (codra) do municipio do Rio",
+        "note": "mapeamento oficial bairro -> RA (codra) do municipio do Rio",  # official neighbourhood -> region map
     }
     (OUT / "limite_bairros_query.json").write_text(
         json.dumps(query, indent=2, ensure_ascii=False), encoding="utf-8")

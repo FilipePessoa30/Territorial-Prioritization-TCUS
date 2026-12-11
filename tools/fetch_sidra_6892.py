@@ -63,6 +63,8 @@ def main() -> None:
                 rec["MU"] if "MU" in rec else rec.get("MN", ""),
             ])
 
+    # Portuguese values are the official SIDRA names, plus access_method: "SIDRA API
+    # (reproducible query, no manual transcription)". Kept as written: frozen output.
     query = {
         "table": 6892,
         "table_name": ("Domicilios particulares permanentes ocupados, "

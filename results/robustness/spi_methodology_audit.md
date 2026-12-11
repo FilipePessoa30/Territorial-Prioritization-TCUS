@@ -9,20 +9,20 @@
 
 ## Methodology (from the workbook "Metodologia" sheet)
 
-- 36 indicators, 12 components, 3 dimensions (Necessidades Humanas Básicas; Fundamentos do Bem-Estar; Oportunidades), "defined globally" (Social Progress Imperative framework).
+- 36 indicators, 12 components, 3 dimensions (Basic Human Needs, NHB; Foundations of Wellbeing, FBE; Opportunity), "defined globally" (Social Progress Imperative framework).
 - Indicators are oriented (14 inverted), standardised (z-scores), checked by Cronbach's alpha (> 0.7) and KMO (> 0.5); indicator weights within each component are the first factor loadings of a factor analysis, normalised to sum 1 (components with fewer than three variables: equal weights 0.5). Component scores are weighted sums; dimension score = simple mean of its 4 components; SPI = simple mean of the 3 dimensions.
 - **Reconstruction check:** the simple-mean aggregation of the published 2024 component scores reproduces the published 2024 SPI within 5.0e-9 for all 32 regions.
-- **Reference years:** the methodology sheet documents data years for the 2016–2020 editions (many indicators from the 2010 Census, health and security registries). **The data years of the 2024 edition are not documented in the workbook** ("Fontes e anos dos dados: Ver metodologia"); the publication year is 2024 (item modified 2024-12-30). This is a limitation: the 2024 SPI may contain indicators older than the 2022 census.
+- **Reference years:** the methodology sheet documents data years for the 2016–2020 editions (many indicators from the 2010 Census, health and security registries). **The data years of the 2024 edition are not documented in the workbook** ("Fontes e anos dos dados: Ver metodologia", i.e. "data sources and years: see methodology"); the publication year is 2024 (item modified 2024-12-30). This is a limitation: the 2024 SPI may contain indicators older than the 2022 census.
 
 ## Overlap with the non-collection indicator
 
 | Component (dimension) | Indicators | Relation to household waste collection |
 |---|---|---|
-| Qualidade do meio ambiente (FBE) | **Coleta seletiva de lixo** (share of potentially recyclable waste collected by selective collection, COMLURB), degradação de áreas verdes, mobilidade urbana | selective/recycling collection, **not** household collection coverage; conceptually related service indicator |
-| Água e saneamento (NHB) | acesso à água canalizada, esgotamento sanitário, acesso a banheiro | sanitation; correlated with deprivation, not with waste disposal per se |
-| Moradia (NHB) | favelas não urbanizadas, energia elétrica, adensamento excessivo | housing conditions |
+| Environmental quality (FBE) | **Selective waste collection** (share of potentially recyclable waste collected by selective collection, COMLURB), degradation of green areas, urban mobility | selective/recycling collection, **not** household collection coverage; conceptually related service indicator |
+| Water and sanitation (NHB) | access to piped water, sewage, access to a bathroom | sanitation; correlated with deprivation, not with waste disposal per se |
+| Housing (NHB) | non-upgraded favelas, electricity, overcrowding | housing conditions |
 
-**Conclusion:** the SPI contains no household waste-collection coverage indicator; direct double counting of the TCUS rate criterion is **not** supported by the documentation. A conceptual overlap exists through "coleta seletiva" and sanitation components. Empirically, removing the environment component (V1a) or the environment and water/sanitation components (V1b), using the official component scores and the official aggregation, changes the ranking little (Kendall 0.968 / 0.939 vs canonical), preserves the certified top-3 {Jacarezinho, Guaratiba, Rocinha}, the certified top-10 (10 regions) and Jacarezinho as the only non-dominated region (`vulnerability_comparison.csv`). The correlation between the rate criterion and vulnerability is modest (Pearson 0.32; VIF 1.11).
+**Conclusion:** the SPI contains no household waste-collection coverage indicator; direct double counting of the TCUS rate criterion is **not** supported by the documentation. A conceptual overlap exists through the selective-collection and sanitation components. Empirically, removing the environment component (V1a) or the environment and water/sanitation components (V1b), using the official component scores and the official aggregation, changes the ranking little (Kendall 0.968 / 0.939 vs canonical), preserves the certified top-3 {Jacarezinho, Guaratiba, Rocinha}, the certified top-10 (10 regions) and Jacarezinho as the only non-dominated region (`vulnerability_comparison.csv`). The correlation between the rate criterion and vulnerability is modest (Pearson 0.32; VIF 1.11).
 
 ## Alternatives built from official data
 
